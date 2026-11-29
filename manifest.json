@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "901f4c239a72417fdfb26a7da0ac4316367f84fce31dabe2d62aad9c2cec069f",
+  "upstream_revision": "ffc879aae3ef4ca77f722f676719488b9268bf75a07955d1952f28935f2ebf62",
   "decoder": "sing-box version 1.14.4",
   "complete": 44,
   "unsupported": 0,
@@ -23,7 +23,7 @@
         },
         "cn": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs",
-          "sha256": "cf5525f90faacd8adc2ad98f6392cfa2e53f36d30bac2335239e4c7b37c00cc6"
+          "sha256": "e0bdff40b78c030f51992234936fbe56608a5cc3e90d0b02275df0557d9e6580"
         },
         "disney": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-disney.srs",
@@ -31,11 +31,11 @@
         },
         "geolocation-!cn": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-%21cn.srs",
-          "sha256": "338a0105c21c99272ad8be80322923358adace2eefa4bd3254ee4d10b11f02ba"
+          "sha256": "14456d2112c0c8db7adac799a0894fd7fb135b70062432bdd96c9730406bf2e8"
         },
         "geolocation-cn": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-          "sha256": "3819cf5e2dab748dc1a216a2ed371c54d3dd4db261bb99934f97ca0284a230ab"
+          "sha256": "3159a60bc8448a3ae841eafcedd711593b16e43340932522ddf927b191d7a810"
         },
         "github": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs",
@@ -101,7 +101,7 @@
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
-      "sha256": "807f88fbdb144a41b3fc9fcb8a9d3fdbc45dee1e6c112a232cff91dda70f4055",
+      "sha256": "ab24865c8467b7be639e9f220c6a8a9e528ae29dbcb53e53ab22915aed312bc6",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -113,7 +113,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "a29f0d812db432aa61ccffc8d72fdf8f0b316dea4c95558169dc6c2b021ab6f9",
+      "sha256": "c033f66b2e9c54ac8413a3d1805d814195fe0009e6bde5c8cd816b93f931bc01",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -151,7 +151,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "94adb5f8e20586f21f6d2419efc0e3ee7a7a7937ef4aa440205681195ac96fa9",
+      "sha256": "64835caa94e8832eba3fdf8d7388cd5e97e3c59b6dc3d3b40c325ada55acf927",
       "labels": {
         "adobe-firefly": {
           "provider": "adobe-firefly",
@@ -1941,7 +1941,7 @@
           "entries": 9564,
           "added_entries": 9564,
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs",
-          "sha256": "cf5525f90faacd8adc2ad98f6392cfa2e53f36d30bac2335239e4c7b37c00cc6"
+          "sha256": "e0bdff40b78c030f51992234936fbe56608a5cc3e90d0b02275df0557d9e6580"
         },
         {
           "id": "loyalsoldier",
@@ -2032,16 +2032,16 @@
         {
           "id": "sagernet",
           "category": "geolocation-!cn",
-          "entries": 24010,
-          "added_entries": 24010,
+          "entries": 24011,
+          "added_entries": 24011,
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-%21cn.srs",
-          "sha256": "338a0105c21c99272ad8be80322923358adace2eefa4bd3254ee4d10b11f02ba"
+          "sha256": "14456d2112c0c8db7adac799a0894fd7fb135b70062432bdd96c9730406bf2e8"
         },
         {
           "id": "loyalsoldier",
           "category": "geolocation-!cn",
           "entries": 27443,
-          "added_entries": 3816
+          "added_entries": 3815
         },
         {
           "id": "metacubex",
@@ -2075,7 +2075,7 @@
           "entries": 9563,
           "added_entries": 9563,
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-          "sha256": "3819cf5e2dab748dc1a216a2ed371c54d3dd4db261bb99934f97ca0284a230ab"
+          "sha256": "3159a60bc8448a3ae841eafcedd711593b16e43340932522ddf927b191d7a810"
         },
         {
           "id": "loyalsoldier",
