@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "ffc879aae3ef4ca77f722f676719488b9268bf75a07955d1952f28935f2ebf62",
+  "upstream_revision": "80bb8d2ad1bacc90d8587c519ff3565b76891a917947d0fb2ba816fef4f3ac07",
   "decoder": "sing-box version 1.14.4",
   "complete": 44,
   "unsupported": 0,
@@ -101,7 +101,7 @@
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
-      "sha256": "ab24865c8467b7be639e9f220c6a8a9e528ae29dbcb53e53ab22915aed312bc6",
+      "sha256": "65ce12cab5027d4cdc96df194315d3ab819af47ebf071430ae9f283b88561d93",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -113,7 +113,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "c033f66b2e9c54ac8413a3d1805d814195fe0009e6bde5c8cd816b93f931bc01",
+      "sha256": "946ca255ef542eeeb99eb9b5215a51a73b20007b3780b5bd8defac97a1bad0d2",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -151,7 +151,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "64835caa94e8832eba3fdf8d7388cd5e97e3c59b6dc3d3b40c325ada55acf927",
+      "sha256": "0b6ca271d8968ab3b36aa55b1260ef090e3173a08b98286876bfe830b369ead7",
       "labels": {
         "adobe-firefly": {
           "provider": "adobe-firefly",
@@ -2040,18 +2040,18 @@
         {
           "id": "loyalsoldier",
           "category": "geolocation-!cn",
-          "entries": 27443,
-          "added_entries": 3815
+          "entries": 27444,
+          "added_entries": 3816
         },
         {
           "id": "metacubex",
           "category": "geolocation-!cn",
-          "entries": 27400,
+          "entries": 27401,
           "added_entries": 3
         }
       ],
       "status": "complete",
-      "rules": 28238,
+      "rules": 28239,
       "ruleset": "ruleset/geosite-geolocation-!cn.list",
       "script": "scripts/srs-regex-e8071294e76010b8.js",
       "script_name": "srs-regex-e8071294e76010b8",

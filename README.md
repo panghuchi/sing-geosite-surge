@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: ffc879aae3ef4ca77f722f676719488b9268bf75a07955d1952f28935f2ebf62
+Source fingerprint: 80bb8d2ad1bacc90d8587c519ff3565b76891a917947d0fb2ba816fef4f3ac07
 
 Complete: 44; unsupported (not published): 0.
 
@@ -103,8 +103,8 @@ Counts are deduplicated rule atoms, not guaranteed newly covered hostnames. Sour
 | geoip-cn | geoip-cn | 8101 | 8101 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
 | geosite-geolocation-!cn | sagernet | 24011 | 24011 |
-| geosite-geolocation-!cn | loyalsoldier | 27443 | 3815 |
-| geosite-geolocation-!cn | metacubex | 27400 | 3 |
+| geosite-geolocation-!cn | loyalsoldier | 27444 | 3816 |
+| geosite-geolocation-!cn | metacubex | 27401 | 3 |
 | geosite-geolocation-cn | sagernet | 9563 | 9563 |
 | geosite-geolocation-cn | loyalsoldier | 5461 | 9 |
 | geosite-geolocation-cn | metacubex | 5461 | 0 |
