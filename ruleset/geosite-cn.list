@@ -593,6 +593,7 @@ DOMAIN,weather-data.apple.com.akadns.net
 DOMAIN,weather-map.apple.com
 DOMAIN,weather-map2.apple.com
 DOMAIN,weatherkit.apple.com
+DOMAIN,whois.pconline.com.cn
 DOMAIN,windbg.download.prss.microsoft.com
 DOMAIN,wlog.kuaishou.com
 DOMAIN,www-google-analytics.l.google.com
@@ -99021,7 +99022,6 @@ DOMAIN-SUFFIX,whnfc.com
 DOMAIN-SUFFIX,whnyd.com
 DOMAIN-SUFFIX,who2o.com
 DOMAIN-SUFFIX,whoami.akamai.net
-DOMAIN-SUFFIX,whois.pconline.com.cn
 DOMAIN-SUFFIX,whoiscx.com
 DOMAIN-SUFFIX,whoisreminder.net
 DOMAIN-SUFFIX,whoisspy.ai

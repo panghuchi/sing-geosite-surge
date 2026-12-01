@@ -593,6 +593,7 @@ DOMAIN,weather-data.apple.com.akadns.net
 DOMAIN,weather-map.apple.com
 DOMAIN,weather-map2.apple.com
 DOMAIN,weatherkit.apple.com
+DOMAIN,whois.pconline.com.cn
 DOMAIN,windbg.download.prss.microsoft.com
 DOMAIN,wlog.kuaishou.com
 DOMAIN,www-google-analytics.l.google.com
@@ -2487,6 +2488,9 @@ DOMAIN-SUFFIX,chatdrama.net
 DOMAIN-SUFFIX,chatglm.cn
 DOMAIN-SUFFIX,chatqidian.cn
 DOMAIN-SUFFIX,chatqidian.net
+DOMAIN-SUFFIX,chatterfly.cn
+DOMAIN-SUFFIX,chatterfly.tencent.com
+DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,chattext.cn
 DOMAIN-SUFFIX,chatwrite.net
 DOMAIN-SUFFIX,chatxiaoxiang.com
@@ -4073,6 +4077,7 @@ DOMAIN-SUFFIX,gitcode.net
 DOMAIN-SUFFIX,gitdrone.cn
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
 DOMAIN-SUFFIX,gitv.cn
 DOMAIN-SUFFIX,gitv.tv
 DOMAIN-SUFFIX,gjgbdszt.cn
@@ -8628,7 +8633,6 @@ DOMAIN-SUFFIX,whccb.com
 DOMAIN-SUFFIX,whee.com
 DOMAIN-SUFFIX,whhhealth.com
 DOMAIN-SUFFIX,whlovehome.com
-DOMAIN-SUFFIX,whois.pconline.com.cn
 DOMAIN-SUFFIX,wicresoft.com
 DOMAIN-SUFFIX,wildfirechat.net
 DOMAIN-SUFFIX,win007.com
@@ -8693,6 +8697,7 @@ DOMAIN-SUFFIX,wooyun.org
 DOMAIN-SUFFIX,woozooo.com
 DOMAIN-SUFFIX,woread.com.cn
 DOMAIN-SUFFIX,workbuddy.cn
+DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,workercn.cn
 DOMAIN-SUFFIX,worktile.com
 DOMAIN-SUFFIX,worldofship.cn
