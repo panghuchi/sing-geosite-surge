@@ -1,3 +1,5 @@
+DOMAIN,ai.youdao.com
+DOMAIN,aicloud-fe.ydstatic.com
 DOMAIN,api.hunyuan.cloud.tencent.com
 DOMAIN,api.minimax.io
 DOMAIN,api.minimaxi.com
@@ -6,8 +8,12 @@ DOMAIN,bailian.console.aliyun.com
 DOMAIN,dashscope.aliyuncs.com
 DOMAIN,ernie.baidu.com
 DOMAIN,hunyuan.tencentcloudapi.com
+DOMAIN,openapi.youdao.com
+DOMAIN,qanything.ai
+DOMAIN,qanything.youdao.com
 DOMAIN,qianfan.baidubce.com
 DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+DOMAIN,tokenplan.youdao.com
 DOMAIN,yiyan.baidu.com
 DOMAIN-SUFFIX,bigmodel.cn
 DOMAIN-SUFFIX,chatglm.cn

@@ -1,7 +1,7 @@
 DOMAIN,ai.developer.meta.com
 DOMAIN,ai.google.dev
-DOMAIN,ai.meta.com
-DOMAIN,aidemos.meta.com
+DOMAIN,ai.youdao.com
+DOMAIN,aicloud-fe.ydstatic.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
@@ -65,11 +65,14 @@ DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicom.imgix.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN,openapi.youdao.com
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,q-developer-integration.us-east-1.api.aws
+DOMAIN,qanything.ai
+DOMAIN,qanything.youdao.com
 DOMAIN,qianfan.baidubce.com
 DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
 DOMAIN,self.events.data.microsoft.com
@@ -77,6 +80,7 @@ DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,static.cloudflareinsights.com
 DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
+DOMAIN,tokenplan.youdao.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,yiyan.baidu.com
 DOMAIN-KEYWORD,chatgpt-async-webps-prod
@@ -89,9 +93,11 @@ DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.cloudflare.com
 DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,aida.googleapis.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,algolia.net
@@ -417,6 +423,7 @@ DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,udio.com
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,x.ai
