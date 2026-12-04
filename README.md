@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: 2336cfc5b9906ba2d279760719661ff67ffc7e703676c1898ab9849448832de3
+Source fingerprint: 34bbfadfc0483318ef4a0c55fecffd3b70a89090453dc504cd45911529d31270
 
 Complete: 44; unsupported (not published): 0.
 
@@ -94,19 +94,19 @@ Counts are deduplicated rule atoms, not guaranteed newly covered hostnames. Sour
 | geosite-apple@cn | sagernet | 302 | 302 |
 | geosite-apple@cn | loyalsoldier | 302 | 0 |
 | geosite-apple@cn | metacubex | 302 | 0 |
-| geosite-cn | sagernet | 9660 | 9660 |
-| geosite-cn | loyalsoldier | 110173 | 103541 |
+| geosite-cn | sagernet | 9683 | 9683 |
+| geosite-cn | loyalsoldier | 110173 | 103528 |
 | geosite-cn | metacubex | 110177 | 2412 |
 | geosite-disney | sagernet | 223 | 223 |
 | geosite-disney | loyalsoldier | 225 | 2 |
 | geosite-disney | metacubex | 225 | 0 |
 | geoip-cn | geoip-cn | 8101 | 8101 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
-| geosite-geolocation-!cn | sagernet | 24015 | 24015 |
-| geosite-geolocation-!cn | loyalsoldier | 27444 | 3812 |
-| geosite-geolocation-!cn | metacubex | 27401 | 3 |
-| geosite-geolocation-cn | sagernet | 9659 | 9659 |
-| geosite-geolocation-cn | loyalsoldier | 5577 | 32 |
+| geosite-geolocation-!cn | sagernet | 24016 | 24016 |
+| geosite-geolocation-!cn | loyalsoldier | 27444 | 3811 |
+| geosite-geolocation-!cn | metacubex | 27404 | 6 |
+| geosite-geolocation-cn | sagernet | 9682 | 9682 |
+| geosite-geolocation-cn | loyalsoldier | 5577 | 8 |
 | geosite-geolocation-cn | metacubex | 5577 | 0 |
 | geosite-github | sagernet | 64 | 64 |
 | geosite-github | loyalsoldier | 66 | 2 |
