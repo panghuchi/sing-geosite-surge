@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "34bbfadfc0483318ef4a0c55fecffd3b70a89090453dc504cd45911529d31270",
+  "upstream_revision": "d9f040472f54f5b74ec9d340c0c8d5e99038b4e13972d744e83807b27a92a781",
   "decoder": "sing-box version 1.14.4",
   "complete": 44,
   "unsupported": 0,
@@ -101,7 +101,7 @@
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
-      "sha256": "588e797a3ea26dabfe6f3795a06c53568746297a89528534b53214f7b89bfece",
+      "sha256": "e65ccf5bca015565328595689aff7ccd88ab86e34b34048a9e62df21e80c99b4",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -113,7 +113,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "65252ad08ae26b88b95e49b5fdf3f0dde7ff096eb39406372c8d8149cccf62e2",
+      "sha256": "b58492b1c74cab52a97d2ec929480fd1978f94678de55fa23cfc9c8d56139b7a",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -151,7 +151,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "569a8573411b30bca627ff1f1ea98a45d99a8edf9a663658f1c1fd92c61857cd",
+      "sha256": "f3c6fd592a83bee6ef142b09e826f4b47583084084ab0ca2637bee4715bb6f71",
       "labels": {
         "adobe-firefly": {
           "provider": "adobe-firefly",
@@ -940,7 +940,7 @@
         },
         "openai": {
           "archive_member": "data/providers/openai.yaml",
-          "sha256": "a5237a01ac2a84b9878c64f9d9038c08a200bfdc4ee483a46b60a7eb79491750"
+          "sha256": "93b6457b31366910e1cdbf22db1981a46ee1418b3f2e4f943a5266300bb039d2"
         },
         "openart": {
           "archive_member": "data/providers/openart.yaml",
@@ -1398,8 +1398,8 @@
         {
           "id": "loyalsoldier",
           "category": "ai-all",
-          "entries": 224,
-          "added_entries": 0,
+          "entries": 228,
+          "added_entries": 4,
           "members": [
             "category-ai-!cn"
           ]
@@ -1407,7 +1407,7 @@
         {
           "id": "metacubex",
           "category": "ai-all",
-          "entries": 224,
+          "entries": 228,
           "added_entries": 0,
           "members": [
             "category-ai-!cn"
@@ -1416,7 +1416,7 @@
         {
           "id": "vpsdance-ai",
           "category": "ai-all",
-          "entries": 427,
+          "entries": 429,
           "added_entries": 252,
           "members": [
             "adobe-firefly",
@@ -1526,7 +1526,7 @@
         }
       ],
       "status": "complete",
-      "rules": 476,
+      "rules": 480,
       "ruleset": "ruleset/geosite-ai-all.list",
       "script": "scripts/srs-regex-4755eea1712abbf7.js",
       "script_name": "srs-regex-4755eea1712abbf7",
@@ -1790,15 +1790,15 @@
         {
           "id": "vpsdance-ai",
           "category": "ai-openai",
-          "entries": 53,
-          "added_entries": 53,
+          "entries": 55,
+          "added_entries": 55,
           "members": [
             "openai"
           ]
         }
       ],
       "status": "complete",
-      "rules": 53,
+      "rules": 55,
       "ruleset": "ruleset/geosite-ai-openai.list",
       "script": "scripts/srs-regex-245c8575054aa1d4.js",
       "script_name": "srs-regex-245c8575054aa1d4",
@@ -2053,18 +2053,18 @@
         {
           "id": "loyalsoldier",
           "category": "geolocation-!cn",
-          "entries": 27444,
-          "added_entries": 3811
+          "entries": 27449,
+          "added_entries": 3816
         },
         {
           "id": "metacubex",
           "category": "geolocation-!cn",
-          "entries": 27404,
-          "added_entries": 6
+          "entries": 27406,
+          "added_entries": 3
         }
       ],
       "status": "complete",
-      "rules": 28242,
+      "rules": 28244,
       "ruleset": "ruleset/geosite-geolocation-!cn.list",
       "script": "scripts/srs-regex-e8071294e76010b8.js",
       "script_name": "srs-regex-e8071294e76010b8",
@@ -2495,19 +2495,19 @@
         {
           "id": "loyalsoldier",
           "category": "category-ai-!cn",
-          "entries": 224,
-          "added_entries": 0
+          "entries": 228,
+          "added_entries": 4
         },
         {
           "id": "metacubex",
           "category": "category-ai-!cn",
-          "entries": 224,
+          "entries": 228,
           "added_entries": 0
         },
         {
           "id": "vpsdance-ai",
           "category": "category-ai-!cn",
-          "entries": 354,
+          "entries": 356,
           "added_entries": 180,
           "members": [
             "adobe-firefly",
@@ -2602,7 +2602,7 @@
         }
       ],
       "status": "complete",
-      "rules": 404,
+      "rules": 408,
       "ruleset": "ruleset/geosite-ai-!cn.list",
       "script": "scripts/srs-regex-5c16223b7bda31c8.js",
       "script_name": "srs-regex-5c16223b7bda31c8",

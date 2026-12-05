@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: 34bbfadfc0483318ef4a0c55fecffd3b70a89090453dc504cd45911529d31270
+Source fingerprint: d9f040472f54f5b74ec9d340c0c8d5e99038b4e13972d744e83807b27a92a781
 
 Complete: 44; unsupported (not published): 0.
 
@@ -65,9 +65,9 @@ Counts are deduplicated rule atoms, not guaranteed newly covered hostnames. Sour
 | --- | --- | --- | --- |
 | geosite-ai-alibaba | vpsdance-ai | 11 | 11 |
 | geosite-ai-all | sagernet | 224 | 224 |
-| geosite-ai-all | loyalsoldier | 224 | 0 |
-| geosite-ai-all | metacubex | 224 | 0 |
-| geosite-ai-all | vpsdance-ai | 427 | 252 |
+| geosite-ai-all | loyalsoldier | 228 | 4 |
+| geosite-ai-all | metacubex | 228 | 0 |
+| geosite-ai-all | vpsdance-ai | 429 | 252 |
 | geosite-ai-amazon | vpsdance-ai | 16 | 16 |
 | geosite-ai-anthropic | vpsdance-ai | 52 | 52 |
 | geosite-ai-baidu | vpsdance-ai | 3 | 3 |
@@ -82,7 +82,7 @@ Counts are deduplicated rule atoms, not guaranteed newly covered hostnames. Sour
 | geosite-ai-minimax | vpsdance-ai | 4 | 4 |
 | geosite-ai-mistral | vpsdance-ai | 1 | 1 |
 | geosite-ai-moonshot | vpsdance-ai | 3 | 3 |
-| geosite-ai-openai | vpsdance-ai | 53 | 53 |
+| geosite-ai-openai | vpsdance-ai | 55 | 55 |
 | geosite-ai-perplexity | vpsdance-ai | 5 | 5 |
 | geosite-ai-tencent | vpsdance-ai | 5 | 5 |
 | geosite-ai-windsurf | vpsdance-ai | 7 | 7 |
@@ -103,8 +103,8 @@ Counts are deduplicated rule atoms, not guaranteed newly covered hostnames. Sour
 | geoip-cn | geoip-cn | 8101 | 8101 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
 | geosite-geolocation-!cn | sagernet | 24016 | 24016 |
-| geosite-geolocation-!cn | loyalsoldier | 27444 | 3811 |
-| geosite-geolocation-!cn | metacubex | 27404 | 6 |
+| geosite-geolocation-!cn | loyalsoldier | 27449 | 3816 |
+| geosite-geolocation-!cn | metacubex | 27406 | 3 |
 | geosite-geolocation-cn | sagernet | 9682 | 9682 |
 | geosite-geolocation-cn | loyalsoldier | 5577 | 8 |
 | geosite-geolocation-cn | metacubex | 5577 | 0 |
@@ -148,6 +148,6 @@ Counts are deduplicated rule atoms, not guaranteed newly covered hostnames. Sour
 | geosite-youtube | loyalsoldier | 178 | 1 |
 | geosite-youtube | metacubex | 178 | 0 |
 | geosite-ai-!cn | sagernet | 224 | 224 |
-| geosite-ai-!cn | loyalsoldier | 224 | 0 |
-| geosite-ai-!cn | metacubex | 224 | 0 |
-| geosite-ai-!cn | vpsdance-ai | 354 | 180 |
+| geosite-ai-!cn | loyalsoldier | 228 | 4 |
+| geosite-ai-!cn | metacubex | 228 | 0 |
+| geosite-ai-!cn | vpsdance-ai | 356 | 180 |
