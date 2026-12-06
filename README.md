@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: d9f040472f54f5b74ec9d340c0c8d5e99038b4e13972d744e83807b27a92a781
+Source fingerprint: fa09224563d9e643bd068a6590ce007f9adcfd499d253455e45b442f1e50af90
 
 Complete: 44; unsupported (not published): 0.
 
@@ -64,8 +64,8 @@ Counts are deduplicated rule atoms, not guaranteed newly covered hostnames. Sour
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
 | geosite-ai-alibaba | vpsdance-ai | 11 | 11 |
-| geosite-ai-all | sagernet | 224 | 224 |
-| geosite-ai-all | loyalsoldier | 228 | 4 |
+| geosite-ai-all | sagernet | 228 | 228 |
+| geosite-ai-all | loyalsoldier | 228 | 0 |
 | geosite-ai-all | metacubex | 228 | 0 |
 | geosite-ai-all | vpsdance-ai | 429 | 252 |
 | geosite-ai-amazon | vpsdance-ai | 16 | 16 |
@@ -94,7 +94,7 @@ Counts are deduplicated rule atoms, not guaranteed newly covered hostnames. Sour
 | geosite-apple@cn | sagernet | 302 | 302 |
 | geosite-apple@cn | loyalsoldier | 302 | 0 |
 | geosite-apple@cn | metacubex | 302 | 0 |
-| geosite-cn | sagernet | 9683 | 9683 |
+| geosite-cn | sagernet | 9680 | 9680 |
 | geosite-cn | loyalsoldier | 110173 | 103528 |
 | geosite-cn | metacubex | 110177 | 2412 |
 | geosite-disney | sagernet | 223 | 223 |
@@ -102,10 +102,10 @@ Counts are deduplicated rule atoms, not guaranteed newly covered hostnames. Sour
 | geosite-disney | metacubex | 225 | 0 |
 | geoip-cn | geoip-cn | 8101 | 8101 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
-| geosite-geolocation-!cn | sagernet | 24016 | 24016 |
-| geosite-geolocation-!cn | loyalsoldier | 27449 | 3816 |
-| geosite-geolocation-!cn | metacubex | 27406 | 3 |
-| geosite-geolocation-cn | sagernet | 9682 | 9682 |
+| geosite-geolocation-!cn | sagernet | 24026 | 24026 |
+| geosite-geolocation-!cn | loyalsoldier | 27455 | 3814 |
+| geosite-geolocation-!cn | metacubex | 27412 | 3 |
+| geosite-geolocation-cn | sagernet | 9679 | 9679 |
 | geosite-geolocation-cn | loyalsoldier | 5577 | 8 |
 | geosite-geolocation-cn | metacubex | 5577 | 0 |
 | geosite-github | sagernet | 64 | 64 |
@@ -147,7 +147,7 @@ Counts are deduplicated rule atoms, not guaranteed newly covered hostnames. Sour
 | geosite-youtube | sagernet | 178 | 178 |
 | geosite-youtube | loyalsoldier | 178 | 1 |
 | geosite-youtube | metacubex | 178 | 0 |
-| geosite-ai-!cn | sagernet | 224 | 224 |
-| geosite-ai-!cn | loyalsoldier | 228 | 4 |
+| geosite-ai-!cn | sagernet | 228 | 228 |
+| geosite-ai-!cn | loyalsoldier | 228 | 0 |
 | geosite-ai-!cn | metacubex | 228 | 0 |
 | geosite-ai-!cn | vpsdance-ai | 356 | 180 |
