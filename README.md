@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: fa09224563d9e643bd068a6590ce007f9adcfd499d253455e45b442f1e50af90
+Source fingerprint: b3ce4f6016c9cb79c1c4724b87ea0c5df961c77429f4cff0875eef41f63c83be
 
 Complete: 44; unsupported (not published): 0.
 
@@ -95,8 +95,8 @@ Counts are deduplicated rule atoms, not guaranteed newly covered hostnames. Sour
 | geosite-apple@cn | loyalsoldier | 302 | 0 |
 | geosite-apple@cn | metacubex | 302 | 0 |
 | geosite-cn | sagernet | 9680 | 9680 |
-| geosite-cn | loyalsoldier | 110173 | 103528 |
-| geosite-cn | metacubex | 110177 | 2412 |
+| geosite-cn | loyalsoldier | 109489 | 102845 |
+| geosite-cn | metacubex | 110177 | 3076 |
 | geosite-disney | sagernet | 223 | 223 |
 | geosite-disney | loyalsoldier | 225 | 2 |
 | geosite-disney | metacubex | 225 | 0 |

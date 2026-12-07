@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "fa09224563d9e643bd068a6590ce007f9adcfd499d253455e45b442f1e50af90",
+  "upstream_revision": "b3ce4f6016c9cb79c1c4724b87ea0c5df961c77429f4cff0875eef41f63c83be",
   "decoder": "sing-box version 1.14.4",
   "complete": 44,
   "unsupported": 0,
@@ -101,7 +101,7 @@
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
-      "sha256": "e4be235ddc3c87ba8dae362a54dc0c2e6e95ed219387d7563b8140c33f6e1b21",
+      "sha256": "74b9bfa22098c8a248e20870cf7f2a720d30e6fb778a93a9dfeb57ddd2b2c450",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -113,7 +113,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "96d7213b0ac12facf99e85375b02b2c719b20b931260957147fbc9f96d535e8e",
+      "sha256": "f402a9bbbb6de7a1dc3db1fd60f3b78f5f15e974f1d64085ff9e88ac93b98a68",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -151,7 +151,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "cbee24fb40e43fc607135a90c33349de815c16ca791eda9644c963eb615d94bc",
+      "sha256": "b0c4e1435f37c1db9ced89d706e427d69fae7be586cbf9593d9f00e8eb583e37",
       "labels": {
         "adobe-firefly": {
           "provider": "adobe-firefly",
@@ -1959,18 +1959,18 @@
         {
           "id": "loyalsoldier",
           "category": "cn",
-          "entries": 110173,
-          "added_entries": 103528
+          "entries": 109489,
+          "added_entries": 102845
         },
         {
           "id": "metacubex",
           "category": "cn",
           "entries": 110177,
-          "added_entries": 2412
+          "added_entries": 3076
         }
       ],
       "status": "complete",
-      "rules": 115619,
+      "rules": 115600,
       "ruleset": "ruleset/geosite-cn.list",
       "script": "scripts/srs-regex-37d00eb58f97e30b.js",
       "script_name": "srs-regex-37d00eb58f97e30b",
