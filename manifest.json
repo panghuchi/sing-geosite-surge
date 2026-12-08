@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "b3ce4f6016c9cb79c1c4724b87ea0c5df961c77429f4cff0875eef41f63c83be",
+  "upstream_revision": "b992f60da94e1c78dbefdd97a0a53f3089afaadf477d7249361b66a603126558",
   "decoder": "sing-box version 1.14.4",
   "complete": 44,
   "unsupported": 0,
@@ -101,7 +101,7 @@
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
-      "sha256": "74b9bfa22098c8a248e20870cf7f2a720d30e6fb778a93a9dfeb57ddd2b2c450",
+      "sha256": "a663d9d784d01d49cf4fdd1bde073fa84f4fb831696fe098c04eda88ef886784",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -113,7 +113,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "f402a9bbbb6de7a1dc3db1fd60f3b78f5f15e974f1d64085ff9e88ac93b98a68",
+      "sha256": "2c32b3a1d6005b315807a16eef9a12dae148a472658d9954e675edd216ca2002",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -151,7 +151,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "b0c4e1435f37c1db9ced89d706e427d69fae7be586cbf9593d9f00e8eb583e37",
+      "sha256": "1cefe01a33d7e41ebed7a1dd492e4f438c7610a26a6cad199fc4a06906f2e0bf",
       "labels": {
         "adobe-firefly": {
           "provider": "adobe-firefly",
