@@ -27,6 +27,15 @@ def prepare(source, target):
                        current['categories'].get(name, {}).get('status') != 'complete']
         if regressions:
             raise ValueError('previously published categories became unsupported or disappeared; keeping old publication: ' + ', '.join(regressions))
+    if old_path.exists():
+        for name, result in previous.get('outputs', {}).items():
+            if name == 'surge':
+                continue  # checked above, including explicit same-content renames
+            now = current.get('outputs', {}).get(name, {}).get('categories', {})
+            regressions = [tag for tag, entry in result['categories'].items()
+                           if entry['status'] == 'complete' and now.get(tag, {}).get('status') != 'complete']
+            if regressions:
+                raise ValueError(name + ' compatibility regressed; keeping old publication: ' + ', '.join(regressions))
     for path in target.iterdir():
         if path.name == '.git':
             continue
@@ -39,7 +48,8 @@ def prepare(source, target):
     (target / 'status.json').write_text(json.dumps({
         'checked_at': datetime.now(timezone.utc).isoformat(),
         'upstream_revision': current['upstream_revision'],
-        'complete': current['complete'], 'unsupported': current['unsupported']
+        'complete': current['complete'], 'unsupported': current['unsupported'],
+        'outputs': {name: {key: result[key] for key in ('complete','unsupported')} for name,result in current.get('outputs',{}).items()}
     }, indent=2) + '\n')
 
 

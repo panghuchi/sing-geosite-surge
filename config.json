@@ -368,5 +368,16 @@
   ],
   "renames": {
     "geosite-category-ai-!cn": "geosite-ai-!cn"
+  },
+  "outputs": {
+    "surge": {
+      "mode": "native",
+      "on_incompatible": "error"
+    },
+    "anywhere": {
+      "mode": "strict",
+      "on_incompatible": "report",
+      "max_rules": 100000
+    }
   }
 }

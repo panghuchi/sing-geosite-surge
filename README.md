@@ -1,6 +1,6 @@
 # sing-geosite-surge
 
-可配置的多源规则构建器：读取规则源，经格式适配、合并去重后，生成 Surge 订阅文件。每天北京时间 **07:23** 通过 GitHub Actions 更新。
+可配置的多源规则构建器：读取规则源，经格式适配、合并去重后，生成 Surge 和严格兼容的 Anywhere 订阅文件。每天北京时间 **07:23** 通过 GitHub Actions 更新。
 
 [查看生成的规则与报告](https://github.com/panghuchi/sing-geosite-surge/tree/rules) · [手动运行](https://github.com/panghuchi/sing-geosite-surge/actions)
 
@@ -33,7 +33,7 @@ config.json
 | 源适配 | 下载并解析特定格式，输出统一规则；不生成 Surge 文件 | `scripts/sources.py`、`scripts/geosite_dat.py` |
 | 聚合 | 按标签或成员选择组成总集和厂商集，不写厂商专属分支 | `scripts/aggregation.py` |
 | 合并 | 对同一目标分类的统一规则做规范化、合并去重，并记录贡献 | `scripts/merging.py` |
-| 装配 | 将合并后的规则生成 RULE-SET、DOMAIN-SET、脚本模块和报告 | `scripts/convert.py`、`scripts/regex_tools.py` |
+| 装配 | 通过格式注册表分发给独立输出器，生成各客户端产物和报告 | `scripts/exporters.py`、`scripts/surge_renderer.py`、`scripts/anywhere_renderer.py` |
 | 发布 | 检查覆盖范围是否回退，再更新 rules 分支 | `scripts/publish.py` |
 
 主流程不硬编码 SagerNet、Loyalsoldier 或 MetaCubeX。Geosite、GeoIP 的 SRS 都复用同一个适配器。增加同格式源只改配置；增加新格式才扩展适配器注册表 `ADAPTERS`，合并与输出逻辑不需要跟着修改。
@@ -224,3 +224,74 @@ python3 -m unittest discover -s tests -v
 产物包括 `ruleset/`、可选的 `domainset/`、正则脚本与模块、`manifest.json`、检查状态及报告。报告提供每个目标的下载链接和模块依赖。
 
 数据及测试样本保留各上游授权要求。格式依据：[V2Ray protobuf](https://github.com/v2fly/v2ray-core/blob/master/app/router/routercommon/common.proto)、[Surge 域名规则](https://manual.nssurge.com/rules/domain.html)、[规则脚本](https://manual.nssurge.com/scripting/rule.html)。数据来源：[SagerNet/sing-geosite](https://github.com/SagerNet/sing-geosite)、[Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat)、[MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)、[SagerNet/sing-geoip](https://github.com/SagerNet/sing-geoip)、[Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip)。
+
+
+## Anywhere Proxy 严格输出
+
+同一份源数据、聚合配置和合并结果现在通过两个独立输出器生成：
+
+```text
+来源适配 → 统一规则 → 分类聚合、合并去重 → 输出器注册表
+                                         ├─ Surge：ruleset/、domainset/、正则脚本
+                                         └─ Anywhere：anywhere/*.arrs
+```
+
+Anywhere **不作为新数据源**，也不从 Surge `.list` 二次反向解析；`scripts/anywhere_renderer.py` 直接消费统一规则。新增其他客户端格式时，在 `scripts/exporters.py` 注册具有 `validate_options`、`render`、`finalize` 接口的输出器即可，源和聚合逻辑不需要改动。`convert.convert` 保留为原 Surge 转换函数的兼容入口。
+
+### 配置与严格性的含义
+
+```json
+{
+  "outputs": {
+    "surge": {"mode": "native", "on_incompatible": "error"},
+    "anywhere": {"mode": "strict", "on_incompatible": "report", "max_rules": 100000}
+  }
+}
+```
+
+- `mode: strict`：只输出能等价表达完整分类的文件；不会把精确域名扩大为后缀，不会静默丢掉正则、进程或 ASN。Anywhere 目前只实现 strict 模式。
+- `on_incompatible: report`：不兼容的**整个分类**不生成 `.arrs`，在报告中列出原因、数量和样例；其他兼容分类及 Surge 正常生成。
+- `on_incompatible: error`：任一分类不兼容就阻止整次构建，不输出半成品。
+- `max_rules`：单个 `.arrs` 最多 100000 条，可配置更小值；超过时无损拆为 `_01.arrs`、`_02.arrs` 等。导入该分类时必须订阅所有分片，并给它们设置相同策略。
+
+这是**各分类匹配条件**的严格转换，不保证不同客户端的全局优先级、策略或网络行为完全相同。策略在 Anywhere 中指定，文件不写入强制直连或代理目标。
+
+### 能力及安全消冗
+
+依据当前产品路由文档及实际 `RoutingRuleType`/导入器实现，使用以下四种编号：
+
+| 类型 | .arrs 编号 | 处理 |
+| --- | --- | --- |
+| IPv4 CIDR | 0 | 规范化并合并等价的地址区间 |
+| IPv6 CIDR | 1 | 规范化并合并等价的地址区间 |
+| 域名后缀 | 2 | 保留根域名及子域名匹配语义 |
+| 域名关键词 | 3 | 保留子串匹配 |
+
+精确域名、仅子域名后缀、域名正则、进程、ASN 没有相应原生类型。以下情况可证明等价，因此不会误判为不兼容：
+
+- 精确域名已被同集后缀或关键词覆盖，可以安全省略。
+- 精确根域名与 `.example.com` 子域名后缀同时存在，可等价合成 `2, example.com`。
+- 子域名后缀已被同集更上层的后缀覆盖，可以省略。
+- 父后缀覆盖的子后缀和重复 IP 区间可以压缩，不改变匹配范围。
+
+除此之外，遇到不能表达的条件就拒绝该分类；不会把正则近似改成关键词，也不会输出看似完整的残缺规则。规则仓库 README 对进程支持的描述与产品代码存在差异，目前以实际枚举和解析器为准，进程条件拒绝转换。
+
+### 文件、报告与发布保护
+
+例如：
+
+```text
+anywhere/geosite-telegram.arrs
+anywhere/geoip-telegram.arrs
+anywhere/geosite-paypal@cn.arrs
+```
+
+可将 Raw URL 作为 Anywhere 规则订阅导入，随后在应用中指定策略。最终可用分类以 `rules` 分支报告中 `anywhere` 一节为准；**不能假设 Surge 有某分类，Anywhere 就一定也有**。初次实测的44个分类中，13个可等价表达、31个不兼容，包括部分 AI 总集和厂商集。
+
+`manifest.json` 保留原有 Surge 顶层字段，并新增 `outputs.surge`、`outputs.anywhere`。每种格式有独立的成功/失败数量和分类状态；Anywhere 成功项的 `files` 列出全部文件/分片，失败项的 `issues` 记录条件类型、条数和样例。`status.json` 同时记录两种格式的计数。
+
+发布器会检查已成功发布的 Anywhere 分类：如果后续变成不兼容或消失，阻止本次发布，保留旧版，避免静默撤掉已有订阅。初次就不支持的分类仅进入报告，不影响其他分类。源下载、解析和 Surge 严格转换失败仍阻止发布。
+
+测试覆盖精确域名不能扩大匹配、前导点语义、关键词覆盖、IP区间压缩、分片完整性、双格式隔离及发布回退保护。新增输出器后，还用同一份真实源数据对比原 Surge 输出，规则与脚本字节保持一致，并通过 Surge CLI 离线配置检查。Anywhere 尚未进行客户端实机导入验证。
+
+格式依据：[Anywhere 官方路由文档](https://github.com/NodePassProject/Anywhere/blob/main/Documentations/Routing.md)、[实际规则枚举](https://github.com/NodePassProject/Anywhere/blob/main/Shared/Models/RoutingRule.swift)、[导入解析器](https://github.com/NodePassProject/Anywhere/blob/main/Anywhere/Views/Pages/Routing/RoutingRuleParser.swift)。参考规则示例：[Google.arrs](https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Google.arrs)。
