@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: 8e0e32967d0dc89ea57cfbb4f4de16141bf98c1d993ed69f2ce279de96d3eba7
+Source fingerprint: ff50b46e93f4e3a2df93e189c1480bfcb7331a08e4d843ffa4fbc08e8afe8c28
 
 ## surge
 
@@ -301,7 +301,7 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-ai-alibaba | vpsdance-ai | 11 | 11 |
 | geosite-ai-all | sagernet | 228 | 228 |
 | geosite-ai-all | loyalsoldier | 230 | 2 |
-| geosite-ai-all | metacubex | 228 | 0 |
+| geosite-ai-all | metacubex | 230 | 0 |
 | geosite-ai-all | vpsdance-ai | 429 | 250 |
 | geosite-ai-amazon | vpsdance-ai | 16 | 16 |
 | geosite-ai-anthropic | vpsdance-ai | 52 | 52 |
@@ -339,10 +339,10 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geoip-telegram | geoip-telegram | 12 | 12 |
 | geosite-geolocation-!cn | sagernet | 24026 | 24026 |
 | geosite-geolocation-!cn | loyalsoldier | 27454 | 3820 |
-| geosite-geolocation-!cn | metacubex | 27412 | 6 |
+| geosite-geolocation-!cn | metacubex | 27411 | 3 |
 | geosite-geolocation-cn | sagernet | 9679 | 9679 |
 | geosite-geolocation-cn | loyalsoldier | 5575 | 8 |
-| geosite-geolocation-cn | metacubex | 5577 | 0 |
+| geosite-geolocation-cn | metacubex | 5576 | 1 |
 | geosite-github | sagernet | 64 | 64 |
 | geosite-github | loyalsoldier | 66 | 2 |
 | geosite-github | metacubex | 66 | 0 |
@@ -384,5 +384,5 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-youtube | metacubex | 178 | 0 |
 | geosite-ai-!cn | sagernet | 228 | 228 |
 | geosite-ai-!cn | loyalsoldier | 230 | 2 |
-| geosite-ai-!cn | metacubex | 228 | 0 |
+| geosite-ai-!cn | metacubex | 230 | 0 |
 | geosite-ai-!cn | vpsdance-ai | 356 | 180 |
