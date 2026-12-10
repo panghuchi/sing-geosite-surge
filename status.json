@@ -1,6 +1,16 @@
 {
-  "checked_at": "2026-12-09T07:45:02.974680+00:00",
-  "upstream_revision": "30b875f78db18b8a31964270112ee26d8fd477a4140db96ba65d15f15ac23aea",
+  "checked_at": "2026-12-10T10:00:39.653156+00:00",
+  "upstream_revision": "8e0e32967d0dc89ea57cfbb4f4de16141bf98c1d993ed69f2ce279de96d3eba7",
   "complete": 44,
-  "unsupported": 0
+  "unsupported": 0,
+  "outputs": {
+    "surge": {
+      "complete": 44,
+      "unsupported": 0
+    },
+    "anywhere": {
+      "complete": 13,
+      "unsupported": 31
+    }
+  }
 }

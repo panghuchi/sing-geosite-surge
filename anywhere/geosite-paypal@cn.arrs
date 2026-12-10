@@ -1,0 +1,15 @@
+# Strict Anywhere Routing Rule Set
+# No approximate conversion or skipped conditions.
+name = geosite-paypal@cn
+2, anfutong.cn
+2, anfutong.com.cn
+2, beibao.cn
+2, beibao.com.cn
+2, paypal.com.cn
+2, paypal.net.cn
+2, paypal.org.cn
+2, paypalcommunity.cn
+2, paypalhere.cn
+2, paypalhere.com.cn
+2, xn--bnq297cix3a.cn
+2, xoom.net.cn

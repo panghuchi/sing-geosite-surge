@@ -1,0 +1,15 @@
+# Strict Anywhere Routing Rule Set
+# No approximate conversion or skipped conditions.
+name = geosite-reddit
+2, redd.it
+2, reddit.app.link
+2, reddit.com
+2, reddit.map.fastly.net
+2, redditblog.com
+2, reddithelp.com
+2, redditinc.com
+2, redditmail.com
+2, redditmedia.com
+2, redditspace.com
+2, redditstatic.com
+2, redditstatus.com

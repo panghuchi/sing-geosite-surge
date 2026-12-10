@@ -1,0 +1,6 @@
+# Strict Anywhere Routing Rule Set
+# No approximate conversion or skipped conditions.
+name = geosite-ai-xiaomi
+2, miaibox.com
+2, xiaoaiassist.com
+2, xiaomimimo.com

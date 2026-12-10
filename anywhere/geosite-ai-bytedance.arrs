@@ -1,0 +1,37 @@
+# Strict Anywhere Routing Rule Set
+# No approximate conversion or skipped conditions.
+name = geosite-ai-bytedance
+2, abtestvm-sg.bytedance.com
+2, bytegate-sg.byteintlapi.com
+2, byteoversea.com
+2, cici.com
+2, ciciai.com
+2, ciciaicdn.com
+2, coze.cn
+2, coze.com
+2, cozeapp.net
+2, cozebaas.cn
+2, cozebuild.com
+2, cozecdn.com
+2, cozedeploy.com
+2, cozefn.cn
+2, cozeide.cn
+2, cozesdk.com
+2, doudou.com
+2, lf3-static.bytednsdoc.com
+2, marscode.cn
+2, marscode.com
+2, marscode.com.cn
+2, mcbaas.work
+2, mcdemo.show
+2, mchost.guru
+2, mcprev.cn
+2, sf16-short-sg.bytedapm.com
+2, starling.zijieapi.com
+2, tcwqqdy.guru
+2, trae.ai
+2, trae.cn
+2, trae.com.cn
+2, trae.guru
+2, tron-sg.bytelemon.com
+2, yoma.cn

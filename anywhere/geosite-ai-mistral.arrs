@@ -1,0 +1,4 @@
+# Strict Anywhere Routing Rule Set
+# No approximate conversion or skipped conditions.
+name = geosite-ai-mistral
+2, mistral.ai

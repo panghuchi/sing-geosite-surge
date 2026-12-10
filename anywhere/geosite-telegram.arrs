@@ -1,0 +1,24 @@
+# Strict Anywhere Routing Rule Set
+# No approximate conversion or skipped conditions.
+name = geosite-telegram
+2, cdn-telegram.org
+2, comments.app
+2, contest.com
+2, fragment.com
+2, graph.org
+2, quiz.directory
+2, t.me
+2, tdesktop.com
+2, telega.one
+2, telegra.ph
+2, telegram-cdn.org
+2, telegram.dog
+2, telegram.me
+2, telegram.org
+2, telegram.space
+2, telesco.pe
+2, tg.dev
+2, ton.org
+2, toncenter.com
+2, tx.me
+2, usercontent.dev

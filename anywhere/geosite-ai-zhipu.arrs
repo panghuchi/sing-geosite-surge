@@ -1,0 +1,8 @@
+# Strict Anywhere Routing Rule Set
+# No approximate conversion or skipped conditions.
+name = geosite-ai-zhipu
+2, bigmodel.cn
+2, chatglm.cn
+2, z.ai
+2, zhipuai.cn
+2, zhipucn.com

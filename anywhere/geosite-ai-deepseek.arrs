@@ -1,0 +1,5 @@
+# Strict Anywhere Routing Rule Set
+# No approximate conversion or skipped conditions.
+name = geosite-ai-deepseek
+2, deepseek.com
+2, deepseeksvc.com
