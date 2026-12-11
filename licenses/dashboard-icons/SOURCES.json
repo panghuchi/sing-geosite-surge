@@ -369,5 +369,15 @@
       144,
       144
     ]
+  },
+  "anywhere-gfw.png": {
+    "source": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/GFW.arrs",
+    "header": "icon-light",
+    "sha256": "5a93f02613cf712ec23db925932a88554f5051a94d0a95e6ecded235ef2810eb",
+    "bytes": 20603,
+    "size": [
+      144,
+      144
+    ]
   }
 }
