@@ -504,18 +504,18 @@
       },
       "geosite-ai-all": {
         "name": "All AI",
-        "icon_light": "assets/icons/openai.png",
-        "icon_dark": "assets/icons/openai-light.png"
+        "icon_light": "assets/icons/anywhere-ai.png",
+        "icon_dark": "assets/icons/anywhere-ai.png"
       },
       "geosite-ai-!cn": {
         "name": "Global AI",
-        "icon_light": "assets/icons/openai.png",
-        "icon_dark": "assets/icons/openai-light.png"
+        "icon_light": "assets/icons/anywhere-ai.png",
+        "icon_dark": "assets/icons/anywhere-ai.png"
       },
       "geosite-ai-cn": {
         "name": "China AI",
-        "icon_light": "assets/icons/openai.png",
-        "icon_dark": "assets/icons/openai-light.png"
+        "icon_light": "assets/icons/anywhere-ai.png",
+        "icon_dark": "assets/icons/anywhere-ai.png"
       },
       "geosite-ai-openai": {
         "name": "OpenAI",
@@ -612,7 +612,8 @@
     },
     "notices": {
       "dashboard-icons/LICENSE": "assets/icons/LICENSE",
-      "dashboard-icons/SOURCES.json": "assets/icons/SOURCES.json"
+      "dashboard-icons/SOURCES.json": "assets/icons/SOURCES.json",
+      "anywhere-ai/NOTICE.txt": "assets/icons/ANYWHERE-AI-NOTICE.txt"
     }
   }
 }

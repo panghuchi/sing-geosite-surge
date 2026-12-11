@@ -1,0 +1,7 @@
+Anywhere AI collection icon
+
+Source: https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/AI.arrs
+Extracted unchanged from the icon-light header at the user's request.
+SHA-256: 782832cf35be1b2f6340f699a516c6e8fb19c498e2cd6de3324a363a44eec181
+Original artwork and trademark rights remain with their respective owners.
+The Homarr LICENSE in this directory applies to the Homarr assets, not this icon.
