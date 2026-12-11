@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/**', 'tests/**', 'config.json', 'requirements.txt', '.github/workflows/update.yml']
+    paths: ['scripts/**', 'tests/**', 'config.json', 'requirements.txt', 'assets/**', '.github/workflows/update.yml']
 permissions:
   contents: write
 concurrency:

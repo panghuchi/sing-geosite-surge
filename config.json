@@ -379,5 +379,215 @@
       "on_incompatible": "report",
       "max_rules": 100000
     }
+  },
+  "presentation": {
+    "defaults": {
+      "icon_light": "assets/icons/globe-dark.png",
+      "icon_dark": "assets/icons/globe-light.png"
+    },
+    "targets": {
+      "geosite-geolocation-!cn": {
+        "name": "Global Services"
+      },
+      "geosite-geolocation-cn": {
+        "name": "China Services"
+      },
+      "geosite-reddit": {
+        "name": "Reddit",
+        "icon_light": "assets/icons/reddit.png",
+        "icon_dark": "assets/icons/reddit.png"
+      },
+      "geosite-microsoft": {
+        "name": "Microsoft",
+        "icon_light": "assets/icons/microsoft.png",
+        "icon_dark": "assets/icons/microsoft.png"
+      },
+      "geosite-apple": {
+        "name": "Apple",
+        "icon_light": "assets/icons/apple.png",
+        "icon_dark": "assets/icons/apple-light.png"
+      },
+      "geosite-microsoft@cn": {
+        "name": "Microsoft CN",
+        "icon_light": "assets/icons/microsoft.png",
+        "icon_dark": "assets/icons/microsoft.png"
+      },
+      "geosite-apple@cn": {
+        "name": "Apple CN",
+        "icon_light": "assets/icons/apple.png",
+        "icon_dark": "assets/icons/apple-light.png"
+      },
+      "geosite-telegram": {
+        "name": "Telegram",
+        "icon_light": "assets/icons/telegram.png",
+        "icon_dark": "assets/icons/telegram.png"
+      },
+      "geoip-telegram": {
+        "name": "Telegram IP",
+        "icon_light": "assets/icons/telegram.png",
+        "icon_dark": "assets/icons/telegram.png"
+      },
+      "geosite-netflix": {
+        "name": "Netflix",
+        "icon_light": "assets/icons/netflix.png",
+        "icon_dark": "assets/icons/netflix.png"
+      },
+      "geosite-hbo": {
+        "name": "HBO",
+        "icon_light": "assets/icons/hbo.png",
+        "icon_dark": "assets/icons/hbo-light.png"
+      },
+      "geosite-disney": {
+        "name": "Disney+",
+        "icon_light": "assets/icons/disney-plus.png",
+        "icon_dark": "assets/icons/disney-plus.png"
+      },
+      "geosite-cn": {
+        "name": "China Domains"
+      },
+      "geoip-cn": {
+        "name": "China IP"
+      },
+      "geosite-paypal": {
+        "name": "PayPal",
+        "icon_light": "assets/icons/paypal.png",
+        "icon_dark": "assets/icons/paypal.png"
+      },
+      "geosite-paypal@cn": {
+        "name": "PayPal CN",
+        "icon_light": "assets/icons/paypal.png",
+        "icon_dark": "assets/icons/paypal.png"
+      },
+      "geosite-google": {
+        "name": "Google",
+        "icon_light": "assets/icons/google.png",
+        "icon_dark": "assets/icons/google.png"
+      },
+      "geosite-youtube": {
+        "name": "YouTube",
+        "icon_light": "assets/icons/youtube.png",
+        "icon_dark": "assets/icons/youtube.png"
+      },
+      "geosite-github": {
+        "name": "GitHub",
+        "icon_light": "assets/icons/github.png",
+        "icon_dark": "assets/icons/github-light.png"
+      },
+      "geosite-steam": {
+        "name": "Steam",
+        "icon_light": "assets/icons/steam.png",
+        "icon_dark": "assets/icons/steam.png"
+      },
+      "geosite-steam@cn": {
+        "name": "Steam CN",
+        "icon_light": "assets/icons/steam.png",
+        "icon_dark": "assets/icons/steam.png"
+      },
+      "geosite-ai-all": {
+        "name": "All AI"
+      },
+      "geosite-ai-!cn": {
+        "name": "Global AI"
+      },
+      "geosite-ai-cn": {
+        "name": "China AI"
+      },
+      "geosite-ai-openai": {
+        "name": "OpenAI",
+        "icon_light": "assets/icons/openai.png",
+        "icon_dark": "assets/icons/openai-light.png"
+      },
+      "geosite-ai-anthropic": {
+        "name": "Anthropic",
+        "icon_light": "assets/icons/anthropic.png",
+        "icon_dark": "assets/icons/anthropic-light.png"
+      },
+      "geosite-ai-google": {
+        "name": "Google AI",
+        "icon_light": "assets/icons/google-gemini.png",
+        "icon_dark": "assets/icons/google-gemini.png"
+      },
+      "geosite-ai-microsoft": {
+        "name": "Microsoft AI",
+        "icon_light": "assets/icons/microsoft-copilot.png",
+        "icon_dark": "assets/icons/microsoft-copilot.png"
+      },
+      "geosite-ai-bytedance": {
+        "name": "ByteDance AI"
+      },
+      "geosite-ai-alibaba": {
+        "name": "Alibaba AI",
+        "icon_light": "assets/icons/qwen.png",
+        "icon_dark": "assets/icons/qwen.png"
+      },
+      "geosite-ai-amazon": {
+        "name": "Amazon AI",
+        "icon_light": "assets/icons/amazon.png",
+        "icon_dark": "assets/icons/amazon-light.png"
+      },
+      "geosite-ai-meta": {
+        "name": "Meta AI",
+        "icon_light": "assets/icons/meta.png",
+        "icon_dark": "assets/icons/meta.png"
+      },
+      "geosite-ai-mistral": {
+        "name": "Mistral AI",
+        "icon_light": "assets/icons/mistral-ai.png",
+        "icon_dark": "assets/icons/mistral-ai.png"
+      },
+      "geosite-ai-deepseek": {
+        "name": "DeepSeek",
+        "icon_light": "assets/icons/deepseek.png",
+        "icon_dark": "assets/icons/deepseek.png"
+      },
+      "geosite-ai-moonshot": {
+        "name": "Moonshot AI",
+        "icon_light": "assets/icons/kimi-ai.png",
+        "icon_dark": "assets/icons/kimi-ai.png"
+      },
+      "geosite-ai-zhipu": {
+        "name": "Zhipu AI",
+        "icon_light": "assets/icons/z-ai.png",
+        "icon_dark": "assets/icons/z-ai.png"
+      },
+      "geosite-ai-minimax": {
+        "name": "MiniMax",
+        "icon_light": "assets/icons/minimax.png",
+        "icon_dark": "assets/icons/minimax.png"
+      },
+      "geosite-ai-tencent": {
+        "name": "Tencent AI"
+      },
+      "geosite-ai-baidu": {
+        "name": "Baidu AI",
+        "icon_light": "assets/icons/baidu.png",
+        "icon_dark": "assets/icons/baidu.png"
+      },
+      "geosite-ai-xiaomi": {
+        "name": "Xiaomi AI",
+        "icon_light": "assets/icons/xiaomi-global.png",
+        "icon_dark": "assets/icons/xiaomi-global.png"
+      },
+      "geosite-ai-cursor": {
+        "name": "Cursor"
+      },
+      "geosite-ai-perplexity": {
+        "name": "Perplexity",
+        "icon_light": "assets/icons/perplexity.png",
+        "icon_dark": "assets/icons/perplexity-light.png"
+      },
+      "geosite-ai-midjourney": {
+        "name": "Midjourney",
+        "icon_light": "assets/icons/midjourney.png",
+        "icon_dark": "assets/icons/midjourney-light.png"
+      },
+      "geosite-ai-windsurf": {
+        "name": "Windsurf"
+      }
+    },
+    "notices": {
+      "dashboard-icons/LICENSE": "assets/icons/LICENSE",
+      "dashboard-icons/SOURCES.json": "assets/icons/SOURCES.json"
+    }
   }
 }

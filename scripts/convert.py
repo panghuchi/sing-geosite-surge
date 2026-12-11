@@ -12,6 +12,7 @@ import tempfile
 from sources import load_sources
 from merging import merge_category
 from aggregation import project_sources
+from presentation import prepare as prepare_presentation, for_target
 
 
 from surge_renderer import convert, Unsupported
@@ -25,9 +26,10 @@ def write_lines(path, lines):
 
 def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, aliases=None,
           base_url='https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules',
-          output_paths=None, renames=None, outputs=None):
+          output_paths=None, renames=None, outputs=None, presentation=None):
     """Merge once, resolve target names, then dispatch independent exporters."""
     base_url = base_url.rstrip('/')
+    presentation = presentation or {}
     output_paths, renames = output_paths or {}, renames or {}
     outputs = outputs or {'surge': {'on_incompatible': 'error' if strict else 'report'}}
     if any(name not in EXPORTERS for name in outputs) or 'surge' not in outputs:
@@ -77,7 +79,7 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
             entries = {}
             for tag, plan in plans.items():
                 try:
-                    artifacts, entry = exporter.render(plan['document'],tag,plan['stem'],plan['identity'],options)
+                    artifacts, entry = exporter.render(plan['document'],tag,plan['stem'],plan['identity'],dict(options,presentation=for_target(presentation,tag)))
                 except exporter.Incompatible as error:
                     artifacts = {}
                     entry = {'status':'unsupported', 'reason':str(error)}
@@ -104,6 +106,7 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
         manifest = {'upstream':'config.json', 'upstream_revision':revision, 'decoder':version,
                     'complete':surge['complete'], 'unsupported':surge['unsupported'], 'sources':metadata,
                     'categories':surge['categories'], 'outputs':results}
+        artifact_paths.update(presentation.get('notices',{}))
         for path, content in artifact_paths.items():
             write_lines(publish/path,[content.rstrip()])
         for source in loaded_sources:
@@ -155,7 +158,8 @@ def main():
         sources = project_sources(sources, config.get('aggregations', []))
         build(sources, args.output, args.sing_box, args.workers,
               args.strict or config.get('strict', True), config.get('aliases'),
-              config.get('publish_base_url', 'https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules'), config.get('output_paths'), config.get('renames'), config.get('outputs'))
+              config.get('publish_base_url', 'https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules'), config.get('output_paths'), config.get('renames'), config.get('outputs'),
+              prepare_presentation(config.get('presentation',{}), Path(args.config).resolve().parent))
     except (ValueError, KeyError, OSError, subprocess.SubprocessError) as error:
         parser.exit(1, f'Build failed (no publication): {error}\n')
 

@@ -3,6 +3,8 @@ from collections import Counter
 import ipaddress
 import re
 from merging import rule_entries
+import base64
+from presentation import validate_png
 
 
 DEFAULT_MODE = 'strict'
@@ -35,6 +37,15 @@ def covered(domain,suffixes,keywords):
 
 def render(document,tag,stem,identity,options):
     validate_options(options)
+    appearance=options.get('presentation',{})
+    display_name=appearance.get('name',tag)
+    if not isinstance(display_name,str) or not display_name.strip() or any(c in display_name for c in '\r\n'):
+        raise ValueError('invalid Anywhere display name')
+    icons=[]
+    for key in ('icon-light','icon-dark'):
+        if key in appearance:
+            validate_png(base64.b64decode(appearance[key],validate=True))
+            icons.append(key+' = '+appearance[key])
     atoms=rule_entries(document)
     suffixes={host(v) for k,v in atoms if k=='domain_suffix' and not v.startswith('.')}
     exact={host(v) for k,v in atoms if k=='domain'}
@@ -71,11 +82,12 @@ def render(document,tag,stem,identity,options):
     for index,chunk in enumerate(chunks,1):
         suffix=f'_{index:02d}' if len(chunks)>1 else ''
         path='anywhere/'+stem+suffix+'.arrs'
-        name=tag+(f' ({index}/{len(chunks)})' if len(chunks)>1 else '')
-        lines=['# Strict Anywhere Routing Rule Set', '# No approximate conversion or skipped conditions.',f'name = {name}']
+        name=display_name+(f' ({index}/{len(chunks)})' if len(chunks)>1 else '')
+        lines=['# Strict Anywhere Routing Rule Set', '# No approximate conversion or skipped conditions.',f'name = {name}']+icons
         lines += [f'{kind}, {value}' for kind,value in chunk]
         artifacts[path]='\n'.join(lines)+'\n'
     metadata={'status':'complete','rules':len(rows),'files':list(artifacts),'parts':len(chunks),
+              'display_name':display_name,'icons':[key for key in ('icon-light','icon-dark') if key in appearance],
               'source_rules':len(atoms),'redundant_rules_removed':len(atoms)-len(rows)}
     return artifacts,metadata
 

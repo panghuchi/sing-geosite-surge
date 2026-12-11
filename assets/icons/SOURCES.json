@@ -1,0 +1,353 @@
+{
+  "globe.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/globe.png",
+    "sha256": "0254c296eff79b49e6edd062d6e6cbf8902ca86713a1dafaf3e37e0f8b030c3d",
+    "bytes": 29100,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "globe-light.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/globe-light.png",
+    "sha256": "2fbe518172b24aad2dff7ac70e9ffbf4bcdc25225736a7f5e8021019d5e19035",
+    "bytes": 27037,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "globe-dark.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/globe-dark.png",
+    "sha256": "cce38e8257c446cb1eebc0e90c7809c9d3c6a63277a6b270b3097f1d0561613d",
+    "bytes": 29063,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "reddit.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/reddit.png",
+    "sha256": "d1eda6164d659f19ebf93964589a689224a3cb26df7331eea10a910544447ef5",
+    "bytes": 22054,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "telegram.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/telegram.png",
+    "sha256": "8c650d14ca47eb6fd72aa3347d9d5f284016b7eae1e3b9606555b354db9387f3",
+    "bytes": 21991,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "hbo.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/hbo.png",
+    "sha256": "c658df9688f303eb8f35a8e7e11faf17f831d123ce56d795a51be8ebe85d5f0b",
+    "bytes": 22381,
+    "size": [
+      1243,
+      512
+    ]
+  },
+  "hbo-light.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/hbo-light.png",
+    "sha256": "dc8f49f0f9d024ed6ef95f900c4e70b092f48c20b7f97ddcd48f27b0427ad66b",
+    "bytes": 24447,
+    "size": [
+      1243,
+      512
+    ]
+  },
+  "paypal.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/paypal.png",
+    "sha256": "e2ca5ac17f9c7f3e58e19abd3c87e577479468438513b58edb6b7a50ceea0097",
+    "bytes": 15615,
+    "size": [
+      434,
+      512
+    ]
+  },
+  "deepseek.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/deepseek.png",
+    "sha256": "576bc6c1a2d1af09a163a352e70a327a2212d42e9c361db02a7f2833b2096bb2",
+    "bytes": 29563,
+    "size": [
+      695,
+      512
+    ]
+  },
+  "midjourney.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/midjourney.png",
+    "sha256": "d25d7755998526a02e533c7eb751483d4335b1fdb00f32e655c9f0f7c841c1ed",
+    "bytes": 42141,
+    "size": [
+      614,
+      512
+    ]
+  },
+  "midjourney-light.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/midjourney-light.png",
+    "sha256": "058d3eb18feede0eddaf3589b702f975038b994f9961ccbe524666dd8104446e",
+    "bytes": 16140,
+    "size": [
+      614,
+      512
+    ]
+  },
+  "mistral-ai.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/mistral-ai.png",
+    "sha256": "d9edbf2f98e992e1888289a39111d1e1808c20e4d7fd36e6139e6fcd24ec6381",
+    "bytes": 7875,
+    "size": [
+      723,
+      512
+    ]
+  },
+  "kimi-ai.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/kimi-ai.png",
+    "sha256": "df1083c0d0709920140232744f4b6ff80c38ebb85f4c16fa069a135a252c6256",
+    "bytes": 10165,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "xiaomi-global.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/xiaomi-global.png",
+    "sha256": "af47a2ac0784b862d57cfe3f6cfc3e6e8a5a8850f7fff31f7cb672ebe6c88e47",
+    "bytes": 11958,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "z-ai.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/z-ai.png",
+    "sha256": "997314d277b954abe3fdedea3cad398d27959dfaa183e1537b65eb420185bd2a",
+    "bytes": 15962,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "openai.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/openai.png",
+    "sha256": "59b73281e42b95f2471201f55caae6c52932b38d069d612fb84c994a78fe12f2",
+    "bytes": 24170,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "openai-light.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/openai-light.png",
+    "sha256": "70eaf4253ca71300edd3d83d4feb1dc4ef368f5f769fdfe05d2563868cf4cd33",
+    "bytes": 29312,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "anthropic.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/anthropic.png",
+    "sha256": "863147fc0a9445b43a7d62393a582e37788834b2170e5e494263aa00ca199a62",
+    "bytes": 31261,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "anthropic-light.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/anthropic-light.png",
+    "sha256": "6e4175cb7168953e89c85bab9776c710375e228d4a1cfb50690f33d624cb3361",
+    "bytes": 13580,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "google.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/google.png",
+    "sha256": "f8aaaf308e14fef5864d7f5eab1b85990155998b6da4ff51dde5f5118afe5a5d",
+    "bytes": 20042,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "google-gemini.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/google-gemini.png",
+    "sha256": "e6c57fbb96f0bea6542cc8862e36f25d9f03ef2ecae9f274b0f80901817057ef",
+    "bytes": 104892,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "microsoft.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/microsoft.png",
+    "sha256": "611498739686cd019a1cd47f818e9bc6e3b7c44e324a264dd903af2fd9243a26",
+    "bytes": 2189,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "microsoft-copilot.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/microsoft-copilot.png",
+    "sha256": "5f7401f8e8f8c340015fb6409c9b74fd5c0344f6f9b9edf70d76a1f6372b21d2",
+    "bytes": 75894,
+    "size": [
+      563,
+      512
+    ]
+  },
+  "qwen.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/qwen.png",
+    "sha256": "183750e6f7b107473b28158d15c62b5fabb1edd2347e603fcb1579aa2fae3a23",
+    "bytes": 46966,
+    "size": [
+      518,
+      512
+    ]
+  },
+  "amazon.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/amazon.png",
+    "sha256": "91bce8152073af09fc713e59ad93678b81e130d56307f205078f9b895db76d13",
+    "bytes": 16400,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "amazon-light.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/amazon-light.png",
+    "sha256": "5814322e5d5adeb8e8b9cad280fd9ea17ebb3fb64aa1e8776fd070a6cdc40693",
+    "bytes": 17494,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "meta.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/meta.png",
+    "sha256": "6b61dd6f979e6e1d9e361edca7d2f87f890817cae73ba341acbfdf3e5d843543",
+    "bytes": 33882,
+    "size": [
+      771,
+      512
+    ]
+  },
+  "minimax.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/minimax.png",
+    "sha256": "dfda3d0c273785cdc657276e0c1ba1929615dbcc35b00413b7bf49362fa1947f",
+    "bytes": 15103,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "baidu.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/baidu.png",
+    "sha256": "6ba7093eb443451bf7ea0886792317165fd9f1c878edf977fe672613550322a8",
+    "bytes": 24638,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "perplexity.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/perplexity.png",
+    "sha256": "4ebc7dee57c10c0af783aff759db2647d70eeb1d1ecc26faf5ed8b11fdeb8e0c",
+    "bytes": 21280,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "perplexity-light.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/perplexity-light.png",
+    "sha256": "c86acc8fe63b32935cad7be91a665b4c4ab0d8f7e6e18eed6a7a8c46d693c8fe",
+    "bytes": 16477,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "github.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/github.png",
+    "sha256": "1ad6348921b99235d360b2153b33e68e077322ba28a34590fde9f793d4071a25",
+    "bytes": 21943,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "github-light.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/github-light.png",
+    "sha256": "0452d4b1de8656d8ae7724b9339246b512ddbceff91b99a3615a74e735bbc7aa",
+    "bytes": 17188,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "steam.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/steam.png",
+    "sha256": "85a46d68f46d5c019e71ebabd98ba016418d18ff2222932cdf35a2f8cddf08e4",
+    "bytes": 32064,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "apple.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/apple.png",
+    "sha256": "2287c6c6c4d166217e5ec3b786d103a6b88f91092df806646d1ce4dcab759ea1",
+    "bytes": 10362,
+    "size": [
+      417,
+      512
+    ]
+  },
+  "apple-light.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/apple-light.png",
+    "sha256": "922b91674e495a0bfe9c588f2923126a2ea8c757d6b8ba526a83dd7f003353a8",
+    "bytes": 11410,
+    "size": [
+      417,
+      512
+    ]
+  },
+  "youtube.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/youtube.png",
+    "sha256": "21712266fd01c447e36b4461ff86124735c483c8921252c011f0a43547031552",
+    "bytes": 11876,
+    "size": [
+      731,
+      512
+    ]
+  },
+  "disney-plus.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/disney-plus.png",
+    "sha256": "43cda8df5e8efe8450d633efb39450b467910ea8f8d4a4ece1ee0185d3a1895e",
+    "bytes": 27682,
+    "size": [
+      512,
+      512
+    ]
+  },
+  "netflix.png": {
+    "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/netflix.png",
+    "sha256": "f6fd02b1c4823ceb7d0782134d48f1ca0e418aff71f9fb0e84f09626c3566746",
+    "bytes": 10112,
+    "size": [
+      282,
+      512
+    ]
+  }
+}

@@ -295,3 +295,35 @@ anywhere/geosite-paypal@cn.arrs
 测试覆盖精确域名不能扩大匹配、前导点语义、关键词覆盖、IP区间压缩、分片完整性、双格式隔离及发布回退保护。新增输出器后，还用同一份真实源数据对比原 Surge 输出，规则与脚本字节保持一致，并通过 Surge CLI 离线配置检查。Anywhere 尚未进行客户端实机导入验证。
 
 格式依据：[Anywhere 官方路由文档](https://github.com/NodePassProject/Anywhere/blob/main/Documentations/Routing.md)、[实际规则枚举](https://github.com/NodePassProject/Anywhere/blob/main/Shared/Models/RoutingRule.swift)、[导入解析器](https://github.com/NodePassProject/Anywhere/blob/main/Anywhere/Views/Pages/Routing/RoutingRuleParser.swift)。参考规则示例：[Google.arrs](https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/Google.arrs)。
+
+
+## Anywhere 显示名称与图标
+
+`.arrs` 通过 `name`、`icon-light`、`icon-dark` 头字段显示名称和图标。配置中的 `presentation` 独立于规则源和匹配内容，例如：
+
+```json
+{
+  "presentation": {
+    "defaults": {
+      "icon_light": "assets/icons/globe-dark.png",
+      "icon_dark": "assets/icons/globe-light.png"
+    },
+    "targets": {
+      "geosite-reddit": {
+        "name": "Reddit",
+        "icon_light": "assets/icons/reddit.png",
+        "icon_dark": "assets/icons/reddit.png"
+      },
+      "geosite-ai-!cn": {"name": "Global AI"}
+    }
+  }
+}
+```
+
+当前全部目标使用英文显示名称，例如 `Reddit`、`Telegram`、`PayPal CN`、`All AI`、`Global AI`、`China AI`。订阅文件名及 URL 不变。浅色/深色主题可分别配置；没有专属图标时使用默认的 Globe 图标。每个分片都带有相同图标及带序号的显示名称。
+
+图标以 PNG 保存在仓库，构建时校验格式、尺寸、CRC及256KiB上限，再以 Base64 内嵌到 `.arrs`。构建和客户端导入都无需访问外部图标服务。`scripts/presentation.py` 编译元数据，输出器只接收编译结果；匹配规则、严格兼容判断和 Surge 文件不受影响。
+
+资源来自 [Homarr Dashboard Icons](https://github.com/homarr-labs/dashboard-icons)，原始地址、SHA-256和大小记录在 `assets/icons/SOURCES.json`；授权保存在 `assets/icons/LICENSE`，发布时同步到 `licenses/dashboard-icons/`。品牌图标的相关权利归各自权利人。
+
+**已安装订阅的更新行为：**当前 Anywhere 刷新操作会同步图标和规则，但不会覆盖已有名称。刷新订阅即可获取图标；旧名称需要在客户端手动修改，或删除旧条目后使用原 URL 重新导入。重新导入后请恢复该条目的策略设置，避免同时保留两份相同订阅。此行为依据 [客户端刷新实现](https://github.com/NodePassProject/Anywhere/blob/main/Shared/Operations/RoutingRuleSetOperations.swift)。
