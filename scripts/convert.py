@@ -28,7 +28,7 @@ def write_lines(path, lines):
 def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, aliases=None,
           base_url='https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules',
           output_paths=None, renames=None, outputs=None, presentation=None):
-    """Resolve names, select client sources, merge, then strictly render each client."""
+    """Resolve names, select client sources, merge, then render each client under its configured policies."""
     base_url = base_url.rstrip('/')
     presentation = presentation or {}
     output_paths, renames = output_paths or {}, renames or {}
@@ -107,7 +107,9 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
             if options.get('on_incompatible', 'report')=='error' and failures:
                 raise Unsupported(name+' publication blocked: '+json.dumps(failures,ensure_ascii=False))
             results[name] = {'mode':options.get('mode',exporter.DEFAULT_MODE), 'complete':complete,
-                             'unsupported':len(failures), 'categories':entries}
+                             'unsupported':len(failures),
+                             'with_skipped':sum(bool(e.get('skipped_rules')) for e in entries.values()),
+                             'categories':entries}
             for path, content in exporter.finalize(entries,base_url).items():
                 artifact_paths[path] = content
         # Preserve the original Surge manifest contract for existing consumers.
@@ -126,7 +128,9 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
         (publish/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         report = ['# Conversion report','',f'Source fingerprint: {revision}','']
         for name, result in results.items():
-            report += ['## '+name,'',f"Complete: {result['complete']}; incompatible (not published): {result['unsupported']}.",'']
+            report += ['## '+name,'',f"Generated: {result['complete']}; with skipped conditions: {result['with_skipped']}; incompatible (not published): {result['unsupported']}.",'']
+            if name == 'anywhere' and result['mode'] == 'domain-suffix':
+                report += ['Exact domains are mapped to suffixes (including subdomains). Unsupported conditions follow the configured error/skip policy; skipped entries are listed below.', '']
             if name=='surge':
                 report += ['SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Surge scripting.','']
             report += ['| Category | Files | Status | Sources |','| --- | --- | --- | --- |']
@@ -134,11 +138,23 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
                 paths = entry.get('files',[]) or [entry[k] for k in ('ruleset','domainset') if k in entry]
                 links = ', '.join(f'[{path}]({path})' for path in paths) or '—'
                 status = 'complete' + (' (SCRIPT)' if entry.get('script') else '') if entry['status']=='complete' else 'incompatible'
+                if entry.get('skipped_rules'):
+                    status = f"partial coverage (skipped {entry['skipped_rules']})"
                 source_ids = ', '.join(item['id'] for item in entry['contributions'])
                 report.append(f"| {tag} | {links} | {status} | {source_ids} ({entry['source_selection']}) |")
             for tag,entry in result['categories'].items():
+                expanded = entry.get('transformations', {}).get('exact_domain_to_suffix', [])
+                if expanded:
+                    report += ['', '### '+tag+' — domain expansion', '', f'{len(expanded)} exact domains mapped to suffixes:', '', '```text', *expanded, '```']
+                skipped = entry.get('skipped', {})
+                if skipped.get('counts'):
+                    report += ['', '### '+tag+' — skipped conditions', '', f"Partial coverage: {entry['skipped_rules']} unsupported conditions omitted."]
+                    for kind, values in skipped['values'].items():
+                        report += ['', f'#### {kind} ({len(values)})', '', '```text', *values, '```']
                 if entry['status']!='complete':
                     report += ['', '### '+tag,'','```text',entry['reason'],'```']
+                    for kind, values in entry.get('issues', {}).get('values', {}).items():
+                        report += ['', f'#### {kind} ({len(values)})', '', '```text', *values, '```']
             report.append('')
         report += ['## Source contributions','','Counts are canonical rule atoms, not newly covered hostnames.','',
                    '| Category | Source | Entries | Added entries |','| --- | --- | --- | --- |']
@@ -149,7 +165,7 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
         write_lines(publish/'README.md',report)
         output.parent.mkdir(parents=True,exist_ok=True)
         shutil.copytree(publish,output)
-    print('; '.join(f"{name}: {r['complete']} complete, {r['unsupported']} incompatible" for name,r in results.items()))
+    print('; '.join(f"{name}: {r['complete']} generated, {r['with_skipped']} with skipped conditions, {r['unsupported']} incompatible" for name,r in results.items()))
     return manifest
 
 

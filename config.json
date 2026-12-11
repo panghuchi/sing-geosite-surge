@@ -29,6 +29,14 @@
       "url_template": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-{category}.srs"
     },
     {
+      "id": "sagernet-anthropic",
+      "format": "sing-box-srs",
+      "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-anthropic.srs",
+      "targets": {
+        "ai-anthropic": "anthropic"
+      }
+    },
+    {
       "id": "loyalsoldier",
       "format": "v2ray-geosite",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat"
@@ -63,44 +71,6 @@
       "members_glob": "data/providers/*.yaml",
       "notice_paths": [
         "LICENSE"
-      ]
-    },
-    {
-      "id": "acl4ssr",
-      "format": "classical-rule-list",
-      "url_template": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/{category}.list",
-      "targets": {
-        "google": "Google",
-        "microsoft": "Microsoft",
-        "github": "Github",
-        "disney": "DisneyPlus",
-        "ai-openai": "OpenAi",
-        "ai-anthropic": "Claude"
-      },
-      "outputs": [
-        "anywhere"
-      ]
-    },
-    {
-      "id": "blackmatrix7-steam",
-      "format": "classical-rule-list",
-      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Steam/Steam.list",
-      "targets": {
-        "steam": "Steam"
-      },
-      "outputs": [
-        "anywhere"
-      ]
-    },
-    {
-      "id": "dler-netflix",
-      "format": "classical-rule-list",
-      "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Media/Netflix.list",
-      "targets": {
-        "netflix": "Netflix"
-      },
-      "outputs": [
-        "anywhere"
       ]
     }
   ],
@@ -413,35 +383,10 @@
       "on_incompatible": "error"
     },
     "anywhere": {
-      "mode": "strict",
+      "mode": "domain-suffix",
       "on_incompatible": "report",
       "max_rules": 100000,
-      "source_overrides": {
-        "geosite-google": [
-          "acl4ssr"
-        ],
-        "geosite-microsoft": [
-          "acl4ssr"
-        ],
-        "geosite-github": [
-          "acl4ssr"
-        ],
-        "geosite-disney": [
-          "acl4ssr"
-        ],
-        "geosite-ai-openai": [
-          "acl4ssr"
-        ],
-        "geosite-ai-anthropic": [
-          "acl4ssr"
-        ],
-        "geosite-steam": [
-          "blackmatrix7-steam"
-        ],
-        "geosite-netflix": [
-          "dler-netflix"
-        ]
-      }
+      "on_unsupported": "skip"
     }
   },
   "presentation": {

@@ -49,7 +49,7 @@ def prepare(source, target):
         'checked_at': datetime.now(timezone.utc).isoformat(),
         'upstream_revision': current['upstream_revision'],
         'complete': current['complete'], 'unsupported': current['unsupported'],
-        'outputs': {name: {key: result[key] for key in ('complete','unsupported')} for name,result in current.get('outputs',{}).items()}
+        'outputs': {name: {key: result[key] for key in ('complete','unsupported','with_skipped') if key in result} for name,result in current.get('outputs',{}).items()}
     }, indent=2) + '\n')
 
 

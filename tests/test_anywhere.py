@@ -107,3 +107,92 @@ class AnywhereTests(unittest.TestCase):
             (new/'manifest.json').write_text(json.dumps(current))
             with self.assertRaisesRegex(ValueError,'anywhere compatibility regressed'):prepare(new,old)
             self.assertTrue((old/'old.arrs').exists())
+
+
+class DomainSuffixModeTests(unittest.TestCase):
+    def test_exact_domains_expand_only_when_explicitly_enabled(self):
+        document = doc(domain=['servd-anthropic-website.b-cdn.net'])
+        with self.assertRaises(aw.Incompatible):
+            render(document)
+        artifacts, meta = render(document, {'mode': 'domain-suffix'})
+        text = artifacts['anywhere/test.arrs']
+        self.assertIn('2, servd-anthropic-website.b-cdn.net', text)
+        self.assertNotIn('2, b-cdn.net', text)
+        self.assertEqual(meta['transformations']['exact_domain_to_suffix'], ['servd-anthropic-website.b-cdn.net'])
+        self.assertNotIn('No approximate conversion', text)
+
+    def test_covered_exact_does_not_report_false_expansion(self):
+        _, meta = render(doc(domain=['api.example.com'], domain_suffix=['example.com']), {'mode': 'domain-suffix'})
+        self.assertEqual(meta['transformations']['exact_domain_to_suffix'], [])
+        self.assertEqual(meta['rules'], 1)
+
+    def test_other_conditions_still_reject_entire_target(self):
+        for fields in ({'domain_regex': ['^api']}, {'process_name': ['App']}, {'ip_asn': ['1234']}, {'domain_suffix': ['.other.com']}):
+            with self.subTest(fields=fields), self.assertRaises(aw.Incompatible):
+                render(doc(domain=['exact.example.com'], **fields), {'mode': 'domain-suffix'})
+
+    def test_domain_expansion_then_deduplication_preserves_all_input_domains(self):
+        artifacts, meta = render(doc(domain=['a.example.com', 'example.com'], domain_suffix=['api.example.com']), {'mode': 'domain-suffix'})
+        self.assertEqual(meta['rules'], 1)
+        self.assertIn('2, example.com', artifacts['anywhere/test.arrs'])
+        self.assertEqual(set(meta['transformations']['exact_domain_to_suffix']), {'a.example.com', 'example.com'})
+
+
+class SkipUnsupportedTests(unittest.TestCase):
+    def test_skip_reports_all_conditions_and_keeps_supported_rules(self):
+        document = doc(domain=['api.example.com'], domain_regex=['^one', '^two'],
+                       process_name=['App', 'Other'], ip_asn=['1234'],
+                       domain_suffix=['.children.example.net'], ip_cidr=['10.0.0.0/8'])
+        artifacts, meta = render(document, {'mode': 'domain-suffix', 'on_unsupported': 'skip'})
+        self.assertEqual(meta['coverage'], 'partial')
+        self.assertEqual(meta['skipped_rules'], 6)
+        self.assertEqual(meta['skipped']['counts'], {'children_only_suffix': 1, 'domain_regex': 2, 'ip_asn': 1, 'process_name': 2})
+        self.assertEqual(meta['skipped']['values']['domain_regex'], ['^one', '^two'])
+        text = artifacts['anywhere/test.arrs']
+        self.assertIn('2, api.example.com', text)
+        self.assertIn('0, 10.0.0.0/8', text)
+        self.assertIn('Skipped unsupported conditions: 6', text)
+        self.assertNotIn('2, children.example.net', text)
+        self.assertEqual(meta['source_rules'], meta['rules'] + meta['skipped_rules'] + meta['redundant_rules_removed'])
+
+    def test_skipped_conditions_are_not_counted_as_redundant(self):
+        _, meta = render(doc(domain=['api.example.com'], domain_suffix=['example.com'],
+                             domain_regex=['^unsupported']), {'mode': 'domain-suffix', 'on_unsupported': 'skip'})
+        self.assertEqual(meta['skipped_rules'], 1)
+        self.assertEqual(meta['redundant_rules_removed'], 1)
+        self.assertEqual(meta['rules'], 1)
+
+    def test_no_empty_file_if_every_condition_is_unsupported(self):
+        with self.assertRaises(aw.Incompatible) as caught:
+            render(doc(process_name=['App']), {'on_unsupported': 'skip'})
+        self.assertEqual(caught.exception.details['values'], {'process_name': ['App']})
+
+    def test_full_skip_list_is_not_limited_to_examples(self):
+        values = ['^r' + str(i) for i in range(12)]
+        _, meta = render(doc(domain_suffix=['example.com'], domain_regex=values), {'on_unsupported': 'skip'})
+        self.assertEqual(len(meta['skipped']['values']['domain_regex']), 12)
+        self.assertEqual(len(meta['skipped']['examples']['domain_regex']), 5)
+        with self.assertRaises(ValueError):
+            render(doc(domain_suffix=['example.com']), {'on_unsupported': 'typo'})
+
+    def test_build_report_and_publication_describe_partial_coverage(self):
+        source = {'id': 'full', 'category_map': {'test': 'test'},
+                  'documents': {'test': doc(domain=['api.example.com'], process_name=['App'])}}
+        options = {'surge': {}, 'anywhere': {'mode': 'domain-suffix', 'on_unsupported': 'skip'}}
+        with tempfile.TemporaryDirectory() as temp, patch('convert.subprocess.run', return_value=SimpleNamespace(stdout='test')):
+            out = Path(temp) / 'out'
+            manifest = build([source], out, outputs=options)
+            self.assertEqual(manifest['outputs']['anywhere']['with_skipped'], 1)
+            entry = manifest['outputs']['anywhere']['categories']['geosite-test']
+            self.assertEqual(entry['coverage'], 'partial')
+            report = (out / 'README.md').read_text()
+            self.assertIn('partial coverage (skipped 1)', report)
+            self.assertIn('process_name (1)', report)
+            self.assertIn('App', report)
+            target = Path(temp) / 'published'
+            target.mkdir(); (target / '.git').write_text('fixture')
+            (target / 'manifest.json').write_text(json.dumps(manifest))
+            prepare(out, target)
+            self.assertTrue((target / 'anywhere/geosite-test.arrs').exists())
+            status = json.loads((target / 'status.json').read_text())
+            self.assertEqual(status['outputs']['anywhere']['with_skipped'], 1)
