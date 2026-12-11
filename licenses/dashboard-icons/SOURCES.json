@@ -349,5 +349,15 @@
       282,
       512
     ]
+  },
+  "anywhere-ai.png": {
+    "source": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/AI.arrs",
+    "header": "icon-light",
+    "sha256": "782832cf35be1b2f6340f699a516c6e8fb19c498e2cd6de3324a363a44eec181",
+    "bytes": 23919,
+    "size": [
+      144,
+      144
+    ]
   }
 }
