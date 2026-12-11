@@ -161,7 +161,7 @@ AI 目录源使用 `members_glob: "data/providers/*.yaml"` 选择成员，`notic
 
 ### 名称与图标
 
-`presentation.defaults` 配置默认图标，`presentation.targets` 按最终标签覆盖 `name`、`icon_light`、`icon_dark`；完整示例见配置文件。当前名称统一使用英文，无专属图标时使用 Globe。
+`presentation.defaults` 配置默认图标，`presentation.targets` 按最终标签覆盖 `name`、`icon_light`、`icon_dark`；完整示例见配置文件。当前名称统一使用英文，三个 AI 总集使用统一的 AI 图标；其他无专属图标的分类使用 Globe。
 
 图标为本地 PNG，构建时校验格式、CRC、尺寸及256KiB上限，再以 Base64 内嵌到每个 `.arrs` 分片，无需客户端访问外部图标服务。图标来自 [Homarr Dashboard Icons](https://github.com/homarr-labs/dashboard-icons)，授权和来源记录随产物发布。
 

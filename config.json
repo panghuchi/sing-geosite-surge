@@ -493,13 +493,19 @@
         "icon_dark": "assets/icons/steam.png"
       },
       "geosite-ai-all": {
-        "name": "All AI"
+        "name": "All AI",
+        "icon_light": "assets/icons/openai.png",
+        "icon_dark": "assets/icons/openai-light.png"
       },
       "geosite-ai-!cn": {
-        "name": "Global AI"
+        "name": "Global AI",
+        "icon_light": "assets/icons/openai.png",
+        "icon_dark": "assets/icons/openai-light.png"
       },
       "geosite-ai-cn": {
-        "name": "China AI"
+        "name": "China AI",
+        "icon_light": "assets/icons/openai.png",
+        "icon_dark": "assets/icons/openai-light.png"
       },
       "geosite-ai-openai": {
         "name": "OpenAI",
