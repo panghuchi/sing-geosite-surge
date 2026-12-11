@@ -406,7 +406,9 @@
     },
     "targets": {
       "geosite-geolocation-!cn": {
-        "name": "Global Services"
+        "name": "Global Services",
+        "icon_light": "assets/icons/anywhere-gfw.png",
+        "icon_dark": "assets/icons/anywhere-gfw.png"
       },
       "geosite-geolocation-cn": {
         "name": "China Services"
@@ -618,7 +620,8 @@
       "dashboard-icons/LICENSE": "assets/icons/LICENSE",
       "dashboard-icons/SOURCES.json": "assets/icons/SOURCES.json",
       "anywhere-ai/NOTICE.txt": "assets/icons/ANYWHERE-AI-NOTICE.txt",
-      "anywhere-china/NOTICE.txt": "assets/icons/ANYWHERE-CHINA-NOTICE.txt"
+      "anywhere-china/NOTICE.txt": "assets/icons/ANYWHERE-CHINA-NOTICE.txt",
+      "anywhere-gfw/NOTICE.txt": "assets/icons/ANYWHERE-GFW-NOTICE.txt"
     }
   }
 }

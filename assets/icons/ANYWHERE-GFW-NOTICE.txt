@@ -1,0 +1,7 @@
+Anywhere GFW icon
+
+Source: https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/GFW.arrs
+Extracted unchanged from the icon-light header at the user's request.
+SHA-256: 5a93f02613cf712ec23db925932a88554f5051a94d0a95e6ecded235ef2810eb
+Original artwork and trademark rights remain with their respective owners.
+The Homarr LICENSE in this directory applies to the Homarr assets, not this icon.
