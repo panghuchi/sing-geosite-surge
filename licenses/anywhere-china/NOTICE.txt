@@ -1,0 +1,7 @@
+Anywhere China collection icon
+
+Source: https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/ChinaIP.arrs
+Extracted unchanged from the icon-light header at the user's request.
+SHA-256: 0fd54d44ddfdc171214a4e7280fc296b23d9d9d86d6bffa09d21246e244fdfaf
+Original artwork and trademark rights remain with their respective owners.
+The Homarr LICENSE in this directory applies to the Homarr assets, not this icon.

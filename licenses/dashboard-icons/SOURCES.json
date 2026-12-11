@@ -359,5 +359,15 @@
       144,
       144
     ]
+  },
+  "anywhere-china.png": {
+    "source": "https://raw.githubusercontent.com/chikacya/anywhere-rules/main/rules/common/ChinaIP.arrs",
+    "header": "icon-light",
+    "sha256": "0fd54d44ddfdc171214a4e7280fc296b23d9d9d86d6bffa09d21246e244fdfaf",
+    "bytes": 16170,
+    "size": [
+      144,
+      144
+    ]
   }
 }
