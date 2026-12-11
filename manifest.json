@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "bca856516a88d70250f5aca76f24ff3237545594f3c3e0d3b6470bd8f8005e99",
+  "upstream_revision": "a3780560136318f8c19700f085859a86d6d907a38680e66402b45d2d8abdb7ab",
   "decoder": "sing-box version 1.14.4",
   "complete": 44,
   "unsupported": 0,
@@ -1364,6 +1364,71 @@
           "windsurf"
         ]
       }
+    },
+    {
+      "id": "acl4ssr",
+      "files": {
+        "Claude": {
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Claude.list",
+          "sha256": "3ac0f58fad5d1fe7067e4c0bd598ca84b9497597fc95f6473e5e1c00c31f3948"
+        },
+        "DisneyPlus": {
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/DisneyPlus.list",
+          "sha256": "1c6c36f73a3add2244d0d16720d579913799e25b2a3db8720b5709d978156164"
+        },
+        "Github": {
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Github.list",
+          "sha256": "da647aa0833ef543166cf2db88d308ced607e29f8be7ced083a9806fc030809c"
+        },
+        "Google": {
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list",
+          "sha256": "16b21eebc7a8ab3c08dcdb0f601b5c0b7b4182f46643a6180dfb9bb6fb83bd61"
+        },
+        "Microsoft": {
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Microsoft.list",
+          "sha256": "8df5719d9e188c950a86138a3799cc3ae8da7574e26264f2fb0fd7d22af91015"
+        },
+        "OpenAi": {
+          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list",
+          "sha256": "3fde01190c82d9911cb247d99e941cb3b8e53c410e574240bc7d2a9227b153ab"
+        }
+      },
+      "missing_categories": [],
+      "publish": true,
+      "outputs": [
+        "anywhere"
+      ],
+      "members": {}
+    },
+    {
+      "id": "blackmatrix7-steam",
+      "files": {
+        "Steam": {
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Steam/Steam.list",
+          "sha256": "290ebccc4be56defc7d36f85d8c9777101548a4f2147ca29fe50b794c6a8dec7"
+        }
+      },
+      "missing_categories": [],
+      "publish": true,
+      "outputs": [
+        "anywhere"
+      ],
+      "members": {}
+    },
+    {
+      "id": "dler-netflix",
+      "files": {
+        "Netflix": {
+          "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Media/Netflix.list",
+          "sha256": "ef257b1f82bd2fa08d96a48d3820e5f614f29c725f9b5ae4ba7ac3e9d8d990ab"
+        }
+      },
+      "missing_categories": [],
+      "publish": true,
+      "outputs": [
+        "anywhere"
+      ],
+      "members": {}
     }
   ],
   "categories": {
@@ -1382,7 +1447,8 @@
             "alibaba-ai"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-all": {
       "status": "complete",
@@ -1533,7 +1599,8 @@
             "zhipu-ai"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-amazon": {
       "status": "complete",
@@ -1551,7 +1618,8 @@
             "kiro"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-anthropic": {
       "status": "complete",
@@ -1567,7 +1635,8 @@
             "anthropic"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-baidu": {
       "status": "complete",
@@ -1584,7 +1653,8 @@
             "baidu-ai"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-bytedance": {
       "status": "complete",
@@ -1602,7 +1672,8 @@
             "bytedance-ai-cn"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-cn": {
       "status": "complete",
@@ -1633,7 +1704,8 @@
             "zhipu-ai"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-cursor": {
       "status": "complete",
@@ -1649,7 +1721,8 @@
             "cursor"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-deepseek": {
       "status": "complete",
@@ -1666,7 +1739,8 @@
             "deepseek"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-google": {
       "status": "complete",
@@ -1682,7 +1756,8 @@
             "google-ai"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-meta": {
       "status": "complete",
@@ -1699,7 +1774,8 @@
             "meta-ai"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-microsoft": {
       "status": "complete",
@@ -1715,7 +1791,8 @@
             "copilot"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-midjourney": {
       "status": "complete",
@@ -1732,7 +1809,8 @@
             "midjourney"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-minimax": {
       "status": "complete",
@@ -1749,7 +1827,8 @@
             "minimax"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-mistral": {
       "status": "complete",
@@ -1766,7 +1845,8 @@
             "mistral-ai"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-moonshot": {
       "status": "complete",
@@ -1783,7 +1863,8 @@
             "moonshot-ai"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-openai": {
       "status": "complete",
@@ -1805,7 +1886,8 @@
             "openai"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-perplexity": {
       "status": "complete",
@@ -1822,7 +1904,8 @@
             "perplexity"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-tencent": {
       "status": "complete",
@@ -1839,7 +1922,8 @@
             "tencent-ai"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-windsurf": {
       "status": "complete",
@@ -1855,7 +1939,8 @@
             "windsurf"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-xiaomi": {
       "status": "complete",
@@ -1872,7 +1957,8 @@
             "xiaomi-ai"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-zhipu": {
       "status": "complete",
@@ -1889,7 +1975,8 @@
             "zhipu-ai"
           ]
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-apple": {
       "status": "complete",
@@ -1916,7 +2003,8 @@
           "entries": 1671,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-apple@cn": {
       "status": "complete",
@@ -1944,7 +2032,8 @@
           "entries": 302,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-cn": {
       "status": "complete",
@@ -1981,7 +2070,8 @@
           "entries": 110177,
           "added_entries": 4067
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-disney": {
       "status": "complete",
@@ -2008,7 +2098,8 @@
           "entries": 225,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geoip-cn": {
       "status": "complete",
@@ -2023,7 +2114,8 @@
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs",
           "sha256": "29ed29ad2fee7a60dc1a94d73d6812a277e02aff46822689c8368be9caf45ed8"
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geoip-telegram": {
       "status": "complete",
@@ -2038,7 +2130,8 @@
           "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/telegram.srs",
           "sha256": "124b6decbcd871517927c15857b26c6898fe614cb2ef5e711d83835e9c700c2b"
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-geolocation-!cn": {
       "status": "complete",
@@ -2078,7 +2171,8 @@
           "entries": 27411,
           "added_entries": 3
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-geolocation-cn": {
       "status": "complete",
@@ -2114,7 +2208,8 @@
           "entries": 5576,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-github": {
       "status": "complete",
@@ -2142,7 +2237,8 @@
           "entries": 66,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-google": {
       "status": "complete",
@@ -2176,7 +2272,8 @@
           "entries": 1081,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-hbo": {
       "status": "complete",
@@ -2203,7 +2300,8 @@
           "entries": 65,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-microsoft": {
       "status": "complete",
@@ -2230,7 +2328,8 @@
           "entries": 761,
           "added_entries": 6
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-microsoft@cn": {
       "status": "complete",
@@ -2258,7 +2357,8 @@
           "entries": 189,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-netflix": {
       "status": "complete",
@@ -2285,7 +2385,8 @@
           "entries": 28,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-paypal": {
       "status": "complete",
@@ -2313,7 +2414,8 @@
           "entries": 245,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-paypal@cn": {
       "status": "complete",
@@ -2341,7 +2443,8 @@
           "entries": 12,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-reddit": {
       "status": "complete",
@@ -2369,7 +2472,8 @@
           "entries": 12,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-steam": {
       "status": "complete",
@@ -2397,7 +2501,8 @@
           "entries": 61,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-steam@cn": {
       "status": "complete",
@@ -2425,7 +2530,8 @@
           "entries": 19,
           "added_entries": 2
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-telegram": {
       "status": "complete",
@@ -2453,7 +2559,8 @@
           "entries": 21,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-youtube": {
       "status": "complete",
@@ -2480,7 +2587,8 @@
           "entries": 178,
           "added_entries": 0
         }
-      ]
+      ],
+      "source_selection": "default"
     },
     "geosite-ai-!cn": {
       "status": "complete",
@@ -2610,6 +2718,7 @@
           ]
         }
       ],
+      "source_selection": "default",
       "replaces": "geosite-category-ai-!cn"
     }
   },
@@ -2634,7 +2743,8 @@
                 "alibaba-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-all": {
           "status": "complete",
@@ -2785,7 +2895,8 @@
                 "zhipu-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-amazon": {
           "status": "complete",
@@ -2803,7 +2914,8 @@
                 "kiro"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-anthropic": {
           "status": "complete",
@@ -2819,7 +2931,8 @@
                 "anthropic"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-baidu": {
           "status": "complete",
@@ -2836,7 +2949,8 @@
                 "baidu-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-bytedance": {
           "status": "complete",
@@ -2854,7 +2968,8 @@
                 "bytedance-ai-cn"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-cn": {
           "status": "complete",
@@ -2885,7 +3000,8 @@
                 "zhipu-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-cursor": {
           "status": "complete",
@@ -2901,7 +3017,8 @@
                 "cursor"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-deepseek": {
           "status": "complete",
@@ -2918,7 +3035,8 @@
                 "deepseek"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-google": {
           "status": "complete",
@@ -2934,7 +3052,8 @@
                 "google-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-meta": {
           "status": "complete",
@@ -2951,7 +3070,8 @@
                 "meta-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-microsoft": {
           "status": "complete",
@@ -2967,7 +3087,8 @@
                 "copilot"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-midjourney": {
           "status": "complete",
@@ -2984,7 +3105,8 @@
                 "midjourney"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-minimax": {
           "status": "complete",
@@ -3001,7 +3123,8 @@
                 "minimax"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-mistral": {
           "status": "complete",
@@ -3018,7 +3141,8 @@
                 "mistral-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-moonshot": {
           "status": "complete",
@@ -3035,7 +3159,8 @@
                 "moonshot-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-openai": {
           "status": "complete",
@@ -3057,7 +3182,8 @@
                 "openai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-perplexity": {
           "status": "complete",
@@ -3074,7 +3200,8 @@
                 "perplexity"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-tencent": {
           "status": "complete",
@@ -3091,7 +3218,8 @@
                 "tencent-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-windsurf": {
           "status": "complete",
@@ -3107,7 +3235,8 @@
                 "windsurf"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-xiaomi": {
           "status": "complete",
@@ -3124,7 +3253,8 @@
                 "xiaomi-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-zhipu": {
           "status": "complete",
@@ -3141,7 +3271,8 @@
                 "zhipu-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-apple": {
           "status": "complete",
@@ -3168,7 +3299,8 @@
               "entries": 1671,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-apple@cn": {
           "status": "complete",
@@ -3196,7 +3328,8 @@
               "entries": 302,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-cn": {
           "status": "complete",
@@ -3233,7 +3366,8 @@
               "entries": 110177,
               "added_entries": 4067
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-disney": {
           "status": "complete",
@@ -3260,7 +3394,8 @@
               "entries": 225,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geoip-cn": {
           "status": "complete",
@@ -3275,7 +3410,8 @@
               "url": "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs",
               "sha256": "29ed29ad2fee7a60dc1a94d73d6812a277e02aff46822689c8368be9caf45ed8"
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geoip-telegram": {
           "status": "complete",
@@ -3290,7 +3426,8 @@
               "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/telegram.srs",
               "sha256": "124b6decbcd871517927c15857b26c6898fe614cb2ef5e711d83835e9c700c2b"
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-geolocation-!cn": {
           "status": "complete",
@@ -3330,7 +3467,8 @@
               "entries": 27411,
               "added_entries": 3
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-geolocation-cn": {
           "status": "complete",
@@ -3366,7 +3504,8 @@
               "entries": 5576,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-github": {
           "status": "complete",
@@ -3394,7 +3533,8 @@
               "entries": 66,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-google": {
           "status": "complete",
@@ -3428,7 +3568,8 @@
               "entries": 1081,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-hbo": {
           "status": "complete",
@@ -3455,7 +3596,8 @@
               "entries": 65,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-microsoft": {
           "status": "complete",
@@ -3482,7 +3624,8 @@
               "entries": 761,
               "added_entries": 6
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-microsoft@cn": {
           "status": "complete",
@@ -3510,7 +3653,8 @@
               "entries": 189,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-netflix": {
           "status": "complete",
@@ -3537,7 +3681,8 @@
               "entries": 28,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-paypal": {
           "status": "complete",
@@ -3565,7 +3710,8 @@
               "entries": 245,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-paypal@cn": {
           "status": "complete",
@@ -3593,7 +3739,8 @@
               "entries": 12,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-reddit": {
           "status": "complete",
@@ -3621,7 +3768,8 @@
               "entries": 12,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-steam": {
           "status": "complete",
@@ -3649,7 +3797,8 @@
               "entries": 61,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-steam@cn": {
           "status": "complete",
@@ -3677,7 +3826,8 @@
               "entries": 19,
               "added_entries": 2
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-telegram": {
           "status": "complete",
@@ -3705,7 +3855,8 @@
               "entries": 21,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-youtube": {
           "status": "complete",
@@ -3732,7 +3883,8 @@
               "entries": 178,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-!cn": {
           "status": "complete",
@@ -3862,14 +4014,15 @@
               ]
             }
           ],
+          "source_selection": "default",
           "replaces": "geosite-category-ai-!cn"
         }
       }
     },
     "anywhere": {
       "mode": "strict",
-      "complete": 13,
-      "unsupported": 31,
+      "complete": 21,
+      "unsupported": 23,
       "categories": {
         "geosite-ai-alibaba": {
           "status": "unsupported",
@@ -3896,7 +4049,8 @@
                 "alibaba-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-all": {
           "status": "unsupported",
@@ -4072,7 +4226,8 @@
                 "zhipu-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-amazon": {
           "status": "unsupported",
@@ -4102,48 +4257,34 @@
                 "kiro"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-anthropic": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 7; ip_asn: 1; process_name: 5. Examples: {'exact_domain': ['anthropic-com.ghost.io', 'anthropic.auth0.com', 'anthropic.com.cdn.cloudflare.net', 'cdn.growthbook.io', 'cdn.usefathom.com'], 'ip_asn': ['399358'], 'process_name': ['Claude', 'Claude.exe', 'claude', 'claude.exe', 'cowork-svc.exe']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 7,
-              "ip_asn": 1,
-              "process_name": 5
-            },
-            "examples": {
-              "exact_domain": [
-                "anthropic-com.ghost.io",
-                "anthropic.auth0.com",
-                "anthropic.com.cdn.cloudflare.net",
-                "cdn.growthbook.io",
-                "cdn.usefathom.com"
-              ],
-              "ip_asn": [
-                "399358"
-              ],
-              "process_name": [
-                "Claude",
-                "Claude.exe",
-                "claude",
-                "claude.exe",
-                "cowork-svc.exe"
-              ]
-            }
-          },
+          "status": "complete",
+          "rules": 2,
+          "files": [
+            "anywhere/geosite-ai-anthropic.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Anthropic",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 2,
+          "redundant_rules_removed": 0,
           "contributions": [
             {
-              "id": "vpsdance-ai",
-              "category": "ai-anthropic",
-              "entries": 52,
-              "added_entries": 52,
-              "members": [
-                "anthropic"
-              ]
+              "id": "acl4ssr",
+              "category": "Claude",
+              "entries": 2,
+              "added_entries": 2,
+              "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Claude.list",
+              "sha256": "3ac0f58fad5d1fe7067e4c0bd598ca84b9497597fc95f6473e5e1c00c31f3948"
             }
-          ]
+          ],
+          "source_selection": "override"
         },
         "geosite-ai-baidu": {
           "status": "unsupported",
@@ -4170,7 +4311,8 @@
                 "baidu-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-bytedance": {
           "status": "complete",
@@ -4197,7 +4339,8 @@
                 "bytedance-ai-cn"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-cn": {
           "status": "unsupported",
@@ -4240,7 +4383,8 @@
                 "zhipu-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-cursor": {
           "status": "unsupported",
@@ -4267,7 +4411,8 @@
                 "cursor"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-deepseek": {
           "status": "complete",
@@ -4293,7 +4438,8 @@
                 "deepseek"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-google": {
           "status": "unsupported",
@@ -4328,7 +4474,8 @@
                 "google-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-meta": {
           "status": "unsupported",
@@ -4355,7 +4502,8 @@
                 "meta-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-microsoft": {
           "status": "unsupported",
@@ -4388,7 +4536,8 @@
                 "copilot"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-midjourney": {
           "status": "complete",
@@ -4414,7 +4563,8 @@
                 "midjourney"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-minimax": {
           "status": "unsupported",
@@ -4440,7 +4590,8 @@
                 "minimax"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-mistral": {
           "status": "complete",
@@ -4466,7 +4617,8 @@
                 "mistral-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-moonshot": {
           "status": "complete",
@@ -4492,49 +4644,34 @@
                 "moonshot-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-openai": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 2; domain_regex: 1; ip_asn: 1; process_name: 6. Examples: {'exact_domain': ['browser-intake-datadoghq.com', 'static.cloudflareinsights.com'], 'domain_regex': ['^chatgpt-async-webps-prod-\\\\S+-\\\\d+\\\\.webpubsub\\\\.azure\\\\.com$'], 'ip_asn': ['401518'], 'process_name': ['ChatGPT', 'ChatGPT.exe', 'Codex', 'Codex.exe', 'chatgpt']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 2,
-              "domain_regex": 1,
-              "ip_asn": 1,
-              "process_name": 6
-            },
-            "examples": {
-              "exact_domain": [
-                "browser-intake-datadoghq.com",
-                "static.cloudflareinsights.com"
-              ],
-              "domain_regex": [
-                "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
-              ],
-              "ip_asn": [
-                "401518"
-              ],
-              "process_name": [
-                "ChatGPT",
-                "ChatGPT.exe",
-                "Codex",
-                "Codex.exe",
-                "chatgpt"
-              ]
-            }
-          },
+          "status": "complete",
+          "rules": 15,
+          "files": [
+            "anywhere/geosite-ai-openai.arrs"
+          ],
+          "parts": 1,
+          "display_name": "OpenAI",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 17,
+          "redundant_rules_removed": 2,
           "contributions": [
             {
-              "id": "vpsdance-ai",
-              "category": "ai-openai",
-              "entries": 55,
-              "added_entries": 55,
-              "members": [
-                "openai"
-              ]
+              "id": "acl4ssr",
+              "category": "OpenAi",
+              "entries": 17,
+              "added_entries": 17,
+              "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list",
+              "sha256": "3fde01190c82d9911cb247d99e941cb3b8e53c410e574240bc7d2a9227b153ab"
             }
-          ]
+          ],
+          "source_selection": "override"
         },
         "geosite-ai-perplexity": {
           "status": "unsupported",
@@ -4560,7 +4697,8 @@
                 "perplexity"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-tencent": {
           "status": "unsupported",
@@ -4586,7 +4724,8 @@
                 "tencent-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-windsurf": {
           "status": "unsupported",
@@ -4613,7 +4752,8 @@
                 "windsurf"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-xiaomi": {
           "status": "complete",
@@ -4639,7 +4779,8 @@
                 "xiaomi-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-zhipu": {
           "status": "complete",
@@ -4665,7 +4806,8 @@
                 "zhipu-ai"
               ]
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-apple": {
           "status": "unsupported",
@@ -4705,7 +4847,8 @@
               "entries": 1671,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-apple@cn": {
           "status": "unsupported",
@@ -4745,7 +4888,8 @@
               "entries": 302,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-cn": {
           "status": "unsupported",
@@ -4793,50 +4937,34 @@
               "entries": 110177,
               "added_entries": 4067
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-disney": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 4; domain_regex: 1. Examples: {'exact_domain': ['disney.my.sentry.io', 'disneyplus.com.ssl.sc.omtrdc.net', 'espn.hb.omtrdc.net', 'espndotcom.tt.omtrdc.net'], 'domain_regex': ['^hses[1-7]?\\\\.akamaized\\\\.net$']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 4,
-              "domain_regex": 1
-            },
-            "examples": {
-              "exact_domain": [
-                "disney.my.sentry.io",
-                "disneyplus.com.ssl.sc.omtrdc.net",
-                "espn.hb.omtrdc.net",
-                "espndotcom.tt.omtrdc.net"
-              ],
-              "domain_regex": [
-                "^hses[1-7]?\\.akamaized\\.net$"
-              ]
-            }
-          },
+          "status": "complete",
+          "rules": 19,
+          "files": [
+            "anywhere/geosite-disney.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Disney+",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 20,
+          "redundant_rules_removed": 1,
           "contributions": [
             {
-              "id": "sagernet",
-              "category": "disney",
-              "entries": 223,
-              "added_entries": 223,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-disney.srs",
-              "sha256": "b01c1c77d0c38dd5cbb14ed4c58c16ac53fa5db28519d6f24790cdbe127b2bf7"
-            },
-            {
-              "id": "loyalsoldier",
-              "category": "disney",
-              "entries": 225,
-              "added_entries": 2
-            },
-            {
-              "id": "metacubex",
-              "category": "disney",
-              "entries": 225,
-              "added_entries": 0
+              "id": "acl4ssr",
+              "category": "DisneyPlus",
+              "entries": 20,
+              "added_entries": 20,
+              "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/DisneyPlus.list",
+              "sha256": "1c6c36f73a3add2244d0d16720d579913799e25b2a3db8720b5709d978156164"
             }
-          ]
+          ],
+          "source_selection": "override"
         },
         "geoip-cn": {
           "status": "complete",
@@ -4861,7 +4989,8 @@
               "url": "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs",
               "sha256": "29ed29ad2fee7a60dc1a94d73d6812a277e02aff46822689c8368be9caf45ed8"
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geoip-telegram": {
           "status": "complete",
@@ -4886,7 +5015,8 @@
               "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/telegram.srs",
               "sha256": "124b6decbcd871517927c15857b26c6898fe614cb2ef5e711d83835e9c700c2b"
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-geolocation-!cn": {
           "status": "unsupported",
@@ -4934,7 +5064,8 @@
               "entries": 27411,
               "added_entries": 3
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-geolocation-cn": {
           "status": "unsupported",
@@ -4990,92 +5121,60 @@
               "entries": 5576,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-github": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 29. Examples: {'exact_domain': ['copilotprodattachments.blob.core.windows.net', 'github-api.arkoselabs.com', 'github-cloud.s3.amazonaws.com', 'github-production-release-asset-2e65be.s3.amazonaws.com', 'github-production-repository-file-5c1aeb.s3.amazonaws.com']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 29
-            },
-            "examples": {
-              "exact_domain": [
-                "copilotprodattachments.blob.core.windows.net",
-                "github-api.arkoselabs.com",
-                "github-cloud.s3.amazonaws.com",
-                "github-production-release-asset-2e65be.s3.amazonaws.com",
-                "github-production-repository-file-5c1aeb.s3.amazonaws.com"
-              ]
-            }
-          },
+          "status": "complete",
+          "rules": 1,
+          "files": [
+            "anywhere/geosite-github.arrs"
+          ],
+          "parts": 1,
+          "display_name": "GitHub",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 6,
+          "redundant_rules_removed": 5,
           "contributions": [
             {
-              "id": "sagernet",
-              "category": "github",
-              "entries": 64,
-              "added_entries": 64,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs",
-              "sha256": "ed1f4ab72e375af86630d9797bcc533ac0026435da8649a888fd2eaf54d58886"
-            },
-            {
-              "id": "loyalsoldier",
-              "category": "github",
-              "entries": 66,
-              "added_entries": 2
-            },
-            {
-              "id": "metacubex",
-              "category": "github",
-              "entries": 66,
-              "added_entries": 0
+              "id": "acl4ssr",
+              "category": "Github",
+              "entries": 6,
+              "added_entries": 6,
+              "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Github.list",
+              "sha256": "da647aa0833ef543166cf2db88d308ced607e29f8be7ced083a9806fc030809c"
             }
-          ]
+          ],
+          "source_selection": "override"
         },
         "geosite-google": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 19; domain_regex: 2. Examples: {'exact_domain': ['apps5.oingo.com', 'avail.googleflights.net', 'clickserve.cc-dt.com', 'dartsearch-cn.net', 'gongyichuangyi.net'], 'domain_regex': ['^r+[0-9]+(---|\\\\.)sn-(2x3|ni5|j5o)\\\\w{5}\\\\.googlevideo\\\\.com$', '^r+[0-9]+(---|\\\\.)sn-(2x3|ni5|j5o)\\\\w{5}\\\\.xn--ngstr-lra8j\\\\.com$']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 19,
-              "domain_regex": 2
-            },
-            "examples": {
-              "exact_domain": [
-                "apps5.oingo.com",
-                "avail.googleflights.net",
-                "clickserve.cc-dt.com",
-                "dartsearch-cn.net",
-                "gongyichuangyi.net"
-              ],
-              "domain_regex": [
-                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
-                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
-              ]
-            }
-          },
+          "status": "complete",
+          "rules": 23,
+          "files": [
+            "anywhere/geosite-google.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Google",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 25,
+          "redundant_rules_removed": 2,
           "contributions": [
             {
-              "id": "sagernet",
-              "category": "google",
-              "entries": 941,
-              "added_entries": 941,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs",
-              "sha256": "67de78f83e73f406b7afa9c043797954d0e3c00b906a05d86b406a35f38a72d7"
-            },
-            {
-              "id": "loyalsoldier",
-              "category": "google",
-              "entries": 1081,
-              "added_entries": 154
-            },
-            {
-              "id": "metacubex",
-              "category": "google",
-              "entries": 1081,
-              "added_entries": 0
+              "id": "acl4ssr",
+              "category": "Google",
+              "entries": 25,
+              "added_entries": 25,
+              "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list",
+              "sha256": "16b21eebc7a8ab3c08dcdb0f601b5c0b7b4182f46643a6180dfb9bb6fb83bd61"
             }
-          ]
+          ],
+          "source_selection": "override"
         },
         "geosite-hbo": {
           "status": "complete",
@@ -5112,47 +5211,34 @@
               "entries": 65,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-microsoft": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 17. Examples: {'exact_domain': ['aurora-customization-usw2.lithium.com', 'github-api.arkoselabs.com', 'github-cloud.s3.amazonaws.com', 'github-production-release-asset-2e65be.s3.amazonaws.com', 'github-production-repository-file-5c1aeb.s3.amazonaws.com']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 17
-            },
-            "examples": {
-              "exact_domain": [
-                "aurora-customization-usw2.lithium.com",
-                "github-api.arkoselabs.com",
-                "github-cloud.s3.amazonaws.com",
-                "github-production-release-asset-2e65be.s3.amazonaws.com",
-                "github-production-repository-file-5c1aeb.s3.amazonaws.com"
-              ]
-            }
-          },
+          "status": "complete",
+          "rules": 79,
+          "files": [
+            "anywhere/geosite-microsoft.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Microsoft",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 79,
+          "redundant_rules_removed": 0,
           "contributions": [
             {
-              "id": "sagernet",
-              "category": "microsoft",
-              "entries": 713,
-              "added_entries": 713,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-microsoft.srs",
-              "sha256": "cae8a59a63d23e021df880b38041653a009c35ac2ad7be94e41f3921b3bb4eed"
-            },
-            {
-              "id": "loyalsoldier",
-              "category": "microsoft",
-              "entries": 761,
-              "added_entries": 56
-            },
-            {
-              "id": "metacubex",
-              "category": "microsoft",
-              "entries": 761,
-              "added_entries": 6
+              "id": "acl4ssr",
+              "category": "Microsoft",
+              "entries": 79,
+              "added_entries": 79,
+              "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Microsoft.list",
+              "sha256": "8df5719d9e188c950a86138a3799cc3ae8da7574e26264f2fb0fd7d22af91015"
             }
-          ]
+          ],
+          "source_selection": "override"
         },
         "geosite-microsoft@cn": {
           "status": "unsupported",
@@ -5192,46 +5278,34 @@
               "entries": 189,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-netflix": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: domain_regex: 4. Examples: {'domain_regex': ['(^|\\\\.)apiproxy-device-prod-nlb-.+\\\\.amazonaws\\\\.com$', '(^|\\\\.)apiproxy-website-nlb-prod-.+\\\\.amazonaws\\\\.com$', '(^|\\\\.)dualstack\\\\.apiproxy-.+\\\\.amazonaws\\\\.com$', '(^|\\\\.)dualstack\\\\.ichnaea-web-.+\\\\.amazonaws\\\\.com$']}",
-          "issues": {
-            "counts": {
-              "domain_regex": 4
-            },
-            "examples": {
-              "domain_regex": [
-                "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
-                "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
-                "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
-                "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
-              ]
-            }
-          },
+          "status": "complete",
+          "rules": 7,
+          "files": [
+            "anywhere/geosite-netflix.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Netflix",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 7,
+          "redundant_rules_removed": 0,
           "contributions": [
             {
-              "id": "sagernet",
-              "category": "netflix",
-              "entries": 28,
-              "added_entries": 28,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-netflix.srs",
-              "sha256": "2ee5056e380a6cd35cbfc8a5142147db3e0b20acc4393ed49a8d1a29e076f652"
-            },
-            {
-              "id": "loyalsoldier",
-              "category": "netflix",
-              "entries": 28,
-              "added_entries": 0
-            },
-            {
-              "id": "metacubex",
-              "category": "netflix",
-              "entries": 28,
-              "added_entries": 0
+              "id": "dler-netflix",
+              "category": "Netflix",
+              "entries": 7,
+              "added_entries": 7,
+              "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Media/Netflix.list",
+              "sha256": "ef257b1f82bd2fa08d96a48d3820e5f614f29c725f9b5ae4ba7ac3e9d8d990ab"
             }
-          ]
+          ],
+          "source_selection": "override"
         },
         "geosite-paypal": {
           "status": "unsupported",
@@ -5267,7 +5341,8 @@
               "entries": 245,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-paypal@cn": {
           "status": "complete",
@@ -5304,7 +5379,8 @@
               "entries": 12,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-reddit": {
           "status": "complete",
@@ -5341,47 +5417,34 @@
               "entries": 12,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-steam": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 18. Examples: {'exact_domain': ['a4e8s8k3.map2.ssl.hwcdn.net', 'f3b7q2p3.ssl.hwcdn.net', 'lv.queniujq.cn', 'steambroadcast.akamaized.net', 'steamcdn-a.akamaihd.net']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 18
-            },
-            "examples": {
-              "exact_domain": [
-                "a4e8s8k3.map2.ssl.hwcdn.net",
-                "f3b7q2p3.ssl.hwcdn.net",
-                "lv.queniujq.cn",
-                "steambroadcast.akamaized.net",
-                "steamcdn-a.akamaihd.net"
-              ]
-            }
-          },
+          "status": "complete",
+          "rules": 66,
+          "files": [
+            "anywhere/geosite-steam.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Steam",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 69,
+          "redundant_rules_removed": 3,
           "contributions": [
             {
-              "id": "sagernet",
-              "category": "steam",
-              "entries": 61,
-              "added_entries": 61,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-steam.srs",
-              "sha256": "33d52b5765f38beb3018aa17ff1e224bffe498890037e06c159421b56a41ec7d"
-            },
-            {
-              "id": "loyalsoldier",
-              "category": "steam",
-              "entries": 61,
-              "added_entries": 0
-            },
-            {
-              "id": "metacubex",
-              "category": "steam",
-              "entries": 61,
-              "added_entries": 0
+              "id": "blackmatrix7-steam",
+              "category": "Steam",
+              "entries": 69,
+              "added_entries": 69,
+              "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Steam/Steam.list",
+              "sha256": "290ebccc4be56defc7d36f85d8c9777101548a4f2147ca29fe50b794c6a8dec7"
             }
-          ]
+          ],
+          "source_selection": "override"
         },
         "geosite-steam@cn": {
           "status": "unsupported",
@@ -5419,7 +5482,8 @@
               "entries": 19,
               "added_entries": 2
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-telegram": {
           "status": "complete",
@@ -5456,7 +5520,8 @@
               "entries": 21,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-youtube": {
           "status": "unsupported",
@@ -5492,7 +5557,8 @@
               "entries": 178,
               "added_entries": 0
             }
-          ]
+          ],
+          "source_selection": "default"
         },
         "geosite-ai-!cn": {
           "status": "unsupported",
@@ -5647,6 +5713,7 @@
               ]
             }
           ],
+          "source_selection": "default",
           "replaces": "geosite-category-ai-!cn"
         }
       }

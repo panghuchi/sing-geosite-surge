@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-11T05:37:04.188761+00:00",
-  "upstream_revision": "bca856516a88d70250f5aca76f24ff3237545594f3c3e0d3b6470bd8f8005e99",
+  "checked_at": "2026-12-11T05:50:49.736090+00:00",
+  "upstream_revision": "a3780560136318f8c19700f085859a86d6d907a38680e66402b45d2d8abdb7ab",
   "complete": 44,
   "unsupported": 0,
   "outputs": {
@@ -9,8 +9,8 @@
       "unsupported": 0
     },
     "anywhere": {
-      "complete": 13,
-      "unsupported": 31
+      "complete": 21,
+      "unsupported": 23
     }
   }
 }
