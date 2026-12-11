@@ -6,17 +6,19 @@ Source fingerprint: c332e32324cca9955d2f2743063fb224c598c62e0770cfe1ef7677015416
 
 Generated: 44; with skipped conditions: 0; incompatible (not published): 0.
 
+Source mode: first (first available source only).
+
 SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Surge scripting.
 
 | Category | Files | Status | Sources |
 | --- | --- | --- | --- |
 | geosite-ai-alibaba | [ruleset/geosite-ai-alibaba.list](ruleset/geosite-ai-alibaba.list), [domainset/geosite-ai-alibaba.txt](domainset/geosite-ai-alibaba.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-all | [ruleset/geosite-ai-all.list](ruleset/geosite-ai-all.list) | complete (SCRIPT) | sagernet, loyalsoldier, metacubex, vpsdance-ai (default) |
+| geosite-ai-all | [ruleset/geosite-ai-all.list](ruleset/geosite-ai-all.list) | complete (SCRIPT) | vpsdance-ai (override) |
 | geosite-ai-amazon | [ruleset/geosite-ai-amazon.list](ruleset/geosite-ai-amazon.list), [domainset/geosite-ai-amazon.txt](domainset/geosite-ai-amazon.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-anthropic | [ruleset/geosite-ai-anthropic.list](ruleset/geosite-ai-anthropic.list) | complete | sagernet-anthropic, vpsdance-ai (default) |
+| geosite-ai-anthropic | [ruleset/geosite-ai-anthropic.list](ruleset/geosite-ai-anthropic.list), [domainset/geosite-ai-anthropic.txt](domainset/geosite-ai-anthropic.txt) | complete | sagernet-anthropic (default) |
 | geosite-ai-baidu | [ruleset/geosite-ai-baidu.list](ruleset/geosite-ai-baidu.list), [domainset/geosite-ai-baidu.txt](domainset/geosite-ai-baidu.txt) | complete | vpsdance-ai (default) |
 | geosite-ai-bytedance | [ruleset/geosite-ai-bytedance.list](ruleset/geosite-ai-bytedance.list), [domainset/geosite-ai-bytedance.txt](domainset/geosite-ai-bytedance.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-cn | [ruleset/geosite-ai-cn.list](ruleset/geosite-ai-cn.list), [domainset/geosite-ai-cn.txt](domainset/geosite-ai-cn.txt) | complete | vpsdance-ai (default) |
+| geosite-ai-cn | [ruleset/geosite-ai-cn.list](ruleset/geosite-ai-cn.list), [domainset/geosite-ai-cn.txt](domainset/geosite-ai-cn.txt) | complete | vpsdance-ai (override) |
 | geosite-ai-cursor | [ruleset/geosite-ai-cursor.list](ruleset/geosite-ai-cursor.list) | complete | vpsdance-ai (default) |
 | geosite-ai-deepseek | [ruleset/geosite-ai-deepseek.list](ruleset/geosite-ai-deepseek.list), [domainset/geosite-ai-deepseek.txt](domainset/geosite-ai-deepseek.txt) | complete | vpsdance-ai (default) |
 | geosite-ai-google | [ruleset/geosite-ai-google.list](ruleset/geosite-ai-google.list) | complete | vpsdance-ai (default) |
@@ -32,32 +34,34 @@ SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Su
 | geosite-ai-windsurf | [ruleset/geosite-ai-windsurf.list](ruleset/geosite-ai-windsurf.list) | complete | vpsdance-ai (default) |
 | geosite-ai-xiaomi | [ruleset/geosite-ai-xiaomi.list](ruleset/geosite-ai-xiaomi.list), [domainset/geosite-ai-xiaomi.txt](domainset/geosite-ai-xiaomi.txt) | complete | vpsdance-ai (default) |
 | geosite-ai-zhipu | [ruleset/geosite-ai-zhipu.list](ruleset/geosite-ai-zhipu.list), [domainset/geosite-ai-zhipu.txt](domainset/geosite-ai-zhipu.txt) | complete | vpsdance-ai (default) |
-| geosite-apple | [ruleset/geosite-apple.list](ruleset/geosite-apple.list) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-apple@cn | [ruleset/geosite-apple@cn.list](ruleset/geosite-apple@cn.list), [domainset/geosite-apple@cn.txt](domainset/geosite-apple@cn.txt) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-cn | [ruleset/geosite-cn.list](ruleset/geosite-cn.list) | complete (SCRIPT) | sagernet, loyalsoldier, metacubex (default) |
-| geosite-disney | [ruleset/geosite-disney.list](ruleset/geosite-disney.list) | complete | sagernet, loyalsoldier, metacubex (default) |
+| geosite-apple | [ruleset/geosite-apple.list](ruleset/geosite-apple.list) | complete | sagernet (default) |
+| geosite-apple@cn | [ruleset/geosite-apple@cn.list](ruleset/geosite-apple@cn.list), [domainset/geosite-apple@cn.txt](domainset/geosite-apple@cn.txt) | complete | sagernet (default) |
+| geosite-cn | [ruleset/geosite-cn.list](ruleset/geosite-cn.list) | complete (SCRIPT) | sagernet (default) |
+| geosite-disney | [ruleset/geosite-disney.list](ruleset/geosite-disney.list) | complete | sagernet (default) |
 | geoip-cn | [ruleset/geoip-cn.list](ruleset/geoip-cn.list) | complete | geoip-cn (default) |
 | geoip-telegram | [ruleset/geoip-telegram.list](ruleset/geoip-telegram.list) | complete | geoip-telegram (default) |
-| geosite-geolocation-!cn | [ruleset/geosite-geolocation-!cn.list](ruleset/geosite-geolocation-!cn.list) | complete (SCRIPT) | sagernet, loyalsoldier, metacubex (default) |
-| geosite-geolocation-cn | [ruleset/geosite-geolocation-cn.list](ruleset/geosite-geolocation-cn.list) | complete (SCRIPT) | sagernet, loyalsoldier, metacubex (default) |
-| geosite-github | [ruleset/geosite-github.list](ruleset/geosite-github.list), [domainset/geosite-github.txt](domainset/geosite-github.txt) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-google | [ruleset/geosite-google.list](ruleset/geosite-google.list) | complete (SCRIPT) | sagernet, loyalsoldier, metacubex (default) |
-| geosite-hbo | [ruleset/geosite-hbo.list](ruleset/geosite-hbo.list) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-microsoft | [ruleset/geosite-microsoft.list](ruleset/geosite-microsoft.list) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-microsoft@cn | [ruleset/geosite-microsoft@cn.list](ruleset/geosite-microsoft@cn.list), [domainset/geosite-microsoft@cn.txt](domainset/geosite-microsoft@cn.txt) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-netflix | [ruleset/geosite-netflix.list](ruleset/geosite-netflix.list) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-paypal | [ruleset/geosite-paypal.list](ruleset/geosite-paypal.list), [domainset/geosite-paypal.txt](domainset/geosite-paypal.txt) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-paypal@cn | [ruleset/geosite-paypal@cn.list](ruleset/geosite-paypal@cn.list), [domainset/geosite-paypal@cn.txt](domainset/geosite-paypal@cn.txt) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-reddit | [ruleset/geosite-reddit.list](ruleset/geosite-reddit.list), [domainset/geosite-reddit.txt](domainset/geosite-reddit.txt) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-steam | [ruleset/geosite-steam.list](ruleset/geosite-steam.list), [domainset/geosite-steam.txt](domainset/geosite-steam.txt) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-steam@cn | [ruleset/geosite-steam@cn.list](ruleset/geosite-steam@cn.list), [domainset/geosite-steam@cn.txt](domainset/geosite-steam@cn.txt) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-telegram | [ruleset/geosite-telegram.list](ruleset/geosite-telegram.list), [domainset/geosite-telegram.txt](domainset/geosite-telegram.txt) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-youtube | [ruleset/geosite-youtube.list](ruleset/geosite-youtube.list) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-ai-!cn | [ruleset/geosite-ai-!cn.list](ruleset/geosite-ai-!cn.list) | complete (SCRIPT) | sagernet, loyalsoldier, metacubex, vpsdance-ai (default) |
+| geosite-geolocation-!cn | [ruleset/geosite-geolocation-!cn.list](ruleset/geosite-geolocation-!cn.list) | complete (SCRIPT) | sagernet (default) |
+| geosite-geolocation-cn | [ruleset/geosite-geolocation-cn.list](ruleset/geosite-geolocation-cn.list) | complete (SCRIPT) | sagernet (default) |
+| geosite-github | [ruleset/geosite-github.list](ruleset/geosite-github.list), [domainset/geosite-github.txt](domainset/geosite-github.txt) | complete | sagernet (default) |
+| geosite-google | [ruleset/geosite-google.list](ruleset/geosite-google.list) | complete (SCRIPT) | sagernet (default) |
+| geosite-hbo | [ruleset/geosite-hbo.list](ruleset/geosite-hbo.list) | complete | sagernet (default) |
+| geosite-microsoft | [ruleset/geosite-microsoft.list](ruleset/geosite-microsoft.list) | complete | sagernet (default) |
+| geosite-microsoft@cn | [ruleset/geosite-microsoft@cn.list](ruleset/geosite-microsoft@cn.list), [domainset/geosite-microsoft@cn.txt](domainset/geosite-microsoft@cn.txt) | complete | sagernet (default) |
+| geosite-netflix | [ruleset/geosite-netflix.list](ruleset/geosite-netflix.list) | complete | sagernet (default) |
+| geosite-paypal | [ruleset/geosite-paypal.list](ruleset/geosite-paypal.list), [domainset/geosite-paypal.txt](domainset/geosite-paypal.txt) | complete | sagernet (default) |
+| geosite-paypal@cn | [ruleset/geosite-paypal@cn.list](ruleset/geosite-paypal@cn.list), [domainset/geosite-paypal@cn.txt](domainset/geosite-paypal@cn.txt) | complete | sagernet (default) |
+| geosite-reddit | [ruleset/geosite-reddit.list](ruleset/geosite-reddit.list), [domainset/geosite-reddit.txt](domainset/geosite-reddit.txt) | complete | sagernet (default) |
+| geosite-steam | [ruleset/geosite-steam.list](ruleset/geosite-steam.list), [domainset/geosite-steam.txt](domainset/geosite-steam.txt) | complete | sagernet (default) |
+| geosite-steam@cn | [ruleset/geosite-steam@cn.list](ruleset/geosite-steam@cn.list), [domainset/geosite-steam@cn.txt](domainset/geosite-steam@cn.txt) | complete | sagernet (default) |
+| geosite-telegram | [ruleset/geosite-telegram.list](ruleset/geosite-telegram.list), [domainset/geosite-telegram.txt](domainset/geosite-telegram.txt) | complete | sagernet (default) |
+| geosite-youtube | [ruleset/geosite-youtube.list](ruleset/geosite-youtube.list) | complete | sagernet (default) |
+| geosite-ai-!cn | [ruleset/geosite-ai-!cn.list](ruleset/geosite-ai-!cn.list) | complete (SCRIPT) | sagernet (default) |
 
 ## anywhere
 
 Generated: 44; with skipped conditions: 14; incompatible (not published): 0.
+
+Source mode: merge (union of configured sources).
 
 Exact domains are mapped to suffixes (including subdomains). Unsupported conditions follow the configured error/skip policy; skipped entries are listed below.
 
@@ -2332,13 +2336,9 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
 | geosite-ai-alibaba | vpsdance-ai | 11 | 11 |
-| geosite-ai-all | sagernet | 228 | 228 |
-| geosite-ai-all | loyalsoldier | 230 | 2 |
-| geosite-ai-all | metacubex | 230 | 0 |
-| geosite-ai-all | vpsdance-ai | 429 | 250 |
+| geosite-ai-all | vpsdance-ai | 429 | 429 |
 | geosite-ai-amazon | vpsdance-ai | 16 | 16 |
 | geosite-ai-anthropic | sagernet-anthropic | 21 | 21 |
-| geosite-ai-anthropic | vpsdance-ai | 52 | 33 |
 | geosite-ai-baidu | vpsdance-ai | 3 | 3 |
 | geosite-ai-bytedance | vpsdance-ai | 35 | 35 |
 | geosite-ai-cn | vpsdance-ai | 73 | 73 |
@@ -2358,65 +2358,24 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-ai-xiaomi | vpsdance-ai | 3 | 3 |
 | geosite-ai-zhipu | vpsdance-ai | 5 | 5 |
 | geosite-apple | sagernet | 1665 | 1665 |
-| geosite-apple | loyalsoldier | 1671 | 7 |
-| geosite-apple | metacubex | 1671 | 0 |
 | geosite-apple@cn | sagernet | 302 | 302 |
-| geosite-apple@cn | loyalsoldier | 302 | 0 |
-| geosite-apple@cn | metacubex | 302 | 0 |
 | geosite-cn | sagernet | 9680 | 9680 |
-| geosite-cn | loyalsoldier | 108740 | 102098 |
-| geosite-cn | metacubex | 110177 | 4067 |
 | geosite-disney | sagernet | 223 | 223 |
-| geosite-disney | loyalsoldier | 225 | 2 |
-| geosite-disney | metacubex | 225 | 0 |
 | geoip-cn | geoip-cn | 8101 | 8101 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
 | geosite-geolocation-!cn | sagernet | 24026 | 24026 |
-| geosite-geolocation-!cn | loyalsoldier | 27454 | 3820 |
-| geosite-geolocation-!cn | metacubex | 27411 | 3 |
 | geosite-geolocation-cn | sagernet | 9679 | 9679 |
-| geosite-geolocation-cn | loyalsoldier | 5576 | 9 |
-| geosite-geolocation-cn | metacubex | 5576 | 0 |
 | geosite-github | sagernet | 64 | 64 |
-| geosite-github | loyalsoldier | 66 | 2 |
-| geosite-github | metacubex | 66 | 0 |
 | geosite-google | sagernet | 941 | 941 |
-| geosite-google | loyalsoldier | 1081 | 154 |
-| geosite-google | metacubex | 1081 | 0 |
 | geosite-hbo | sagernet | 65 | 65 |
-| geosite-hbo | loyalsoldier | 65 | 1 |
-| geosite-hbo | metacubex | 65 | 0 |
 | geosite-microsoft | sagernet | 713 | 713 |
-| geosite-microsoft | loyalsoldier | 761 | 56 |
-| geosite-microsoft | metacubex | 761 | 6 |
 | geosite-microsoft@cn | sagernet | 189 | 189 |
-| geosite-microsoft@cn | loyalsoldier | 189 | 0 |
-| geosite-microsoft@cn | metacubex | 189 | 0 |
 | geosite-netflix | sagernet | 28 | 28 |
-| geosite-netflix | loyalsoldier | 28 | 0 |
-| geosite-netflix | metacubex | 28 | 0 |
 | geosite-paypal | sagernet | 245 | 245 |
-| geosite-paypal | loyalsoldier | 245 | 0 |
-| geosite-paypal | metacubex | 245 | 0 |
 | geosite-paypal@cn | sagernet | 12 | 12 |
-| geosite-paypal@cn | loyalsoldier | 12 | 0 |
-| geosite-paypal@cn | metacubex | 12 | 0 |
 | geosite-reddit | sagernet | 12 | 12 |
-| geosite-reddit | loyalsoldier | 12 | 0 |
-| geosite-reddit | metacubex | 12 | 0 |
 | geosite-steam | sagernet | 61 | 61 |
-| geosite-steam | loyalsoldier | 61 | 0 |
-| geosite-steam | metacubex | 61 | 0 |
 | geosite-steam@cn | sagernet | 17 | 17 |
-| geosite-steam@cn | loyalsoldier | 17 | 0 |
-| geosite-steam@cn | metacubex | 19 | 2 |
 | geosite-telegram | sagernet | 21 | 21 |
-| geosite-telegram | loyalsoldier | 21 | 0 |
-| geosite-telegram | metacubex | 21 | 0 |
 | geosite-youtube | sagernet | 178 | 178 |
-| geosite-youtube | loyalsoldier | 178 | 1 |
-| geosite-youtube | metacubex | 178 | 0 |
 | geosite-ai-!cn | sagernet | 228 | 228 |
-| geosite-ai-!cn | loyalsoldier | 230 | 2 |
-| geosite-ai-!cn | metacubex | 230 | 0 |
-| geosite-ai-!cn | vpsdance-ai | 356 | 180 |
