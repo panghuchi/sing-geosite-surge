@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: ff50b46e93f4e3a2df93e189c1480bfcb7331a08e4d843ffa4fbc08e8afe8c28
+Source fingerprint: bca856516a88d70250f5aca76f24ff3237545594f3c3e0d3b6470bd8f8005e99
 
 ## surge
 
@@ -330,8 +330,8 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-apple@cn | loyalsoldier | 302 | 0 |
 | geosite-apple@cn | metacubex | 302 | 0 |
 | geosite-cn | sagernet | 9680 | 9680 |
-| geosite-cn | loyalsoldier | 108810 | 102168 |
-| geosite-cn | metacubex | 110177 | 4004 |
+| geosite-cn | loyalsoldier | 108740 | 102098 |
+| geosite-cn | metacubex | 110177 | 4067 |
 | geosite-disney | sagernet | 223 | 223 |
 | geosite-disney | loyalsoldier | 225 | 2 |
 | geosite-disney | metacubex | 225 | 0 |
@@ -341,8 +341,8 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-geolocation-!cn | loyalsoldier | 27454 | 3820 |
 | geosite-geolocation-!cn | metacubex | 27411 | 3 |
 | geosite-geolocation-cn | sagernet | 9679 | 9679 |
-| geosite-geolocation-cn | loyalsoldier | 5575 | 8 |
-| geosite-geolocation-cn | metacubex | 5576 | 1 |
+| geosite-geolocation-cn | loyalsoldier | 5576 | 9 |
+| geosite-geolocation-cn | metacubex | 5576 | 0 |
 | geosite-github | sagernet | 64 | 64 |
 | geosite-github | loyalsoldier | 66 | 2 |
 | geosite-github | metacubex | 66 | 0 |
