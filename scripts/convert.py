@@ -12,6 +12,7 @@ import tempfile
 from sources import load_sources
 from merging import merge_category
 from aggregation import project_sources
+from source_selection import select as select_sources, validate as validate_selection
 from presentation import prepare as prepare_presentation, for_target
 
 
@@ -27,7 +28,7 @@ def write_lines(path, lines):
 def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, aliases=None,
           base_url='https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules',
           output_paths=None, renames=None, outputs=None, presentation=None):
-    """Merge once, resolve target names, then dispatch independent exporters."""
+    """Resolve names, select client sources, merge, then strictly render each client."""
     base_url = base_url.rstrip('/')
     presentation = presentation or {}
     output_paths, renames = output_paths or {}, renames or {}
@@ -49,12 +50,10 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
     metadata = [{k:v for k,v in source.items() if k not in ('documents','category_map')} for source in loaded_sources]
     revision = hashlib.sha256(json.dumps(metadata, sort_keys=True).encode()).hexdigest()
     version = subprocess.run([binary, 'version'], check=True, capture_output=True, text=True).stdout.splitlines()[0]
-    def merge(target):
+    def plan_target(target):
         tag = target if target in output_paths or target.startswith(('geosite-', 'geoip-')) else 'geosite-' + target
-        document, contributions = merge_category(target, [source for source in loaded_sources if target in source['category_map']])
-        return tag, {'document':document, 'contributions':contributions, 'identity':tag, 'stem':output_paths.get(target,tag)}
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        plans = dict(pool.map(merge, targets))
+        return tag, {'target':target, 'identity':tag, 'stem':output_paths.get(target,tag)}
+    plans = dict(map(plan_target, targets))
     for alias, original in (aliases or {}).items():
         if not re.fullmatch(r'geosite-[a-z0-9@!_-]+', alias) or original not in plans or alias in plans:
             raise ValueError('invalid category alias: ' + alias)
@@ -69,6 +68,7 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
         plans[renamed] = dict(plan, stem=stem, replaces=original)
     if len({plan['stem'] for plan in plans.values()}) != len(plans):
         raise ValueError('duplicate output paths')
+    validate_selection(loaded_sources, outputs, plans)
     with tempfile.TemporaryDirectory(prefix='rules-build-') as temp:
         publish = Path(temp)/'publish'
         publish.mkdir()
@@ -77,15 +77,26 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
         for name, options in outputs.items():
             exporter = EXPORTERS[name]
             entries = {}
+            def merge_plan(item):
+                tag, plan = item
+                selected = select_sources(loaded_sources, name, options, tag, plan['target'])
+                return tag, merge_category(plan['target'], selected) if selected else None
+            with ThreadPoolExecutor(max_workers=workers) as pool:
+                merged = dict(pool.map(merge_plan, plans.items()))
             for tag, plan in plans.items():
+                if merged[tag] is None:
+                    continue
+                document, contributions = merged[tag]
                 try:
-                    artifacts, entry = exporter.render(plan['document'],tag,plan['stem'],plan['identity'],dict(options,presentation=for_target(presentation,tag)))
+                    artifacts, entry = exporter.render(document,tag,plan['stem'],plan['identity'],dict(options,presentation=for_target(presentation,tag)))
                 except exporter.Incompatible as error:
                     artifacts = {}
                     entry = {'status':'unsupported', 'reason':str(error)}
                     if hasattr(error, 'details'):
                         entry['issues'] = error.details
-                entry.update({k:plan[k] for k in ('contributions','alias_of','replaces') if k in plan})
+                entry['contributions'] = contributions
+                entry['source_selection'] = 'override' if tag in options.get('source_overrides', {}) else 'default'
+                entry.update({k:plan[k] for k in ('alias_of','replaces') if k in plan})
                 entries[tag] = entry
                 for path, content in artifacts.items():
                     if path in artifact_paths and artifact_paths[path] != content:
@@ -118,12 +129,13 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
             report += ['## '+name,'',f"Complete: {result['complete']}; incompatible (not published): {result['unsupported']}.",'']
             if name=='surge':
                 report += ['SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Surge scripting.','']
-            report += ['| Category | Files | Status |','| --- | --- | --- |']
+            report += ['| Category | Files | Status | Sources |','| --- | --- | --- | --- |']
             for tag,entry in result['categories'].items():
                 paths = entry.get('files',[]) or [entry[k] for k in ('ruleset','domainset') if k in entry]
                 links = ', '.join(f'[{path}]({path})' for path in paths) or '—'
                 status = 'complete' + (' (SCRIPT)' if entry.get('script') else '') if entry['status']=='complete' else 'incompatible'
-                report.append(f'| {tag} | {links} | {status} |')
+                source_ids = ', '.join(item['id'] for item in entry['contributions'])
+                report.append(f"| {tag} | {links} | {status} | {source_ids} ({entry['source_selection']}) |")
             for tag,entry in result['categories'].items():
                 if entry['status']!='complete':
                     report += ['', '### '+tag,'','```text',entry['reason'],'```']

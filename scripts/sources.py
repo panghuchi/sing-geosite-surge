@@ -12,6 +12,7 @@ from urllib.request import urlopen
 from urllib.error import HTTPError
 from geosite_dat import extract
 from provider_yaml import load_provider_archive
+from rule_list import load as load_rule_list
 
 
 def download(url, max_bytes=128 * 1024 * 1024):
@@ -64,7 +65,7 @@ def load_srs(config, categories, fetch, binary):
 
 
 # New formats register a reader here. Readers only need to produce the same IR.
-ADAPTERS = {'v2ray-geosite': load_dat, 'sing-box-srs': load_srs, 'provider-yaml-archive': load_provider_archive}
+ADAPTERS = {'classical-rule-list': load_rule_list, 'v2ray-geosite': load_dat, 'sing-box-srs': load_srs, 'provider-yaml-archive': load_provider_archive}
 
 
 def category_name(name):
@@ -108,5 +109,6 @@ def load_sources(configs, categories, fetch=download, binary="sing-box"):
         result.append({'id': identity, **metadata,
                        'documents': {target: decoded[name] for target, name in selected.items() if name in decoded},
                        'category_map': selected,
-                       'missing_categories': missing, 'publish': config.get('publish', True)})
+                       'missing_categories': missing, 'publish': config.get('publish', True),
+                       **({'outputs': config['outputs']} if 'outputs' in config else {})})
     return result

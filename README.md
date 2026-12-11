@@ -17,11 +17,11 @@ config.json
                                           ↓
                                     统一规则模型
                                           ↓
-                                标签筛选与配置聚合 → 合并、规范化、去重
+                                标签筛选与配置聚合 → 按客户端选源、合并、规范化、去重
                                           ↓
-                                    Surge 装配输出
+                                Surge / Anywhere 独立装配输出
                                           ↓
-                         每个分类一个最终 RULE-SET 文件
+                         每个客户端、分类生成对应格式的最终规则文件
                          可选 DOMAIN-SET、脚本及来源报告
 ```
 
@@ -32,6 +32,7 @@ config.json
 | 配置 | 声明源地址、格式、目标分类、分类映射和失败策略 | `config.json` |
 | 源适配 | 下载并解析特定格式，输出统一规则；不生成 Surge 文件 | `scripts/sources.py`、`scripts/geosite_dat.py` |
 | 聚合 | 按标签或成员选择组成总集和厂商集，不写厂商专属分支 | `scripts/aggregation.py` |
+| 选源 | 按客户端默认范围和分类覆盖配置选择来源，校验缺失与拼写 | `scripts/source_selection.py` |
 | 合并 | 对同一目标分类的统一规则做规范化、合并去重，并记录贡献 | `scripts/merging.py` |
 | 装配 | 通过格式注册表分发给独立输出器，生成各客户端产物和报告 | `scripts/exporters.py`、`scripts/surge_renderer.py`、`scripts/anywhere_renderer.py` |
 | 发布 | 检查覆盖范围是否回退，再更新 rules 分支 | `scripts/publish.py` |
@@ -40,13 +41,14 @@ config.json
 
 ## 源配置
 
-所有源统一声明在 `config.json` 的 `sources` 数组中。当前包括三个 Geosite 源、两个 GeoIP 源，以及一个 AI 服务目录源：
+所有源统一声明在 `config.json` 的 `sources` 数组中。当前包括三个 Geosite 源、两个 GeoIP 源、一个 AI 服务目录源，以及三个 Anywhere 专用补充源：
 
 - SagerNet/sing-geosite：SRS 模板地址。
 - Loyalsoldier/v2ray-rules-dat：geosite.dat。
 - MetaCubeX/meta-rules-dat：geosite.dat。
 - Telegram GeoIP：Loyalsoldier SRS。
 - CN GeoIP：SagerNet SRS。
+- Anywhere 补充：[ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[blackmatrix7](https://github.com/blackmatrix7/ios_rule_script)、[dler-io](https://github.com/dler-io/Rules)，直接读取原始规则列表。
 - AI 服务目录：[VPSDance/ai-proxy-rules](https://github.com/VPSDance/ai-proxy-rules)，读取原始厂商 YAML，保留正则、进程、IP、ASN 和地区元数据。
 
 ### 同一批分类的多个源
@@ -78,9 +80,9 @@ config.json
 ```
 
 - `id`：唯一来源标识，用于报告和追踪，不参与转换逻辑判断。
-- `format`：选择已注册的格式适配器，目前支持 `sing-box-srs`、`v2ray-geosite`、`provider-yaml-archive`。
-- `url_template`：SRS 模板，`{category}` 替换为上游分类名，只下载选中的分类。
-- `url`：DAT 整库地址，或单个 SRS 文件地址。
+- `format`：选择已注册的格式适配器，目前支持 `sing-box-srs`、`v2ray-geosite`、`provider-yaml-archive`、`classical-rule-list`。
+- `url_template`：SRS 或规则列表模板，`{category}` 替换为上游分类名，只下载选中的分类。
+- `url`：DAT 整库地址，或单个 SRS、规则列表文件地址。
 - `categories`：默认的 Geosite 目标分类；输出时统一命名为 `geosite-分类`。
 
 例如三个源的 Netflix 最终都合并到 **`ruleset/geosite-netflix.list`**，不会为每个源分别生成 Netflix 订阅。更换、增加来源不改变目标文件路径。
@@ -228,10 +230,10 @@ python3 -m unittest discover -s tests -v
 
 ## Anywhere Proxy 严格输出
 
-同一份源数据、聚合配置和合并结果现在通过两个独立输出器生成：
+来源和聚合逻辑共用，按客户端选源后分别合并、严格转换：
 
 ```text
-来源适配 → 统一规则 → 分类聚合、合并去重 → 输出器注册表
+来源适配 → 统一规则 → 分类聚合 → 客户端选源、合并去重 → 输出器注册表
                                          ├─ Surge：ruleset/、domainset/、正则脚本
                                          └─ Anywhere：anywhere/*.arrs
 ```
@@ -286,7 +288,7 @@ anywhere/geoip-telegram.arrs
 anywhere/geosite-paypal@cn.arrs
 ```
 
-可将 Raw URL 作为 Anywhere 规则订阅导入，随后在应用中指定策略。最终可用分类以 `rules` 分支报告中 `anywhere` 一节为准；**不能假设 Surge 有某分类，Anywhere 就一定也有**。初次实测的44个分类中，13个可等价表达、31个不兼容，包括部分 AI 总集和厂商集。
+可将 Raw URL 作为 Anywhere 规则订阅导入，随后在应用中指定策略。最终可用分类以 `rules` 分支报告中 `anywhere` 一节为准；**不能假设 Surge 有某分类，Anywhere 就一定也有**。原始 Geosite 集合的44个分类中，13个可等价表达；现为8个额外分类配置独立来源，预计可用21个，最终数量取决于当天上游内容。其余分类继续报告不兼容。
 
 `manifest.json` 保留原有 Surge 顶层字段，并新增 `outputs.surge`、`outputs.anywhere`。每种格式有独立的成功/失败数量和分类状态；Anywhere 成功项的 `files` 列出全部文件/分片，失败项的 `issues` 记录条件类型、条数和样例。`status.json` 同时记录两种格式的计数。
 
@@ -327,3 +329,51 @@ anywhere/geosite-paypal@cn.arrs
 资源来自 [Homarr Dashboard Icons](https://github.com/homarr-labs/dashboard-icons)，原始地址、SHA-256和大小记录在 `assets/icons/SOURCES.json`；授权保存在 `assets/icons/LICENSE`，发布时同步到 `licenses/dashboard-icons/`。品牌图标的相关权利归各自权利人。
 
 **已安装订阅的更新行为：**当前 Anywhere 刷新操作会同步图标和规则，但不会覆盖已有名称。刷新订阅即可获取图标；旧名称需要在客户端手动修改，或删除旧条目后使用原 URL 重新导入。重新导入后请恢复该条目的策略设置，避免同时保留两份相同订阅。此行为依据 [客户端刷新实现](https://github.com/NodePassProject/Anywhere/blob/main/Shared/Operations/RoutingRuleSetOperations.swift)。
+
+
+## 按客户端选择来源
+
+源适配器只负责读取原格式；`scripts/source_selection.py` 只负责客户端选源；合并器负责去重；输出器独立检查是否可以严格表达。没有按厂商或源仓库名称编写特殊逻辑。
+
+源配置的可选 `outputs` 限定适用客户端，不填则供所有客户端使用。输出配置的 `source_overrides` 按**最终目标标签（重命名后）**指定来源 ID 列表：它替换该客户端该分类的默认来源集合，而不是追加。列表可包含多个源，仍按全局源配置顺序合并去重。未配置覆盖的分类沿用所有适用来源。未知来源、拼错目标、来源不适用或缺少目标文档均报错，不会回退到其他源。
+
+```json
+{
+  "sources": [{
+    "id": "acl4ssr",
+    "format": "classical-rule-list",
+    "url_template": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/{category}.list",
+    "targets": {"google": "Google"},
+    "outputs": ["anywhere"]
+  }],
+  "outputs": {
+    "surge": {"on_incompatible": "error"},
+    "anywhere": {
+      "mode": "strict",
+      "on_incompatible": "report",
+      "source_overrides": {"geosite-google": ["acl4ssr"]}
+    }
+  }
+}
+```
+
+以上是字段示例，应合并进现有配置。Surge 继续使用原有完整来源；Anywhere 当前覆盖如下：
+
+| 目标 | Anywhere 来源 | 上游分类 |
+| --- | --- | --- |
+| geosite-google | ACL4SSR | Google |
+| geosite-microsoft | ACL4SSR | Microsoft |
+| geosite-github | ACL4SSR | Github |
+| geosite-disney | ACL4SSR | DisneyPlus |
+| geosite-ai-openai | ACL4SSR | OpenAi |
+| geosite-ai-anthropic | ACL4SSR | Claude |
+| geosite-steam | blackmatrix7/ios_rule_script | Steam |
+| geosite-netflix | dler-io/Rules | Netflix |
+
+**严格等价是相对于各客户端选定的来源集合，不代表 Anywhere 与 Surge 覆盖范围相同。**例如 ACL4SSR Claude 当前仅两个后缀，dler Netflix 当前仅七个后缀；GitHub 来源包含较宽的关键词规则，这也是该上游本身的语义。不会把这些列表宣称为完整 Geosite 的等价替代。后续补源可直接修改配置。
+
+`classical-rule-list` 支持固定 `url` 或 `url_template`，严格解析策略无关的 DOMAIN、DOMAIN-SUFFIX、DOMAIN-KEYWORD、DOMAIN-REGEX、IP-CIDR、IP-CIDR6、IP-ASN、PROCESS-NAME。精确域名仍是精确域名，不会改成后缀；正则、进程、ASN 保留至输出器判断。未知条件、逻辑表达式、附带策略或非法选项都会停止构建；仅允许 IP/ASN 行带 `no-resolve` 解析提示，统一模型保留地址匹配条件，解析行为由客户端配置决定。不会读取本项目生成的 Surge 产物作为源。
+
+每个输出的 `manifest.outputs[client].categories[tag].contributions` 记录实际来源、上游 URL、SHA-256 和去重数量，`source_selection` 表示 `default` 或 `override`；生成报告也逐分类显示所用来源。顶层 `categories` 仍兼容原 Surge 清单。任何已发布分类退化为不兼容时，原有发布保护会阻止整次更新。
+
+参考上游：[ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[blackmatrix7](https://github.com/blackmatrix7/ios_rule_script)、[dler-io](https://github.com/dler-io/Rules)。

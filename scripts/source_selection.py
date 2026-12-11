@@ -1,0 +1,30 @@
+"""Client source routing, independent of formats, category names and exporters."""
+
+
+def validate(sources, outputs, tags):
+    ids = {source['id'] for source in sources}
+    for source in sources:
+        allowed = source.get('outputs')
+        if allowed is not None and (not isinstance(allowed, list) or not allowed or
+                                    any(not isinstance(name, str) or name not in outputs for name in allowed)):
+            raise ValueError('source outputs must name configured exporters: ' + source['id'])
+    for client, options in outputs.items():
+        overrides = options.get('source_overrides', {})
+        if not isinstance(overrides, dict):
+            raise ValueError('source_overrides must be a mapping')
+        for tag, selected in overrides.items():
+            if tag not in tags or not isinstance(selected, list) or not selected or any(not isinstance(identity, str) for identity in selected) or len(set(selected)) != len(selected):
+                raise ValueError('invalid source override: ' + str(tag))
+            if any(identity not in ids for identity in selected):
+                raise ValueError('unknown override source: ' + tag)
+
+
+def select(sources, client, options, tag, target):
+    selected = options.get('source_overrides', {}).get(tag)
+    candidates = [s for s in sources if client in s.get('outputs', [client])]
+    if selected is not None:
+        candidates = [s for s in candidates if s['id'] in selected]
+        provided = {s['id'] for s in candidates if target in s['documents']}
+        if provided != set(selected):
+            raise ValueError('override source unavailable for ' + client + '/' + tag)
+    return [s for s in candidates if target in s['category_map']]
