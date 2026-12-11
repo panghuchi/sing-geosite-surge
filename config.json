@@ -462,10 +462,14 @@
         "icon_dark": "assets/icons/disney-plus.png"
       },
       "geosite-cn": {
-        "name": "China Domains"
+        "name": "China Domains",
+        "icon_light": "assets/icons/anywhere-china.png",
+        "icon_dark": "assets/icons/anywhere-china.png"
       },
       "geoip-cn": {
-        "name": "China IP"
+        "name": "China IP",
+        "icon_light": "assets/icons/anywhere-china.png",
+        "icon_dark": "assets/icons/anywhere-china.png"
       },
       "geosite-paypal": {
         "name": "PayPal",
@@ -613,7 +617,8 @@
     "notices": {
       "dashboard-icons/LICENSE": "assets/icons/LICENSE",
       "dashboard-icons/SOURCES.json": "assets/icons/SOURCES.json",
-      "anywhere-ai/NOTICE.txt": "assets/icons/ANYWHERE-AI-NOTICE.txt"
+      "anywhere-ai/NOTICE.txt": "assets/icons/ANYWHERE-AI-NOTICE.txt",
+      "anywhere-china/NOTICE.txt": "assets/icons/ANYWHERE-CHINA-NOTICE.txt"
     }
   }
 }
