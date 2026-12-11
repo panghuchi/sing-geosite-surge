@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "c332e32324cca9955d2f2743063fb224c598c62e0770cfe1ef7677015416bfcf",
+  "upstream_revision": "c5aef9fcbe7e9429dd89f2eaec0144ced9daedca48e4035ae81024d375a95d04",
   "decoder": "sing-box version 1.14.4",
   "complete": 44,
   "unsupported": 0,
@@ -126,7 +126,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "95ff63fe192d2254a53bf7791af55cce7bece1008c4a3b236bbea4c4fed11275",
+      "sha256": "b4a0b15a3f66de28a7f8f6c7bc58e2009c2497b324e6ab853483613b286ce2b8",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -164,7 +164,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "b61ca42e172ab7abb754fab93abab5ca5fd62723510241bebd632fe2597a539c",
+      "sha256": "8211482e43fae055d40066513e0591dd338f5ca3a20a5303df34e86d1b543e56",
       "labels": {
         "adobe-firefly": {
           "provider": "adobe-firefly",
@@ -5571,7 +5571,7 @@
         },
         "geosite-geolocation-!cn": {
           "status": "complete",
-          "rules": 26696,
+          "rules": 26697,
           "files": [
             "anywhere/geosite-geolocation-!cn.arrs"
           ],
@@ -5581,7 +5581,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 27849,
+          "source_rules": 27850,
           "skipped_rules": 151,
           "skipped": {
             "counts": {
@@ -5881,8 +5881,8 @@
             {
               "id": "metacubex",
               "category": "geolocation-!cn",
-              "entries": 27411,
-              "added_entries": 3
+              "entries": 27412,
+              "added_entries": 4
             }
           ],
           "source_mode": "merge",
