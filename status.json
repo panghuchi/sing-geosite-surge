@@ -1,16 +1,18 @@
 {
-  "checked_at": "2026-12-11T05:50:49.736090+00:00",
-  "upstream_revision": "a3780560136318f8c19700f085859a86d6d907a38680e66402b45d2d8abdb7ab",
+  "checked_at": "2026-12-11T06:03:51.665483+00:00",
+  "upstream_revision": "c332e32324cca9955d2f2743063fb224c598c62e0770cfe1ef7677015416bfcf",
   "complete": 44,
   "unsupported": 0,
   "outputs": {
     "surge": {
       "complete": 44,
-      "unsupported": 0
+      "unsupported": 0,
+      "with_skipped": 0
     },
     "anywhere": {
-      "complete": 21,
-      "unsupported": 23
+      "complete": 44,
+      "unsupported": 0,
+      "with_skipped": 14
     }
   }
 }

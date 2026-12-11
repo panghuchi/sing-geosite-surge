@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "a3780560136318f8c19700f085859a86d6d907a38680e66402b45d2d8abdb7ab",
+  "upstream_revision": "c332e32324cca9955d2f2743063fb224c598c62e0770cfe1ef7677015416bfcf",
   "decoder": "sing-box version 1.14.4",
   "complete": 44,
   "unsupported": 0,
@@ -97,6 +97,19 @@
           "category-ai-!cn"
         ]
       }
+    },
+    {
+      "id": "sagernet-anthropic",
+      "url_template": null,
+      "files": {
+        "anthropic": {
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-anthropic.srs",
+          "sha256": "0d46edd90f2eed3e33734fbb2b4ec873f6e7829b484f55368e3f9141263254b7"
+        }
+      },
+      "missing_categories": [],
+      "publish": true,
+      "members": {}
     },
     {
       "id": "loyalsoldier",
@@ -1364,71 +1377,6 @@
           "windsurf"
         ]
       }
-    },
-    {
-      "id": "acl4ssr",
-      "files": {
-        "Claude": {
-          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Claude.list",
-          "sha256": "3ac0f58fad5d1fe7067e4c0bd598ca84b9497597fc95f6473e5e1c00c31f3948"
-        },
-        "DisneyPlus": {
-          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/DisneyPlus.list",
-          "sha256": "1c6c36f73a3add2244d0d16720d579913799e25b2a3db8720b5709d978156164"
-        },
-        "Github": {
-          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Github.list",
-          "sha256": "da647aa0833ef543166cf2db88d308ced607e29f8be7ced083a9806fc030809c"
-        },
-        "Google": {
-          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list",
-          "sha256": "16b21eebc7a8ab3c08dcdb0f601b5c0b7b4182f46643a6180dfb9bb6fb83bd61"
-        },
-        "Microsoft": {
-          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Microsoft.list",
-          "sha256": "8df5719d9e188c950a86138a3799cc3ae8da7574e26264f2fb0fd7d22af91015"
-        },
-        "OpenAi": {
-          "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list",
-          "sha256": "3fde01190c82d9911cb247d99e941cb3b8e53c410e574240bc7d2a9227b153ab"
-        }
-      },
-      "missing_categories": [],
-      "publish": true,
-      "outputs": [
-        "anywhere"
-      ],
-      "members": {}
-    },
-    {
-      "id": "blackmatrix7-steam",
-      "files": {
-        "Steam": {
-          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Steam/Steam.list",
-          "sha256": "290ebccc4be56defc7d36f85d8c9777101548a4f2147ca29fe50b794c6a8dec7"
-        }
-      },
-      "missing_categories": [],
-      "publish": true,
-      "outputs": [
-        "anywhere"
-      ],
-      "members": {}
-    },
-    {
-      "id": "dler-netflix",
-      "files": {
-        "Netflix": {
-          "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Media/Netflix.list",
-          "sha256": "ef257b1f82bd2fa08d96a48d3820e5f614f29c725f9b5ae4ba7ac3e9d8d990ab"
-        }
-      },
-      "missing_categories": [],
-      "publish": true,
-      "outputs": [
-        "anywhere"
-      ],
-      "members": {}
     }
   ],
   "categories": {
@@ -1623,14 +1571,22 @@
     },
     "geosite-ai-anthropic": {
       "status": "complete",
-      "rules": 52,
+      "rules": 54,
       "ruleset": "ruleset/geosite-ai-anthropic.list",
       "contributions": [
+        {
+          "id": "sagernet-anthropic",
+          "category": "anthropic",
+          "entries": 21,
+          "added_entries": 21,
+          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-anthropic.srs",
+          "sha256": "0d46edd90f2eed3e33734fbb2b4ec873f6e7829b484f55368e3f9141263254b7"
+        },
         {
           "id": "vpsdance-ai",
           "category": "ai-anthropic",
           "entries": 52,
-          "added_entries": 52,
+          "added_entries": 33,
           "members": [
             "anthropic"
           ]
@@ -2727,6 +2683,7 @@
       "mode": "native",
       "complete": 44,
       "unsupported": 0,
+      "with_skipped": 0,
       "categories": {
         "geosite-ai-alibaba": {
           "status": "complete",
@@ -2919,14 +2876,22 @@
         },
         "geosite-ai-anthropic": {
           "status": "complete",
-          "rules": 52,
+          "rules": 54,
           "ruleset": "ruleset/geosite-ai-anthropic.list",
           "contributions": [
+            {
+              "id": "sagernet-anthropic",
+              "category": "anthropic",
+              "entries": 21,
+              "added_entries": 21,
+              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-anthropic.srs",
+              "sha256": "0d46edd90f2eed3e33734fbb2b4ec873f6e7829b484f55368e3f9141263254b7"
+            },
             {
               "id": "vpsdance-ai",
               "category": "ai-anthropic",
               "entries": 52,
-              "added_entries": 52,
+              "added_entries": 33,
               "members": [
                 "anthropic"
               ]
@@ -4020,24 +3985,38 @@
       }
     },
     "anywhere": {
-      "mode": "strict",
-      "complete": 21,
-      "unsupported": 23,
+      "mode": "domain-suffix",
+      "complete": 44,
+      "unsupported": 0,
+      "with_skipped": 14,
       "categories": {
         "geosite-ai-alibaba": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 3. Examples: {'exact_domain': ['bailian.console.aliyun.com', 'dashscope.aliyuncs.com', 'qodercn-jb.oss-cn-hangzhou.aliyuncs.com']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 3
-            },
-            "examples": {
-              "exact_domain": [
-                "bailian.console.aliyun.com",
-                "dashscope.aliyuncs.com",
-                "qodercn-jb.oss-cn-hangzhou.aliyuncs.com"
-              ]
-            }
+          "status": "complete",
+          "rules": 11,
+          "files": [
+            "anywhere/geosite-ai-alibaba.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Alibaba AI",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 11,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "bailian.console.aliyun.com",
+              "dashscope.aliyuncs.com",
+              "qodercn-jb.oss-cn-hangzhou.aliyuncs.com"
+            ]
           },
           "contributions": [
             {
@@ -4053,23 +4032,61 @@
           "source_selection": "default"
         },
         "geosite-ai-all": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 67; domain_regex: 1; ip_asn: 3; process_name: 23. Examples: {'exact_domain': ['ai.developer.meta.com', 'ai.youdao.com', 'aicloud-fe.ydstatic.com', 'alkalicore-pa.clients6.google.com', 'alkalimakersuite-pa.clients6.google.com'], 'domain_regex': ['^chatgpt-async-webps-prod-\\\\S+-\\\\d+\\\\.webpubsub\\\\.azure\\\\.com$'], 'ip_asn': ['14061', '399358', '401518'], 'process_name': ['Antigravity', 'Antigravity.exe', 'Augment', 'Augment.exe', 'ChatGPT']}",
-          "issues": {
+          "status": "complete",
+          "rules": 420,
+          "files": [
+            "anywhere/geosite-ai-all.arrs"
+          ],
+          "parts": 1,
+          "display_name": "All AI",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 480,
+          "skipped_rules": 27,
+          "skipped": {
             "counts": {
-              "exact_domain": 67,
               "domain_regex": 1,
               "ip_asn": 3,
               "process_name": 23
             },
-            "examples": {
-              "exact_domain": [
-                "ai.developer.meta.com",
-                "ai.youdao.com",
-                "aicloud-fe.ydstatic.com",
-                "alkalicore-pa.clients6.google.com",
-                "alkalimakersuite-pa.clients6.google.com"
+            "values": {
+              "domain_regex": [
+                "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
               ],
+              "ip_asn": [
+                "14061",
+                "399358",
+                "401518"
+              ],
+              "process_name": [
+                "Antigravity",
+                "Antigravity.exe",
+                "Augment",
+                "Augment.exe",
+                "ChatGPT",
+                "ChatGPT.exe",
+                "Claude",
+                "Claude.exe",
+                "Codex",
+                "Codex.exe",
+                "Cursor",
+                "Cursor.exe",
+                "Windsurf",
+                "Windsurf.exe",
+                "antigravity",
+                "augment",
+                "chatgpt",
+                "claude",
+                "claude.exe",
+                "codex",
+                "cowork-svc.exe",
+                "cursor",
+                "windsurf"
+              ]
+            },
+            "examples": {
               "domain_regex": [
                 "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
               ],
@@ -4086,6 +4103,79 @@
                 "ChatGPT"
               ]
             }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 33,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "ai.developer.meta.com",
+              "ai.youdao.com",
+              "aicloud-fe.ydstatic.com",
+              "alkalicore-pa.clients6.google.com",
+              "alkalimakersuite-pa.clients6.google.com",
+              "anthropic-com.ghost.io",
+              "anthropic.com.cdn.cloudflare.net",
+              "antigravity-pa.googleapis.com",
+              "antigravity.googleapis.com",
+              "api.cloudflare.com",
+              "api.hunyuan.cloud.tencent.com",
+              "api.minimaxi.com",
+              "api.msn.com",
+              "appsgenaiserver-pa.clients.google.com",
+              "appsgenaiserver-pa.clients6.google.com",
+              "appsgenaiserver-pa.googleapis.com",
+              "ark.cn-beijing.volces.com",
+              "assets.msn.com",
+              "aws-language-servers.us-east-1.amazonaws.com",
+              "aws-toolkit-language-servers.amazonaws.com",
+              "bailian.console.aliyun.com",
+              "cdn.growthbook.io",
+              "cdn.usefathom.com",
+              "client-telemetry.us-east-1.amazonaws.com",
+              "cloudaicompanion.googleapis.com",
+              "cloudcode-pa.googleapis.com",
+              "codewhisperer.us-east-1.amazonaws.com",
+              "cognito-identity.us-east-1.amazonaws.com",
+              "copilot-proxy.githubusercontent.com",
+              "copilot-telemetry-service.githubusercontent.com",
+              "copilot-telemetry.githubusercontent.com",
+              "copilot-workspace.githubnext.com",
+              "copilotprodattachments.blob.core.windows.net",
+              "daily-cloudcode-pa.googleapis.com",
+              "dashscope.aliyuncs.com",
+              "developer.meta.com",
+              "ernie.baidu.com",
+              "gateway.bingviz.microsoft.net",
+              "gateway.bingviz.microsoftapp.net",
+              "geminiweb-pa.clients.google.com",
+              "geminiweb-pa.clients6.google.com",
+              "hunyuan.tencentcloudapi.com",
+              "idetoolkits-hostedfiles.amazonaws.com",
+              "idetoolkits.amazonwebservices.com",
+              "in.appcenter.ms",
+              "llama.developer.meta.com",
+              "location.microsoft.com",
+              "notebooklm-pa.googleapis.com",
+              "notebooklm.googleapis.com",
+              "odc.officeapps.live.com",
+              "openapi.youdao.com",
+              "ppl-ai-file-upload.s3.amazonaws.com",
+              "pplx-res.cloudinary.com",
+              "production-copilot-host-westus.webpubsub.azure.com",
+              "q-developer-integration.us-east-1.api.aws",
+              "qanything.ai",
+              "qanything.youdao.com",
+              "qianfan.baidubce.com",
+              "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
+              "self.events.data.microsoft.com",
+              "servd-anthropic-website.b-cdn.net",
+              "static.cloudflareinsights.com",
+              "storage.googleapis.com",
+              "sydney.bing.com",
+              "tokenplan.youdao.com",
+              "webchannel-alkalimakersuite-pa.clients6.google.com",
+              "yiyan.baidu.com"
+            ]
           },
           "contributions": [
             {
@@ -4230,21 +4320,37 @@
           "source_selection": "default"
         },
         "geosite-ai-amazon": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 8. Examples: {'exact_domain': ['aws-language-servers.us-east-1.amazonaws.com', 'aws-toolkit-language-servers.amazonaws.com', 'client-telemetry.us-east-1.amazonaws.com', 'codewhisperer.us-east-1.amazonaws.com', 'cognito-identity.us-east-1.amazonaws.com']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 8
-            },
-            "examples": {
-              "exact_domain": [
-                "aws-language-servers.us-east-1.amazonaws.com",
-                "aws-toolkit-language-servers.amazonaws.com",
-                "client-telemetry.us-east-1.amazonaws.com",
-                "codewhisperer.us-east-1.amazonaws.com",
-                "cognito-identity.us-east-1.amazonaws.com"
-              ]
-            }
+          "status": "complete",
+          "rules": 16,
+          "files": [
+            "anywhere/geosite-ai-amazon.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Amazon AI",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 16,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "aws-language-servers.us-east-1.amazonaws.com",
+              "aws-toolkit-language-servers.amazonaws.com",
+              "client-telemetry.us-east-1.amazonaws.com",
+              "codewhisperer.us-east-1.amazonaws.com",
+              "cognito-identity.us-east-1.amazonaws.com",
+              "idetoolkits-hostedfiles.amazonaws.com",
+              "idetoolkits.amazonwebservices.com",
+              "q-developer-integration.us-east-1.api.aws"
+            ]
           },
           "contributions": [
             {
@@ -4262,7 +4368,7 @@
         },
         "geosite-ai-anthropic": {
           "status": "complete",
-          "rules": 2,
+          "rules": 44,
           "files": [
             "anywhere/geosite-ai-anthropic.arrs"
           ],
@@ -4272,34 +4378,99 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 2,
-          "redundant_rules_removed": 0,
-          "contributions": [
-            {
-              "id": "acl4ssr",
-              "category": "Claude",
-              "entries": 2,
-              "added_entries": 2,
-              "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Claude.list",
-              "sha256": "3ac0f58fad5d1fe7067e4c0bd598ca84b9497597fc95f6473e5e1c00c31f3948"
-            }
-          ],
-          "source_selection": "override"
-        },
-        "geosite-ai-baidu": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 3. Examples: {'exact_domain': ['ernie.baidu.com', 'qianfan.baidubce.com', 'yiyan.baidu.com']}",
-          "issues": {
+          "source_rules": 54,
+          "skipped_rules": 6,
+          "skipped": {
             "counts": {
-              "exact_domain": 3
+              "ip_asn": 1,
+              "process_name": 5
+            },
+            "values": {
+              "ip_asn": [
+                "399358"
+              ],
+              "process_name": [
+                "Claude",
+                "Claude.exe",
+                "claude",
+                "claude.exe",
+                "cowork-svc.exe"
+              ]
             },
             "examples": {
-              "exact_domain": [
-                "ernie.baidu.com",
-                "qianfan.baidubce.com",
-                "yiyan.baidu.com"
+              "ip_asn": [
+                "399358"
+              ],
+              "process_name": [
+                "Claude",
+                "Claude.exe",
+                "claude",
+                "claude.exe",
+                "cowork-svc.exe"
               ]
             }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 4,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "anthropic-com.ghost.io",
+              "anthropic.auth0.com",
+              "anthropic.com.cdn.cloudflare.net",
+              "cdn.growthbook.io",
+              "cdn.usefathom.com",
+              "servd-anthropic-website.b-cdn.net",
+              "storage.googleapis.com"
+            ]
+          },
+          "contributions": [
+            {
+              "id": "sagernet-anthropic",
+              "category": "anthropic",
+              "entries": 21,
+              "added_entries": 21,
+              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-anthropic.srs",
+              "sha256": "0d46edd90f2eed3e33734fbb2b4ec873f6e7829b484f55368e3f9141263254b7"
+            },
+            {
+              "id": "vpsdance-ai",
+              "category": "ai-anthropic",
+              "entries": 52,
+              "added_entries": 33,
+              "members": [
+                "anthropic"
+              ]
+            }
+          ],
+          "source_selection": "default"
+        },
+        "geosite-ai-baidu": {
+          "status": "complete",
+          "rules": 3,
+          "files": [
+            "anywhere/geosite-ai-baidu.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Baidu AI",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 3,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "ernie.baidu.com",
+              "qianfan.baidubce.com",
+              "yiyan.baidu.com"
+            ]
           },
           "contributions": [
             {
@@ -4327,7 +4498,17 @@
             "icon-dark"
           ],
           "source_rules": 35,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 1,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "vpsdance-ai",
@@ -4343,21 +4524,46 @@
           "source_selection": "default"
         },
         "geosite-ai-cn": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 17. Examples: {'exact_domain': ['ai.youdao.com', 'aicloud-fe.ydstatic.com', 'api.hunyuan.cloud.tencent.com', 'api.minimax.io', 'api.minimaxi.com']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 17
-            },
-            "examples": {
-              "exact_domain": [
-                "ai.youdao.com",
-                "aicloud-fe.ydstatic.com",
-                "api.hunyuan.cloud.tencent.com",
-                "api.minimax.io",
-                "api.minimaxi.com"
-              ]
-            }
+          "status": "complete",
+          "rules": 73,
+          "files": [
+            "anywhere/geosite-ai-cn.arrs"
+          ],
+          "parts": 1,
+          "display_name": "China AI",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 73,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "ai.youdao.com",
+              "aicloud-fe.ydstatic.com",
+              "api.hunyuan.cloud.tencent.com",
+              "api.minimax.io",
+              "api.minimaxi.com",
+              "ark.cn-beijing.volces.com",
+              "bailian.console.aliyun.com",
+              "dashscope.aliyuncs.com",
+              "ernie.baidu.com",
+              "hunyuan.tencentcloudapi.com",
+              "openapi.youdao.com",
+              "qanything.ai",
+              "qanything.youdao.com",
+              "qianfan.baidubce.com",
+              "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
+              "tokenplan.youdao.com",
+              "yiyan.baidu.com"
+            ]
           },
           "contributions": [
             {
@@ -4387,11 +4593,29 @@
           "source_selection": "default"
         },
         "geosite-ai-cursor": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: process_name: 3. Examples: {'process_name': ['Cursor', 'Cursor.exe', 'cursor']}",
-          "issues": {
+          "status": "complete",
+          "rules": 5,
+          "files": [
+            "anywhere/geosite-ai-cursor.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Cursor",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 8,
+          "skipped_rules": 3,
+          "skipped": {
             "counts": {
               "process_name": 3
+            },
+            "values": {
+              "process_name": [
+                "Cursor",
+                "Cursor.exe",
+                "cursor"
+              ]
             },
             "examples": {
               "process_name": [
@@ -4400,6 +4624,11 @@
                 "cursor"
               ]
             }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
           },
           "contributions": [
             {
@@ -4427,7 +4656,17 @@
             "icon-dark"
           ],
           "source_rules": 2,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "vpsdance-ai",
@@ -4442,27 +4681,58 @@
           "source_selection": "default"
         },
         "geosite-ai-google": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 15; process_name: 3. Examples: {'exact_domain': ['alkalicore-pa.clients6.google.com', 'alkalimakersuite-pa.clients6.google.com', 'antigravity-pa.googleapis.com', 'antigravity.googleapis.com', 'appsgenaiserver-pa.clients.google.com'], 'process_name': ['Antigravity', 'Antigravity.exe', 'antigravity']}",
-          "issues": {
+          "status": "complete",
+          "rules": 51,
+          "files": [
+            "anywhere/geosite-ai-google.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Google AI",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 54,
+          "skipped_rules": 3,
+          "skipped": {
             "counts": {
-              "exact_domain": 15,
               "process_name": 3
             },
+            "values": {
+              "process_name": [
+                "Antigravity",
+                "Antigravity.exe",
+                "antigravity"
+              ]
+            },
             "examples": {
-              "exact_domain": [
-                "alkalicore-pa.clients6.google.com",
-                "alkalimakersuite-pa.clients6.google.com",
-                "antigravity-pa.googleapis.com",
-                "antigravity.googleapis.com",
-                "appsgenaiserver-pa.clients.google.com"
-              ],
               "process_name": [
                 "Antigravity",
                 "Antigravity.exe",
                 "antigravity"
               ]
             }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "alkalicore-pa.clients6.google.com",
+              "alkalimakersuite-pa.clients6.google.com",
+              "antigravity-pa.googleapis.com",
+              "antigravity.googleapis.com",
+              "appsgenaiserver-pa.clients.google.com",
+              "appsgenaiserver-pa.clients6.google.com",
+              "appsgenaiserver-pa.googleapis.com",
+              "cloudaicompanion.googleapis.com",
+              "cloudcode-pa.googleapis.com",
+              "daily-cloudcode-pa.googleapis.com",
+              "geminiweb-pa.clients.google.com",
+              "geminiweb-pa.clients6.google.com",
+              "notebooklm-pa.googleapis.com",
+              "notebooklm.googleapis.com",
+              "webchannel-alkalimakersuite-pa.clients6.google.com"
+            ]
           },
           "contributions": [
             {
@@ -4478,19 +4748,32 @@
           "source_selection": "default"
         },
         "geosite-ai-meta": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 3. Examples: {'exact_domain': ['ai.developer.meta.com', 'developer.meta.com', 'llama.developer.meta.com']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 3
-            },
-            "examples": {
-              "exact_domain": [
-                "ai.developer.meta.com",
-                "developer.meta.com",
-                "llama.developer.meta.com"
-              ]
-            }
+          "status": "complete",
+          "rules": 11,
+          "files": [
+            "anywhere/geosite-ai-meta.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Meta AI",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 13,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 2,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "ai.developer.meta.com",
+              "developer.meta.com",
+              "llama.developer.meta.com"
+            ]
           },
           "contributions": [
             {
@@ -4506,25 +4789,55 @@
           "source_selection": "default"
         },
         "geosite-ai-microsoft": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 16; ip_asn: 1. Examples: {'exact_domain': ['api.msn.com', 'api.statsig.com', 'assets.msn.com', 'browser-intake-datadoghq.com', 'copilot-proxy.githubusercontent.com'], 'ip_asn': ['14061']}",
-          "issues": {
+          "status": "complete",
+          "rules": 35,
+          "files": [
+            "anywhere/geosite-ai-microsoft.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Microsoft AI",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 36,
+          "skipped_rules": 1,
+          "skipped": {
             "counts": {
-              "exact_domain": 16,
               "ip_asn": 1
             },
+            "values": {
+              "ip_asn": [
+                "14061"
+              ]
+            },
             "examples": {
-              "exact_domain": [
-                "api.msn.com",
-                "api.statsig.com",
-                "assets.msn.com",
-                "browser-intake-datadoghq.com",
-                "copilot-proxy.githubusercontent.com"
-              ],
               "ip_asn": [
                 "14061"
               ]
             }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "api.msn.com",
+              "api.statsig.com",
+              "assets.msn.com",
+              "browser-intake-datadoghq.com",
+              "copilot-proxy.githubusercontent.com",
+              "copilot-workspace.githubnext.com",
+              "copilotprodattachments.blob.core.windows.net",
+              "gateway.bingviz.microsoft.net",
+              "gateway.bingviz.microsoftapp.net",
+              "in.appcenter.ms",
+              "location.microsoft.com",
+              "odc.officeapps.live.com",
+              "production-copilot-host-westus.webpubsub.azure.com",
+              "self.events.data.microsoft.com",
+              "static.cloudflareinsights.com",
+              "sydney.bing.com"
+            ]
           },
           "contributions": [
             {
@@ -4552,7 +4865,17 @@
             "icon-dark"
           ],
           "source_rules": 1,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "vpsdance-ai",
@@ -4567,18 +4890,31 @@
           "source_selection": "default"
         },
         "geosite-ai-minimax": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 2. Examples: {'exact_domain': ['api.minimax.io', 'api.minimaxi.com']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 2
-            },
-            "examples": {
-              "exact_domain": [
-                "api.minimax.io",
-                "api.minimaxi.com"
-              ]
-            }
+          "status": "complete",
+          "rules": 4,
+          "files": [
+            "anywhere/geosite-ai-minimax.arrs"
+          ],
+          "parts": 1,
+          "display_name": "MiniMax",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 4,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "api.minimax.io",
+              "api.minimaxi.com"
+            ]
           },
           "contributions": [
             {
@@ -4606,7 +4942,17 @@
             "icon-dark"
           ],
           "source_rules": 1,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "vpsdance-ai",
@@ -4633,7 +4979,17 @@
             "icon-dark"
           ],
           "source_rules": 3,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "vpsdance-ai",
@@ -4649,7 +5005,7 @@
         },
         "geosite-ai-openai": {
           "status": "complete",
-          "rules": 15,
+          "rules": 35,
           "files": [
             "anywhere/geosite-ai-openai.arrs"
           ],
@@ -4659,33 +5015,93 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 17,
-          "redundant_rules_removed": 2,
-          "contributions": [
-            {
-              "id": "acl4ssr",
-              "category": "OpenAi",
-              "entries": 17,
-              "added_entries": 17,
-              "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list",
-              "sha256": "3fde01190c82d9911cb247d99e941cb3b8e53c410e574240bc7d2a9227b153ab"
-            }
-          ],
-          "source_selection": "override"
-        },
-        "geosite-ai-perplexity": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 2. Examples: {'exact_domain': ['ppl-ai-file-upload.s3.amazonaws.com', 'pplx-res.cloudinary.com']}",
-          "issues": {
+          "source_rules": 55,
+          "skipped_rules": 8,
+          "skipped": {
             "counts": {
-              "exact_domain": 2
+              "domain_regex": 1,
+              "ip_asn": 1,
+              "process_name": 6
+            },
+            "values": {
+              "domain_regex": [
+                "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
+              ],
+              "ip_asn": [
+                "401518"
+              ],
+              "process_name": [
+                "ChatGPT",
+                "ChatGPT.exe",
+                "Codex",
+                "Codex.exe",
+                "chatgpt",
+                "codex"
+              ]
             },
             "examples": {
-              "exact_domain": [
-                "ppl-ai-file-upload.s3.amazonaws.com",
-                "pplx-res.cloudinary.com"
+              "domain_regex": [
+                "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
+              ],
+              "ip_asn": [
+                "401518"
+              ],
+              "process_name": [
+                "ChatGPT",
+                "ChatGPT.exe",
+                "Codex",
+                "Codex.exe",
+                "chatgpt"
               ]
             }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 12,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "browser-intake-datadoghq.com",
+              "static.cloudflareinsights.com"
+            ]
+          },
+          "contributions": [
+            {
+              "id": "vpsdance-ai",
+              "category": "ai-openai",
+              "entries": 55,
+              "added_entries": 55,
+              "members": [
+                "openai"
+              ]
+            }
+          ],
+          "source_selection": "default"
+        },
+        "geosite-ai-perplexity": {
+          "status": "complete",
+          "rules": 5,
+          "files": [
+            "anywhere/geosite-ai-perplexity.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Perplexity",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 5,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "ppl-ai-file-upload.s3.amazonaws.com",
+              "pplx-res.cloudinary.com"
+            ]
           },
           "contributions": [
             {
@@ -4701,18 +5117,31 @@
           "source_selection": "default"
         },
         "geosite-ai-tencent": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 2. Examples: {'exact_domain': ['api.hunyuan.cloud.tencent.com', 'hunyuan.tencentcloudapi.com']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 2
-            },
-            "examples": {
-              "exact_domain": [
-                "api.hunyuan.cloud.tencent.com",
-                "hunyuan.tencentcloudapi.com"
-              ]
-            }
+          "status": "complete",
+          "rules": 5,
+          "files": [
+            "anywhere/geosite-ai-tencent.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Tencent AI",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 5,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "api.hunyuan.cloud.tencent.com",
+              "hunyuan.tencentcloudapi.com"
+            ]
           },
           "contributions": [
             {
@@ -4728,11 +5157,29 @@
           "source_selection": "default"
         },
         "geosite-ai-windsurf": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: process_name: 3. Examples: {'process_name': ['Windsurf', 'Windsurf.exe', 'windsurf']}",
-          "issues": {
+          "status": "complete",
+          "rules": 4,
+          "files": [
+            "anywhere/geosite-ai-windsurf.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Windsurf",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 7,
+          "skipped_rules": 3,
+          "skipped": {
             "counts": {
               "process_name": 3
+            },
+            "values": {
+              "process_name": [
+                "Windsurf",
+                "Windsurf.exe",
+                "windsurf"
+              ]
             },
             "examples": {
               "process_name": [
@@ -4741,6 +5188,11 @@
                 "windsurf"
               ]
             }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
           },
           "contributions": [
             {
@@ -4768,7 +5220,17 @@
             "icon-dark"
           ],
           "source_rules": 3,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "vpsdance-ai",
@@ -4795,7 +5257,17 @@
             "icon-dark"
           ],
           "source_rules": 5,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "vpsdance-ai",
@@ -4810,21 +5282,40 @@
           "source_selection": "default"
         },
         "geosite-apple": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 11. Examples: {'exact_domain': ['appleworldwidedeveloper.hb-api.omtrdc.net', 'appleworldwidedeveloper.sc.omtrdc.net', 'beatselectronicsllc.tt.omtrdc.net', 'cl2.apple.com.edgekey.net.globalredir.akadns.net', 'gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 11
-            },
-            "examples": {
-              "exact_domain": [
-                "appleworldwidedeveloper.hb-api.omtrdc.net",
-                "appleworldwidedeveloper.sc.omtrdc.net",
-                "beatselectronicsllc.tt.omtrdc.net",
-                "cl2.apple.com.edgekey.net.globalredir.akadns.net",
-                "gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net"
-              ]
-            }
+          "status": "complete",
+          "rules": 1426,
+          "files": [
+            "anywhere/geosite-apple.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Apple",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 1672,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 246,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "appleworldwidedeveloper.hb-api.omtrdc.net",
+              "appleworldwidedeveloper.sc.omtrdc.net",
+              "beatselectronicsllc.tt.omtrdc.net",
+              "cl2.apple.com.edgekey.net.globalredir.akadns.net",
+              "gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net",
+              "images.apple.com.edgekey.net.globalredir.akadns.net",
+              "notary-submissions-prod.s3-accelerate.amazonaws.com",
+              "notary-submissions-prod.s3.us-west-2.amazonaws.com",
+              "p-events-delivery.akamaized.net",
+              "store.apple.com.edgekey.net.globalredir.akadns.net",
+              "www.apple.com.edgekey.net.globalredir.akadns.net"
+            ]
           },
           "contributions": [
             {
@@ -4851,21 +5342,269 @@
           "source_selection": "default"
         },
         "geosite-apple@cn": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 240. Examples: {'exact_domain': ['a1.mzstatic.com', 'a2.mzstatic.com', 'a3.mzstatic.com', 'a4.mzstatic.com', 'a5.mzstatic.com']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 240
-            },
-            "examples": {
-              "exact_domain": [
-                "a1.mzstatic.com",
-                "a2.mzstatic.com",
-                "a3.mzstatic.com",
-                "a4.mzstatic.com",
-                "a5.mzstatic.com"
-              ]
-            }
+          "status": "complete",
+          "rules": 250,
+          "files": [
+            "anywhere/geosite-apple@cn.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Apple CN",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 302,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 52,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "a1.mzstatic.com",
+              "a2.mzstatic.com",
+              "a3.mzstatic.com",
+              "a4.mzstatic.com",
+              "a5.mzstatic.com",
+              "adcdownload.apple.com",
+              "adcdownload.apple.com.akadns.net",
+              "amp-api-edge-lb-cn.itunes-apple.com.akadns.net",
+              "amp-api-edge-lb.itunes-apple.com.akadns.net",
+              "amp-api-edge.apps.apple.com",
+              "amp-api-edge.music.apple.com",
+              "amp-api-search-edge.apps.apple.com",
+              "amp-api-updates.apps.apple.com",
+              "amp-api.apps.apple.com",
+              "amp-api.media.apple.com",
+              "amp-api.music.apple.com",
+              "amp-api.podcasts.apple.com",
+              "aod-ssl.itunes.apple.com",
+              "aod.itunes.apple.com",
+              "api-edge.apps.apple.com",
+              "app-site-association.cdn-apple.com",
+              "appldnld.apple.com",
+              "appldnld.g.aaplimg.com",
+              "appleid.cdn-apple.com",
+              "apps.mzstatic.com",
+              "apptrailers.itunes.apple.com",
+              "bag-cdn.itunes-apple.com.akadns.net",
+              "bag.itunes.apple.com",
+              "bookkeeper.itunes.apple.com",
+              "cdn-cn.apple-mapkit.com",
+              "cdn-cn1.apple-mapkit.com",
+              "cdn-cn2.apple-mapkit.com",
+              "cdn-cn3.apple-mapkit.com",
+              "cdn-cn4.apple-mapkit.com",
+              "cdn.apple-mapkit.com",
+              "cdn1.apple-mapkit.com",
+              "cdn2.apple-mapkit.com",
+              "cdn3.apple-mapkit.com",
+              "cdn4.apple-mapkit.com",
+              "cds-cdn.v.aaplimg.com",
+              "cds.apple.com",
+              "cds.apple.com.akadns.net",
+              "cdsassets.apple.com",
+              "certs-lb.apple.com.akadns.net",
+              "certs.apple.com",
+              "cl1-cdn.origin-apple.com.akadns.net",
+              "cl1.apple.com",
+              "cl2-cdn.origin-apple.com.akadns.net",
+              "cl2-cn.apple.com",
+              "cl2.apple.com",
+              "cl2.apple.com.edgekey.net.globalredir.akadns.net",
+              "cl3-cdn.origin-apple.com.akadns.net",
+              "cl3.apple.com",
+              "cl4-cdn.origin-apple.com.akadns.net",
+              "cl4-cn.apple.com",
+              "cl4.apple.com",
+              "cl5-cdn.origin-apple.com.akadns.net",
+              "cl5.apple.com",
+              "client-api.itunes.apple.com",
+              "clientflow.apple.com",
+              "clientflow.apple.com.akadns.net",
+              "cma.itunes.apple.com",
+              "cn-smp-paymentservices.apple.com",
+              "communities.apple.com",
+              "configuration.apple.com",
+              "configuration.apple.com.akadns.net",
+              "configuration.ls.apple.com",
+              "crl-lb.apple.com.akadns.net",
+              "crl.apple.com",
+              "cstat.apple.com",
+              "cstat.cdn-apple.com",
+              "dd-cdn.origin-apple.com.akadns.net",
+              "dejavu.apple.com",
+              "devimages-cdn.apple.com",
+              "devstreaming-cdn.apple.com",
+              "discussionschinese.apple.com",
+              "download.developer.apple.com",
+              "downloaddispatch.itunes.apple.com",
+              "entitlements-edge.itunes.apple.com",
+              "experiments.apple.com",
+              "fides-pol.apple.com",
+              "fpinit.itunes.apple.com",
+              "gs-loc-cn.apple.com",
+              "gs-loc.apple.com",
+              "gsp10-ssl-cn.ls.apple.com",
+              "gsp11-cn.ls.apple.com",
+              "gsp12-cn.ls.apple.com",
+              "gsp13-cn.ls.apple.com",
+              "gsp4-cn.ls.apple.com",
+              "gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net",
+              "gsp5-cn.ls.apple.com",
+              "gsp85-cn-ssl.ls.apple.com",
+              "gspe11-2-cn-ssl.ls.apple.com",
+              "gspe12-cn-ssl.ls.apple.com",
+              "gspe19-2-cn-ssl.ls-apple.com.akadns.net",
+              "gspe19-2-cn-ssl.ls.apple.com",
+              "gspe19-cn-ssl.ls.apple.com",
+              "gspe19-cn.ls-apple.com.akadns.net",
+              "gspe19-cn.ls.apple.com",
+              "gspe21-ssl.ls.apple.com",
+              "gspe35-ssl.ls.apple.com",
+              "gspe79-cn-ssl.ls.apple.com",
+              "gspe85-cn-ssl.ls.apple.com",
+              "guzzoni-apple-com.v.aaplimg.com",
+              "guzzoni.apple.com",
+              "guzzoni.smoot.apple.com",
+              "images.apple.com.edgekey.net.globalredir.akadns.net",
+              "inappcheck-cn.itunes-apple.com.akadns.net",
+              "inappcheck-lb.itunes-apple.com.akadns.net",
+              "inappcheck.itunes.apple.com",
+              "init-kt.apple.com",
+              "init-p01md-lb.push-apple.com.akadns.net",
+              "init-p01md.apple.com",
+              "init-p01st-lb.push-apple.com.akadns.net",
+              "init-p01st.push.apple.com",
+              "init-s01st-lb.push-apple.com.akadns.net",
+              "init-s01st.push.apple.com",
+              "init.ess.apple.com",
+              "init.gc-lb.apple.com.akadns.net",
+              "init.gc.apple.com",
+              "init.itunes.apple.com",
+              "iosapps.itunes.apple.com",
+              "iosapps.itunes.g.aaplimg.com",
+              "ipcdn.apple.com",
+              "iphone-ld.apple.com",
+              "iphone-ld.origin-apple.com.akadns.net",
+              "is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net",
+              "is1-ssl.mzstatic.com",
+              "is1.mzstatic.com",
+              "is2-ssl.mzstatic.com",
+              "is2.mzstatic.com",
+              "is3-ssl.mzstatic.com",
+              "is3.mzstatic.com",
+              "is4-ssl.mzstatic.com",
+              "is4.mzstatic.com",
+              "is5-ssl.mzstatic.com",
+              "is5.mzstatic.com",
+              "itunes-apple.com.akadns.net",
+              "itunes.apple.com",
+              "itunesconnect.apple.com",
+              "js-cdn.music.apple.com",
+              "km.support.apple.com",
+              "maps.apple.com",
+              "mensura.cdn-apple.com",
+              "mesu-cdn.apple.com.akadns.net",
+              "mesu-china.apple.com.akadns.net",
+              "mesu.apple.com",
+              "misc-assets.itunes.apple.com",
+              "ml.cdn-apple.com",
+              "music.apple.com",
+              "musicstatus.itunes.apple.com",
+              "musicstatus.music.apple.com",
+              "mvod.itunes.apple.com",
+              "myapp.itunes.apple.com",
+              "mzstorekit.itunes.apple.com",
+              "np-edge.itunes.apple.com",
+              "ocsp.apple.com",
+              "ocsp2.apple.com",
+              "oscdn.apple.com",
+              "oscdn.origin-apple.com.akadns.net",
+              "osxapps.itunes.apple.com",
+              "osxapps.itunes.g.aaplimg.com",
+              "pancake.apple.com",
+              "pba0.apple.com",
+              "pd-nk.itunes.apple.com",
+              "pd.itunes.apple.com",
+              "play-edge.itunes.apple.com",
+              "play.itunes.apple.com",
+              "play.music.apple.com",
+              "podcasts.apple.com",
+              "podcasts.itunes.apple.com",
+              "probe.siri.apple.com",
+              "prod-support.apple-support.akadns.net",
+              "publicassets.cdn-apple.com",
+              "radio.itunes.apple.com",
+              "s.mzstatic.com",
+              "s1.mzstatic.com",
+              "s2.mzstatic.com",
+              "s3.mzstatic.com",
+              "s4.mzstatic.com",
+              "s5.mzstatic.com",
+              "se-edge.itunes.apple.com",
+              "se2.itunes.apple.com",
+              "search.itunes.apple.com",
+              "seed-sequoia.siri.apple.com",
+              "seed-swallow.siri.apple.com",
+              "seed.siri.apple.com",
+              "sequoia.apple.com",
+              "sf-api-token-service.itunes.apple.com",
+              "sh-pod1-smp-device.apple.com",
+              "sh-pod2-smp-device.apple.com",
+              "sh-pod3-smp-device.apple.com",
+              "shazam-insights.cdn-apple.com",
+              "smp-device-content.apple.com",
+              "sp.itunes.apple.com",
+              "speedysub.music.apple.com",
+              "static.gc.apple.com",
+              "stocks-sparkline-lb.apple.com.akadns.net",
+              "stocks-sparkline.apple.com",
+              "store.apple.com",
+              "store.apple.com.edgekey.net",
+              "store.apple.com.edgekey.net.globalredir.akadns.net",
+              "store.storeimages.apple.com.akadns.net",
+              "store.storeimages.cdn-apple.com",
+              "streamingaudio.itunes.apple.com",
+              "su.itunes.apple.com",
+              "support-china.apple-support.akadns.net",
+              "support.apple.com",
+              "swallow-apple-com.v.aaplimg.com",
+              "swallow.apple.com",
+              "swcatalog-cdn.apple.com.akadns.net",
+              "swcatalog.apple.com",
+              "swcdn.apple.com",
+              "swcdn.g.aaplimg.com",
+              "swdist.apple.com",
+              "swdist.apple.com.akadns.net",
+              "swscan-cdn.apple.com.akadns.net",
+              "swscan.apple.com",
+              "sylvan.apple.com",
+              "sync.itunes.apple.com",
+              "tf-feedback.itunes.apple.com",
+              "tj-pod1-smp-device.apple.com",
+              "tj-pod2-smp-device.apple.com",
+              "tj-pod3-smp-device.apple.com",
+              "universal-activity-service.itunes.apple.com",
+              "updates-http.cdn-apple.com",
+              "updates-http.cdn-apple.com.akadns.net",
+              "updates.cdn-apple.com",
+              "upp.itunes.apple.com",
+              "valid.apple.com",
+              "valid.origin-apple.com.akadns.net",
+              "weather-data.apple.com",
+              "weather-data.apple.com.akadns.net",
+              "weather-map.apple.com",
+              "weather-map2.apple.com",
+              "weatherkit.apple.com",
+              "www.apple.com",
+              "www.apple.com.edgekey.net.globalredir.akadns.net",
+              "www.support.apple.com",
+              "xp.apple.com"
+            ]
           },
           "contributions": [
             {
@@ -4892,21 +5631,38 @@
           "source_selection": "default"
         },
         "geosite-cn": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 358; domain_regex: 9. Examples: {'exact_domain': ['2mdn-cn.net', '2mdn.net', 'activate.activation-v2.kaspersky.com', 'activation-v2.kaspersky.com', 'adcdownload.apple.com'], 'domain_regex': ['.+\\\\.awsdns-cn-[0-9][0-9]\\\\.(biz|com|net|top)$', '.+\\\\.awsdns-cn-[0-9][a-e0-9]\\\\.cn$', '^(.+\\\\.)*zh\\\\.okaapps\\\\.com$', '^.+-mihayo\\\\.akamaized\\\\.net$', '^cdn\\\\d-epicgames-\\\\d+\\\\.file\\\\.myqcloud\\\\.com$']}",
-          "issues": {
+          "status": "complete",
+          "rules": 112790,
+          "files": [
+            "anywhere/geosite-cn_01.arrs",
+            "anywhere/geosite-cn_02.arrs"
+          ],
+          "parts": 2,
+          "display_name": "China Domains",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 115845,
+          "skipped_rules": 9,
+          "skipped": {
             "counts": {
-              "exact_domain": 358,
               "domain_regex": 9
             },
+            "values": {
+              "domain_regex": [
+                ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+                ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+                "^(.+\\.)*zh\\.okaapps\\.com$",
+                "^.+-mihayo\\.akamaized\\.net$",
+                "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
+                "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
+                "^nis.+\\.10010\\.com$",
+                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+              ]
+            },
             "examples": {
-              "exact_domain": [
-                "2mdn-cn.net",
-                "2mdn.net",
-                "activate.activation-v2.kaspersky.com",
-                "activation-v2.kaspersky.com",
-                "adcdownload.apple.com"
-              ],
               "domain_regex": [
                 ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
                 ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
@@ -4915,6 +5671,370 @@
                 "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$"
               ]
             }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 3046,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "2mdn-cn.net",
+              "2mdn.net",
+              "activate.activation-v2.kaspersky.com",
+              "activation-v2.kaspersky.com",
+              "adcdownload.apple.com",
+              "adcdownload.apple.com.akadns.net",
+              "admob-cn.com",
+              "adservice.google.com",
+              "alibaba.cdn.steampipe.steamcontent.com",
+              "amp-api-edge-lb-cn.itunes-apple.com.akadns.net",
+              "amp-api-edge-lb.itunes-apple.com.akadns.net",
+              "amp-api-edge.apps.apple.com",
+              "amp-api-edge.music.apple.com",
+              "amp-api-search-edge.apps.apple.com",
+              "amp-api-updates.apps.apple.com",
+              "amp-api.apps.apple.com",
+              "amp-api.media.apple.com",
+              "amp-api.music.apple.com",
+              "amp-api.podcasts.apple.com",
+              "aod-ssl.itunes.apple.com",
+              "aod.itunes.apple.com",
+              "api-edge.apps.apple.com",
+              "api.blipsandchitz.me",
+              "app-analytics-services.com",
+              "app-measurement-cn.com",
+              "app-measurement.com",
+              "app-site-association.cdn-apple.com",
+              "appldnld.apple.com",
+              "appleid.cdn-apple.com",
+              "apps5.oingo.com",
+              "apptrailers.itunes.apple.com",
+              "avail.googleflights.net",
+              "bag-cdn.itunes-apple.com.akadns.net",
+              "bag.itunes.apple.com",
+              "beacons.gcp.gvt2.com",
+              "beacons.gvt2.com",
+              "beacons2.gvt2.com",
+              "beacons3.gvt2.com",
+              "bookkeeper.itunes.apple.com",
+              "c.admob.com",
+              "c.android.clients.google.com",
+              "c.pki.goog",
+              "cache-management-prod.google.com",
+              "cache.pack.google.com",
+              "cdn-cn.apple-mapkit.com",
+              "cdn-cn1.apple-mapkit.com",
+              "cdn-cn2.apple-mapkit.com",
+              "cdn-cn3.apple-mapkit.com",
+              "cdn-cn4.apple-mapkit.com",
+              "cdn.ampproject.org",
+              "cdn.apple-mapkit.com",
+              "cdn.globalsigncdn.com.cdn.cloudflare.net",
+              "cdn1.apple-mapkit.com",
+              "cdn2.apple-mapkit.com",
+              "cdn3.apple-mapkit.com",
+              "cdn4.apple-mapkit.com",
+              "cds.apple.com",
+              "cds.apple.com.akadns.net",
+              "cdsassets.apple.com",
+              "certs-lb.apple.com.akadns.net",
+              "certs.apple.com",
+              "checkin.gstatic.com",
+              "cl1-cdn.origin-apple.com.akadns.net",
+              "cl1.apple.com",
+              "cl2-cdn.origin-apple.com.akadns.net",
+              "cl2-cn.apple.com",
+              "cl2.apple.com",
+              "cl2.apple.com.edgekey.net.globalredir.akadns.net",
+              "cl3-cdn.origin-apple.com.akadns.net",
+              "cl3.apple.com",
+              "cl4-cdn.origin-apple.com.akadns.net",
+              "cl4-cn.apple.com",
+              "cl4.apple.com",
+              "cl5-cdn.origin-apple.com.akadns.net",
+              "cl5.apple.com",
+              "clickserve.cc-dt.com",
+              "clickserve.dartsearch.net",
+              "clickserver.googleads.com",
+              "client-api.itunes.apple.com",
+              "clientflow.apple.com",
+              "clientflow.apple.com.akadns.net",
+              "clientservices.googleapis.com",
+              "cma.itunes.apple.com",
+              "cn-smp-paymentservices.apple.com",
+              "cn.download.nvidia.com",
+              "cn.widevine.com",
+              "cn.windowssearch.com",
+              "communities.apple.com",
+              "configuration.apple.com",
+              "configuration.apple.com.akadns.net",
+              "configuration.ls.apple.com",
+              "connectivitycheck.gstatic.com",
+              "crashlyticsreports-pa.googleapis.com",
+              "crl-lb.apple.com.akadns.net",
+              "crl.apple.com",
+              "crl.pki.goog",
+              "crls.pki.goog",
+              "csi.gstatic.com",
+              "cstat.apple.com",
+              "cstat.cdn-apple.com",
+              "dartsearch-cn.net",
+              "dd-cdn.origin-apple.com.akadns.net",
+              "dejavu.apple.com",
+              "developer.microsoft.com",
+              "devimages-cdn.apple.com",
+              "devstreaming-cdn.apple.com",
+              "dg-meta.video.google.com",
+              "discussionschinese.apple.com",
+              "dl.google.com",
+              "dl.l.google.com",
+              "doubleclick-cn.net",
+              "doubleclick.net",
+              "download.developer.apple.com",
+              "download.microsoft.com",
+              "download.mlcc.google.com",
+              "download.tensorflow.google.com",
+              "downloaddispatch.itunes.apple.com",
+              "end-api.shallow.ink",
+              "end.shallow.ink",
+              "entitlements-edge.itunes.apple.com",
+              "experiments.apple.com",
+              "fides-pol.apple.com",
+              "firebase-settings.crashlytics.com",
+              "fontfiles.googleapis.com",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com",
+              "fpinit.itunes.apple.com",
+              "g0.gstatic.com",
+              "g1.gstatic.com",
+              "g2.gstatic.com",
+              "g3.gstatic.com",
+              "gonglchuangl.net",
+              "gongyichuangyi.net",
+              "google-analytics-cn.com",
+              "google-analytics.com",
+              "googleadservices-cn.com",
+              "googleadservices.com",
+              "googleanalytics.com",
+              "googleapis-cn.com",
+              "googleapps-cn.com",
+              "googleflights-cn.net",
+              "googleoptimize-cn.com",
+              "googleoptimize.com",
+              "googlesyndication-cn.com",
+              "googlesyndication.com",
+              "googletagmanager-cn.com",
+              "googletagmanager.com",
+              "googletagservices-cn.com",
+              "googletagservices.com",
+              "googletraveladservices-cn.com",
+              "googletraveladservices.com",
+              "googlevads-cn.com",
+              "gs-loc-cn.apple.com",
+              "gs-loc.apple.com",
+              "gsp10-ssl-cn.ls.apple.com",
+              "gsp11-cn.ls.apple.com",
+              "gsp12-cn.ls.apple.com",
+              "gsp13-cn.ls.apple.com",
+              "gsp4-cn.ls.apple.com",
+              "gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net",
+              "gsp5-cn.ls.apple.com",
+              "gsp85-cn-ssl.ls.apple.com",
+              "gspe11-2-cn-ssl.ls.apple.com",
+              "gspe12-cn-ssl.ls.apple.com",
+              "gspe19-2-cn-ssl.ls-apple.com.akadns.net",
+              "gspe19-2-cn-ssl.ls.apple.com",
+              "gspe19-cn-ssl.ls.apple.com",
+              "gspe19-cn.ls-apple.com.akadns.net",
+              "gspe19-cn.ls.apple.com",
+              "gspe21-ssl.ls.apple.com",
+              "gspe35-ssl.ls.apple.com",
+              "gspe79-cn-ssl.ls.apple.com",
+              "gspe85-cn-ssl.ls.apple.com",
+              "gstatic-cn.com",
+              "gstaticadssl.l.google.com",
+              "gtm.oasisfeng.com",
+              "guzzoni.apple.com",
+              "guzzoni.smoot.apple.com",
+              "i.pki.goog",
+              "images-cn-8.ssl-images-amazon.com",
+              "images-cn.ssl-images-amazon.com",
+              "images.apple.com.edgekey.net.globalredir.akadns.net",
+              "imasdk.googleapis.com",
+              "inappcheck-cn.itunes-apple.com.akadns.net",
+              "inappcheck-lb.itunes-apple.com.akadns.net",
+              "inappcheck.itunes.apple.com",
+              "init-kt.apple.com",
+              "init-p01md-lb.push-apple.com.akadns.net",
+              "init-p01md.apple.com",
+              "init-p01st-lb.push-apple.com.akadns.net",
+              "init-p01st.push.apple.com",
+              "init-s01st-lb.push-apple.com.akadns.net",
+              "init-s01st.push.apple.com",
+              "init.ess.apple.com",
+              "init.gc-lb.apple.com.akadns.net",
+              "init.gc.apple.com",
+              "init.itunes.apple.com",
+              "iosapps.itunes.apple.com",
+              "ip.kutool.com",
+              "ipcdn.apple.com",
+              "iphone-ld.apple.com",
+              "iphone-ld.origin-apple.com.akadns.net",
+              "is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net",
+              "itunes-apple.com.akadns.net",
+              "itunes.apple.com",
+              "itunesconnect.apple.com",
+              "izattime.qcomgeo2.com",
+              "js-cdn.music.apple.com",
+              "km.support.apple.com",
+              "ksn-cinfo.geoksn.kaspersky.com",
+              "ksn-crypto-wifiplus.geoksn.kaspersky.com",
+              "ksn-dc1-cert.geoksn.kaspersky.com",
+              "ksn-dc1-file.geoksn.kaspersky.com",
+              "ksn-dc1.geoksn.kaspersky.com",
+              "ksn-file.geoksn.kaspersky.com",
+              "ksn-info.geoksn.kaspersky.com",
+              "ksn-kas.geoksn.kaspersky.com",
+              "ksn-mdr.geoksn.kaspersky.com",
+              "ksn-tcert.geoksn.kaspersky.com",
+              "ksn-url.geoksn.kaspersky.com",
+              "ksn-verdict.geoksn.kaspersky.com",
+              "maps.apple.com",
+              "mensura.cdn-apple.com",
+              "mesu-cdn.apple.com.akadns.net",
+              "mesu-china.apple.com.akadns.net",
+              "mesu.apple.com",
+              "misc-assets.itunes.apple.com",
+              "ml.cdn-apple.com",
+              "music.apple.com",
+              "musicstatus.itunes.apple.com",
+              "musicstatus.music.apple.com",
+              "mvod.itunes.apple.com",
+              "myapp.itunes.apple.com",
+              "mzstorekit.itunes.apple.com",
+              "np-edge.itunes.apple.com",
+              "o.pki.goog",
+              "ocsp.apple.com",
+              "ocsp.pki.goog",
+              "ocsp2.apple.com",
+              "oscdn.apple.com",
+              "oscdn.origin-apple.com.akadns.net",
+              "osxapps.itunes.apple.com",
+              "pagead-googlehosted.l.google.com",
+              "pancake.apple.com",
+              "pba0.apple.com",
+              "pd-nk.itunes.apple.com",
+              "pd.itunes.apple.com",
+              "performanceparameters.googleapis.com",
+              "pki-goog.l.google.com",
+              "play-edge.itunes.apple.com",
+              "play.itunes.apple.com",
+              "play.music.apple.com",
+              "podcasts.apple.com",
+              "podcasts.itunes.apple.com",
+              "probe.siri.apple.com",
+              "prod-controlbe.floonet.goog",
+              "prod-databe.floonet.goog",
+              "prod-support.apple-support.akadns.net",
+              "prod.databe.floonet.goog",
+              "publicassets.cdn-apple.com",
+              "qpx.googleflights.net",
+              "radio.itunes.apple.com",
+              "recaptcha-cn.net",
+              "recaptcha.net",
+              "redirector.bdn.dev",
+              "redirector.c.chat.google.com",
+              "redirector.c.mail.google.com",
+              "redirector.c.pack.google.com",
+              "redirector.c.play.google.com",
+              "redirector.c.youtubeeducation.com",
+              "redirector.gcpcdn.gvt1.com",
+              "redirector.gvt1.com",
+              "redirector.offline-maps.gvt1.com",
+              "redirector.snap.gvt1.com",
+              "redirector.xn--ngstr-lra8j.com",
+              "refresh-bkg.activation-v2.kaspersky.com",
+              "safebrowsing-cache.google.com",
+              "safebrowsing.googleapis.com",
+              "se-edge.itunes.apple.com",
+              "se2.itunes.apple.com",
+              "search.itunes.apple.com",
+              "seed-sequoia.siri.apple.com",
+              "seed-swallow.siri.apple.com",
+              "seed.siri.apple.com",
+              "sequoia.apple.com",
+              "service.urchin.com",
+              "sf-api-token-service.itunes.apple.com",
+              "sh-pod1-smp-device.apple.com",
+              "sh-pod2-smp-device.apple.com",
+              "sh-pod3-smp-device.apple.com",
+              "shazam-insights.cdn-apple.com",
+              "shell.cdn.office.net",
+              "smp-device-content.apple.com",
+              "sp.itunes.apple.com",
+              "speedysub.music.apple.com",
+              "ssl-google-analytics.l.google.com",
+              "ssl.gstatic.com",
+              "staging-controlbe.floonet.goog",
+              "staging-databe.floonet.goog",
+              "staging.databe.floonet.goog",
+              "static.gc.apple.com",
+              "statics.teams.cdn.office.net",
+              "stocks-sparkline-lb.apple.com.akadns.net",
+              "stocks-sparkline.apple.com",
+              "store.apple.com",
+              "store.apple.com.edgekey.net",
+              "store.apple.com.edgekey.net.globalredir.akadns.net",
+              "store.storeimages.apple.com.akadns.net",
+              "store.storeimages.cdn-apple.com",
+              "storeedgefd.dsx.mp.microsoft.com",
+              "streamingaudio.itunes.apple.com",
+              "su.itunes.apple.com",
+              "support-china.apple-support.akadns.net",
+              "support.apple.com",
+              "swallow.apple.com",
+              "swcatalog-cdn.apple.com.akadns.net",
+              "swcatalog.apple.com",
+              "swcdn.apple.com",
+              "swdist.apple.com",
+              "swdist.apple.com.akadns.net",
+              "swscan-cdn.apple.com.akadns.net",
+              "swscan.apple.com",
+              "sylvan.apple.com",
+              "sync.itunes.apple.com",
+              "tac.googleapis.com",
+              "tf-feedback.itunes.apple.com",
+              "time.xtracloud.net",
+              "tj-pod1-smp-device.apple.com",
+              "tj-pod2-smp-device.apple.com",
+              "tj-pod3-smp-device.apple.com",
+              "tools.google.com",
+              "universal-activity-service.itunes.apple.com",
+              "update.crashlytics.com",
+              "update.googleapis.com",
+              "updates-http.cdn-apple.com",
+              "updates-http.cdn-apple.com.akadns.net",
+              "updates.cdn-apple.com",
+              "upp.itunes.apple.com",
+              "valid.apple.com",
+              "valid.origin-apple.com.akadns.net",
+              "wear.googleapis.com",
+              "weather-data.apple.com",
+              "weather-data.apple.com.akadns.net",
+              "weather-map.apple.com",
+              "weather-map2.apple.com",
+              "weatherkit.apple.com",
+              "www-google-analytics.l.google.com",
+              "www-googletagmanager.l.google.com",
+              "www.apple.com",
+              "www.apple.com.edgekey.net.globalredir.akadns.net",
+              "www.destinationurl.com",
+              "www.gstatic.com",
+              "www.pxcc.com",
+              "www.recaptcha-cn.net",
+              "www.recaptcha.net",
+              "www.support.apple.com",
+              "xp.apple.com",
+              "xtratime.qcomgeo2.com"
+            ]
           },
           "contributions": [
             {
@@ -4942,7 +6062,7 @@
         },
         "geosite-disney": {
           "status": "complete",
-          "rules": 19,
+          "rules": 222,
           "files": [
             "anywhere/geosite-disney.arrs"
           ],
@@ -4952,19 +6072,56 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 20,
-          "redundant_rules_removed": 1,
+          "source_rules": 225,
+          "skipped_rules": 1,
+          "skipped": {
+            "counts": {
+              "domain_regex": 1
+            },
+            "values": {
+              "domain_regex": [
+                "^hses[1-7]?\\.akamaized\\.net$"
+              ]
+            },
+            "examples": {
+              "domain_regex": [
+                "^hses[1-7]?\\.akamaized\\.net$"
+              ]
+            }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 2,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "disney.my.sentry.io",
+              "disneyplus.com.ssl.sc.omtrdc.net",
+              "espn.hb.omtrdc.net",
+              "espndotcom.tt.omtrdc.net"
+            ]
+          },
           "contributions": [
             {
-              "id": "acl4ssr",
-              "category": "DisneyPlus",
-              "entries": 20,
-              "added_entries": 20,
-              "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/DisneyPlus.list",
-              "sha256": "1c6c36f73a3add2244d0d16720d579913799e25b2a3db8720b5709d978156164"
+              "id": "sagernet",
+              "category": "disney",
+              "entries": 223,
+              "added_entries": 223,
+              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-disney.srs",
+              "sha256": "b01c1c77d0c38dd5cbb14ed4c58c16ac53fa5db28519d6f24790cdbe127b2bf7"
+            },
+            {
+              "id": "loyalsoldier",
+              "category": "disney",
+              "entries": 225,
+              "added_entries": 2
+            },
+            {
+              "id": "metacubex",
+              "category": "disney",
+              "entries": 225,
+              "added_entries": 0
             }
           ],
-          "source_selection": "override"
+          "source_selection": "default"
         },
         "geoip-cn": {
           "status": "complete",
@@ -4979,7 +6136,17 @@
             "icon-dark"
           ],
           "source_rules": 8101,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "geoip-cn",
@@ -5005,7 +6172,17 @@
             "icon-dark"
           ],
           "source_rules": 12,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "geoip-telegram",
@@ -5019,21 +6196,179 @@
           "source_selection": "default"
         },
         "geosite-geolocation-!cn": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 105; domain_regex: 151. Examples: {'exact_domain': ['1password.drift.click', 'a4e8s8k3.map2.ssl.hwcdn.net', 'adobeereg.com', 'agb9r0ad.qllfkl.com', 'angle.com.tw'], 'domain_regex': ['(^|\\\\.)13mei[5-7]\\\\.buzz$', '(^|\\\\.)18j[efg]\\\\.life$', '(^|\\\\.)18jmttios[0-9]{2}\\\\.com$', '(^|\\\\.)18tv[1-5]\\\\.com$', '(^|\\\\.)1[0-9]{2}\\\\.one$']}",
-          "issues": {
+          "status": "complete",
+          "rules": 26696,
+          "files": [
+            "anywhere/geosite-geolocation-!cn.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Global Services",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 27849,
+          "skipped_rules": 151,
+          "skipped": {
             "counts": {
-              "exact_domain": 105,
               "domain_regex": 151
             },
+            "values": {
+              "domain_regex": [
+                "(^|\\.)13mei[5-7]\\.buzz$",
+                "(^|\\.)18j[efg]\\.life$",
+                "(^|\\.)18jmttios[0-9]{2}\\.com$",
+                "(^|\\.)18tv[1-5]\\.com$",
+                "(^|\\.)1[0-9]{2}\\.one$",
+                "(^|\\.)2024(3[0-9]|4[0-9]|6[0-9]|7[0-9])\\.xyz$",
+                "(^|\\.)3[0-9]{2}\\.icu$",
+                "(^|\\.)3[0-9]{2}\\.one$",
+                "(^|\\.)69bag[0-1][1-9]?\\.com$",
+                "(^|\\.)783([a-z][a-z]?)?\\.tv$",
+                "(^|\\.)7mm0([0-1][0-9]?)?\\.com$",
+                "(^|\\.)8dgo[1-57-9]\\.com$",
+                "(^|\\.)91cg([1-9]|[0-9][1-9])?\\.com$",
+                "(^|\\.)91p[0-9][0-9]?\\.com$",
+                "(^|\\.)91porn[0-9]?\\.store$",
+                "(^|\\.)91porn[0-9]{3}\\.me$",
+                "(^|\\.)91porn[fvxy]\\.com$",
+                "(^|\\.)91porn\\.(best|com|cool|fun|group|party|plus|site|tw|work)$",
+                "(^|\\.)91porna[1-7]?\\.com$",
+                "(^|\\.)91sew1[1-6]\\.buzz$",
+                "(^|\\.)91wang[1-9]\\.com$",
+                "(^|\\.)989[a-z]?\\.tv$",
+                "(^|\\.)99pp[1-9][0-9]\\.com$",
+                "(^|\\.)9cha[0-9]{2}\\.cc$",
+                "(^|\\.)[1-5]gaoap\\.com$",
+                "(^|\\.)[1-9]+aipai\\.(com|net)$",
+                "(^|\\.)[1-9]+zipai\\.(com|net)$",
+                "(^|\\.)[1-9]00caocao\\.com$",
+                "(^|\\.)[3-9]0000sao\\.com$",
+                "(^|\\.)[a-z]?fulibl\\.(cc|com|org|net|xyz)$",
+                "(^|\\.)[a-z][1-9][0-9][a-z]\\.com$",
+                "(^|\\.)aipa(111|222|333|444|555|666|777|888|999)\\.life$",
+                "(^|\\.)aisejushi(2|3|5|6)\\.com$",
+                "(^|\\.)aiwei[1-9]{2}\\.buzz$",
+                "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
+                "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+                "(^|\\.)aqdk[0-9]{3}\\.com$",
+                "(^|\\.)avcc1[0-9]\\.com$",
+                "(^|\\.)avstar0[1-9]\\.(com|me)$",
+                "(^|\\.)awjd[1-9]?\\.tv$",
+                "(^|\\.)awwcn[1-9]?\\.top$",
+                "(^|\\.)banyinjia[0-9]?\\.com$",
+                "(^|\\.)bhzyk[1-9]?\\.xyz$",
+                "(^|\\.)bibeidh1[6-8]\\.cc$",
+                "(^|\\.)bilibili3(0[1-9]|1[0-2])\\.xyz$",
+                "(^|\\.)bjini[0-9]{2}\\.buzz$",
+                "(^|\\.)byy[0-9][0-9]?\\.icu$",
+                "(^|\\.)byyum([3589]|2[235689]|3[34]|4[1-9]|5[1-79]|6[0134679])?\\.com$",
+                "(^|\\.)cav1(0[2-9]|1[0-9])\\.com$",
+                "(^|\\.)cgbb([1-9]|1[0-9]|20)\\.com$",
+                "(^|\\.)chuzs[1-9]{0,2}\\.buzz$",
+                "(^|\\.)cosaa[a-z]\\.cyou$",
+                "(^|\\.)doufuru[0-9]?\\.cc$",
+                "(^|\\.)doufuru[0-9]{2}?\\.xyz$",
+                "(^|\\.)douyintt[0-9]\\.me$",
+                "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
+                "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+                "(^|\\.)fby[1-9]?[0-9]\\.icu$",
+                "(^|\\.)fby[1-9]?[0-9]\\.one$",
+                "(^|\\.)fi11sm([0-9]+)?\\.com$",
+                "(^|\\.)fiftymvapi\\..+$",
+                "(^|\\.)flsq[0-9]{2}\\.com$",
+                "(^|\\.)forduck[0-1][0-9]\\.com$",
+                "(^|\\.)gaogediao\\.(com|me|net|org)$",
+                "(^|\\.)gossipfuli[0-9]{3,4}\\.xyz$",
+                "(^|\\.)guifw3[1-3]\\.cc$",
+                "(^|\\.)h5ccav[1-5]\\.com$",
+                "(^|\\.)hhmen[1-3]\\.xyz$",
+                "(^|\\.)hkfg[1-7]\\.xyz$",
+                "(^|\\.)hs[1-9]{2}\\.vip$",
+                "(^|\\.)jav777\\.(cc|tv|work)$",
+                "(^|\\.)javdb\\d+\\.com$",
+                "(^|\\.)jb[1-9][0-9]\\.lol$",
+                "(^|\\.)jbk0([0-1][0-9]?)?\\.com$",
+                "(^|\\.)jdyy[1-9]?\\.me$",
+                "(^|\\.)jiuse[0-9]{1,3}\\.com$",
+                "(^|\\.)jmtt\\.(app|live|tv|vip)$",
+                "(^|\\.)jstv[0-9]{2}\\.com$",
+                "(^|\\.)kdfl[0-9]{2}\\.xyz$",
+                "(^|\\.)kimoav([1-9][0-9]?)?\\.com$",
+                "(^|\\.)kpkuang\\.(bond|fun|info|one|us)$",
+                "(^|\\.)ksyp0[1-9]\\.com$",
+                "(^|\\.)lianren[1-7]\\.cc$",
+                "(^|\\.)llyysp[0-9]{4}\\.top$",
+                "(^|\\.)loibus(100|101|202|505|606)\\.top$",
+                "(^|\\.)loibus\\.(cc|com|link)$",
+                "(^|\\.)luchuxue([0-9]{0,5})\\.buzz$",
+                "(^|\\.)maa18[0-2][0-9]\\.com$",
+                "(^|\\.)madouqu[0-9]{2}\\.cc$",
+                "(^|\\.)mdyy[0-1][0-9]\\.com$",
+                "(^|\\.)mdyy[0-9][0-9]\\.cc$",
+                "(^|\\.)mimi[0-9]{3}\\.com$",
+                "(^|\\.)mimi\\.(cfd|lol|onl|sbs|so|vc)$",
+                "(^|\\.)mitao[1-3]\\.tv$",
+                "(^|\\.)mmtv[1-5]\\.life$",
+                "(^|\\.)mmwz\\.(fun|in|la|me|one|pro|pw|run|tv|ws)$",
+                "(^|\\.)momotk([1-9][0-9]?)?\\.uno$",
+                "(^|\\.)nnbw[0-2]\\.xyz$",
+                "(^|\\.)putaozy([1-9][0-9]?)?\\.com$",
+                "(^|\\.)qqbs([0-9]{2})?\\.vip$",
+                "(^|\\.)qqsp0[1-3]\\.com$",
+                "(^|\\.)rbp[1-9][0-9]\\.com$",
+                "(^|\\.)rbyh[1-9]\\.buzz$",
+                "(^|\\.)rule34\\.(asia|us|world|xxx|xyz)$",
+                "(^|\\.)sao[1-6]0000\\.com$",
+                "(^|\\.)sbyjs2[6-9]\\.buzz$",
+                "(^|\\.)sg11[3-9]\\.me$",
+                "(^|\\.)shdd[0-9]{2}\\.buzz$",
+                "(^|\\.)shuangmawei[0-9]{2}\\.buzz$",
+                "(^|\\.)smgsp[0-2]?\\.buzz$",
+                "(^|\\.)spankwire[1-9]\\.com$",
+                "(^|\\.)ssphb[0-9]{2}\\.xyz$",
+                "(^|\\.)supxxx[0-9]{0,2}\\.com$",
+                "(^|\\.)sycf[0-9]?\\.xyz$",
+                "(^|\\.)syjc1[1-6]\\.xyz$",
+                "(^|\\.)tianbiav([1-9]|1[0-6])?\\.com$",
+                "(^|\\.)tqav[1-9][0-9]\\.com$",
+                "(^|\\.)tt[1-2][0-9]\\.tv$",
+                "(^|\\.)ttghg[1-9][0-9]\\.xyz$",
+                "(^|\\.)tttv([1-9][0-9]?|100)\\.com$",
+                "(^|\\.)twav[1-9]\\.xyz$",
+                "(^|\\.)twseb([1-9][0-9]?)?\\.com$",
+                "(^|\\.)uu[a-z][1-9][0-9]?\\.com$",
+                "(^|\\.)whtdh0[1-3]\\.cc$",
+                "(^|\\.)wmm33[0-5]\\.com$",
+                "(^|\\.)wyfuli[1-9]\\.net$",
+                "(^|\\.)xaa[0-9]?\\.one$",
+                "(^|\\.)xaxy[0-9]{2}\\.one$",
+                "(^|\\.)xg[0-9]{2}\\.vip$",
+                "(^|\\.)xgyy([0-9]{2})?\\.vip$",
+                "(^|\\.)xingdh([0-9]{3})?\\.xyz$",
+                "(^|\\.)xlywz[1-9]?\\.cc$",
+                "(^|\\.)xomfsp[1-9]?\\.buzz$",
+                "(^|\\.)xv[0-9]{4}\\.top$",
+                "(^|\\.)xxxyaom[0-9]{2}\\.buzz$",
+                "(^|\\.)yiren[1-9][0-9]\\.com$",
+                "(^|\\.)youyuapi\\..+$",
+                "(^|\\.)yrrj[1-9]?\\.buzz$",
+                "(^|\\.)yygc[0-9]?\\.xyz$",
+                "(^|\\.)zayy([0-9]{0,3})?\\.xyz$",
+                "(^|\\.)zh9[0-7]\\.net$",
+                "(^|\\.)zy[0-9]{4}\\.top$",
+                "(^|\\.)zztt[1-6][0-9]\\.com$",
+                "(^|\\.)zzz[1-9][0-9]\\.top$",
+                ".+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)$",
+                ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$",
+                "^[0-9]+vod-adaptive\\.akamaized\\.net$",
+                "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$",
+                "^epicgames-download\\d\\.akamaized\\.net$",
+                "^ewcdn[0-9]+\\.nowe\\.com$",
+                "^hses[1-7]?\\.akamaized\\.net$"
+              ]
+            },
             "examples": {
-              "exact_domain": [
-                "1password.drift.click",
-                "a4e8s8k3.map2.ssl.hwcdn.net",
-                "adobeereg.com",
-                "agb9r0ad.qllfkl.com",
-                "angle.com.tw"
-              ],
               "domain_regex": [
                 "(^|\\.)13mei[5-7]\\.buzz$",
                 "(^|\\.)18j[efg]\\.life$",
@@ -5042,6 +6377,117 @@
                 "(^|\\.)1[0-9]{2}\\.one$"
               ]
             }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 1002,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "1password.drift.click",
+              "a4e8s8k3.map2.ssl.hwcdn.net",
+              "adobeereg.com",
+              "agb9r0ad.qllfkl.com",
+              "angle.com.tw",
+              "api-p.videomarket.jp",
+              "aurora-customization-usw2.lithium.com",
+              "bbs.boingboing.net",
+              "beck-online.beck.de",
+              "blizzard.nefficient.co.kr",
+              "browser-intake-datadoghq.com",
+              "bybit.ada.support",
+              "cbsi.live.ott.irdeto.com",
+              "cbsplaylistserver.aws.syncbak.com",
+              "cbsservice.aws.syncbak.com",
+              "cdn-spotify-experiments.conductrics.com",
+              "cdn.js7k.com",
+              "cisco.evergage.com",
+              "courses.myecnu.org",
+              "crl.versign.net",
+              "databank.worldbank.org",
+              "datarouter.apps.netherrealm.com",
+              "deribit.cdn.prismic.io",
+              "deutschewelle.h-cdn.com",
+              "dl.begellhouse.com",
+              "elib.maruzen.co.jp",
+              "f3b7q2p3.ssl.hwcdn.net",
+              "faronics.kayako.com",
+              "firstsearch.oclc.org",
+              "github-api.arkoselabs.com",
+              "gitlab-assets.oss-cn-hongkong.aliyuncs.com",
+              "gog-cdn-lumen.secure2.footprint.net",
+              "hb4bbbbb.pmhcjk.com",
+              "holoxx.f5.si",
+              "hpstore.corpmerchandise.com",
+              "http-intake.logs.us5.datadoghq.com",
+              "hub.slarker.me",
+              "i.jeded.com",
+              "imperial.insendi.com",
+              "licdn.cn.cdn20.com",
+              "link.theplatform.com",
+              "live-patreon-marketing.pantheonsite.io",
+              "medone-education.thieme.com",
+              "muse.jhu.edu",
+              "nbbb1bb7.pmhcjk.com",
+              "ntp-c.colorado.edu",
+              "ntp.time.nl",
+              "ntp0.ntp-servers.net",
+              "ntp1.ntp-servers.net",
+              "ntp1.time.nl",
+              "ntp2.ntp-servers.net",
+              "ntp2.time.nl",
+              "ntp3.ntp-servers.net",
+              "ntp4.ntp-servers.net",
+              "ntp5.ntp-servers.net",
+              "ntp6.ntp-servers.net",
+              "ntp7.ntp-servers.net",
+              "ntppool1.time.nl",
+              "ntppool2.time.nl",
+              "ood.opsource.net",
+              "openai.qualtrics.com",
+              "p16-tiktok-dm-sticker-sign-sg.ibyteimg.com",
+              "public-us-pingsx.api.clonoth.com",
+              "q676790b.pmhcjk.com",
+              "report.ap.yandex-net.ru",
+              "rink.hockeyapp.net",
+              "roovza-launches.appsflyersdk.com",
+              "roovza.inapps.appsflyersdk.com",
+              "roovza.launches.appsflyersdk.com",
+              "roovza.skadsdk.appsflyersdk.com",
+              "rss.4040940.xyz",
+              "rss.datuan.dev",
+              "rss.littlebaby.life",
+              "rss.owo.nz",
+              "rss.wudifeixue.com",
+              "rsshub.asailor.org",
+              "rsshub.email-once.com",
+              "rsshub.henry.wang",
+              "rsshub.isrss.com",
+              "rsshub.ktachibana.party",
+              "rsshub.pseudoyu.com",
+              "rsshub.rss.tips",
+              "rsshub.rssforever.com",
+              "rsshub.umzzz.com",
+              "rsshub.woodland.cafe",
+              "rsshub2.asailor.org",
+              "stdtime.gov.hk",
+              "straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com",
+              "supercell.helpshift.com",
+              "time.chu.nrc.ca",
+              "time.hko.hk",
+              "time.smg.gov.mo",
+              "time.ufe.cz",
+              "ubisoft.siteintercept.qualtrics.com",
+              "ut1-time.colorado.edu",
+              "utcnist.colorado.edu",
+              "utcnist2.colorado.edu",
+              "utcnist3.colorado.edu",
+              "vsmarketplacebadge.apphb.com",
+              "widgets.stripst.com",
+              "wrds-www.wharton.upenn.edu",
+              "ws.audioscrobbler.com",
+              "yangzhi.app",
+              "zftksc.cdn-settings.appsflyersdk.com",
+              "zftksc.launches.appsflyersdk.com"
+            ]
           },
           "contributions": [
             {
@@ -5068,22 +6514,51 @@
           "source_selection": "default"
         },
         "geosite-geolocation-cn": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 536; children_only_suffix: 12; domain_regex: 8. Examples: {'exact_domain': ['2mdn-cn.net', '2mdn.net', 'a1.mzstatic.com', 'a2.mzstatic.com', 'a3.mzstatic.com'], 'children_only_suffix': ['alibaba', 'alipay', 'citic', 'icbc', 'sina'], 'domain_regex': ['.+\\\\.awsdns-cn-[0-9][0-9]\\\\.(biz|com|net|top)$', '.+\\\\.awsdns-cn-[0-9][a-e0-9]\\\\.cn$', '^.+-mihayo\\\\.akamaized\\\\.net$', '^cdn\\\\d-epicgames-\\\\d+\\\\.file\\\\.myqcloud\\\\.com$', '^epicgames-download\\\\d-\\\\d+\\\\.file\\\\.myqcloud\\\\.com$']}",
-          "issues": {
+          "status": "complete",
+          "rules": 9072,
+          "files": [
+            "anywhere/geosite-geolocation-cn.arrs"
+          ],
+          "parts": 1,
+          "display_name": "China Services",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 9688,
+          "skipped_rules": 20,
+          "skipped": {
             "counts": {
-              "exact_domain": 536,
               "children_only_suffix": 12,
               "domain_regex": 8
             },
-            "examples": {
-              "exact_domain": [
-                "2mdn-cn.net",
-                "2mdn.net",
-                "a1.mzstatic.com",
-                "a2.mzstatic.com",
-                "a3.mzstatic.com"
+            "values": {
+              "children_only_suffix": [
+                "alibaba",
+                "alipay",
+                "citic",
+                "icbc",
+                "sina",
+                "taobao",
+                "tmall",
+                "unicom",
+                "weibo",
+                "xn--8y0a063a",
+                "xn--9krt00a",
+                "xn--fiq64b"
               ],
+              "domain_regex": [
+                ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+                ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+                "^.+-mihayo\\.akamaized\\.net$",
+                "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
+                "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
+                "^nis.+\\.10010\\.com$",
+                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+              ]
+            },
+            "examples": {
               "children_only_suffix": [
                 "alibaba",
                 "alipay",
@@ -5099,6 +6574,548 @@
                 "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
               ]
             }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 596,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "2mdn-cn.net",
+              "2mdn.net",
+              "a1.mzstatic.com",
+              "a2.mzstatic.com",
+              "a3.mzstatic.com",
+              "a4.mzstatic.com",
+              "a5.mzstatic.com",
+              "account-cn.alibabacloud.com",
+              "activate.activation-v2.kaspersky.com",
+              "activation-v2.geo.kaspersky.com",
+              "activation-v2.kaspersky.com",
+              "adcdownload.apple.com",
+              "adcdownload.apple.com.akadns.net",
+              "admob-cn.com",
+              "adservice.google.com",
+              "alibaba.cdn.steampipe.steamcontent.com",
+              "amp-api-edge-lb-cn.itunes-apple.com.akadns.net",
+              "amp-api-edge-lb.itunes-apple.com.akadns.net",
+              "amp-api-edge.apps.apple.com",
+              "amp-api-edge.music.apple.com",
+              "amp-api-search-edge.apps.apple.com",
+              "amp-api-updates.apps.apple.com",
+              "amp-api.apps.apple.com",
+              "amp-api.media.apple.com",
+              "amp-api.music.apple.com",
+              "amp-api.podcasts.apple.com",
+              "aod-ssl.itunes.apple.com",
+              "aod.itunes.apple.com",
+              "api-edge.apps.apple.com",
+              "api.alibabacloud.com",
+              "api.blipsandchitz.me",
+              "app-analytics-services.com",
+              "app-measurement-cn.com",
+              "app-measurement.com",
+              "app-site-association.cdn-apple.com",
+              "app.moegirl.org.cn",
+              "appldnld.apple.com",
+              "appldnld.g.aaplimg.com",
+              "appleid.cdn-apple.com",
+              "apps.mzstatic.com",
+              "apps5.oingo.com",
+              "apptrailers.itunes.apple.com",
+              "avail.googleflights.net",
+              "azuremigrate.download.prss.microsoft.com",
+              "azuremigratetest.download.prss.microsoft.com",
+              "azurestackhub.download.prss.microsoft.com",
+              "azurestackhubuat.download.prss.microsoft.com",
+              "b.c2r.ts.cdn.office.net",
+              "bag-cdn.itunes-apple.com.akadns.net",
+              "bag.itunes.apple.com",
+              "beacons.gcp.gvt2.com",
+              "beacons.gvt2.com",
+              "beacons2.gvt2.com",
+              "beacons3.gvt2.com",
+              "bj1.api.bing.com",
+              "bookkeeper.itunes.apple.com",
+              "c.admob.com",
+              "c.android.clients.google.com",
+              "c.pki.goog",
+              "cache-management-prod.google.com",
+              "cache.pack.google.com",
+              "cbdstest.download.prss.microsoft.com",
+              "cdn-cn.apple-mapkit.com",
+              "cdn-cn1.apple-mapkit.com",
+              "cdn-cn2.apple-mapkit.com",
+              "cdn-cn3.apple-mapkit.com",
+              "cdn-cn4.apple-mapkit.com",
+              "cdn.ampproject.org",
+              "cdn.apple-mapkit.com",
+              "cdn.globalsigncdn.com.cdn.cloudflare.net",
+              "cdn1.apple-mapkit.com",
+              "cdn2.apple-mapkit.com",
+              "cdn3.apple-mapkit.com",
+              "cdn4.apple-mapkit.com",
+              "cds-cdn.v.aaplimg.com",
+              "cds.apple.com",
+              "cds.apple.com.akadns.net",
+              "cdsassets.apple.com",
+              "certs-lb.apple.com.akadns.net",
+              "certs.apple.com",
+              "checkin.gstatic.com",
+              "cl1-cdn.origin-apple.com.akadns.net",
+              "cl1.apple.com",
+              "cl2-cdn.origin-apple.com.akadns.net",
+              "cl2-cn.apple.com",
+              "cl2.apple.com",
+              "cl2.apple.com.edgekey.net.globalredir.akadns.net",
+              "cl3-cdn.origin-apple.com.akadns.net",
+              "cl3.apple.com",
+              "cl4-cdn.origin-apple.com.akadns.net",
+              "cl4-cn.apple.com",
+              "cl4.apple.com",
+              "cl5-cdn.origin-apple.com.akadns.net",
+              "cl5.apple.com",
+              "clickserve.cc-dt.com",
+              "clickserve.dartsearch.net",
+              "clickserver.googleads.com",
+              "client-api.itunes.apple.com",
+              "clientflow.apple.com",
+              "clientflow.apple.com.akadns.net",
+              "clientservices.googleapis.com",
+              "cma.itunes.apple.com",
+              "cn-smp-paymentservices.apple.com",
+              "cn.alibabacloud.com",
+              "cn.download.nvidia.com",
+              "cn.widevine.com",
+              "cn.windowssearch.com",
+              "collaborate.download.prss.microsoft.com",
+              "collaborateppe.download.prss.microsoft.com",
+              "communities.apple.com",
+              "configuration.apple.com",
+              "configuration.apple.com.akadns.net",
+              "configuration.ls.apple.com",
+              "connectivitycheck.gstatic.com",
+              "crashlyticsreports-pa.googleapis.com",
+              "crl-lb.apple.com.akadns.net",
+              "crl.apple.com",
+              "crl.globalsign.net",
+              "crl.kaspersky.com",
+              "crl.pki.goog",
+              "crls.pki.goog",
+              "csi.gstatic.com",
+              "cstat.apple.com",
+              "cstat.cdn-apple.com",
+              "ctdsb.clouddiffuse.xyz",
+              "ctldl.windowsupdate.com",
+              "dartsearch-cn.net",
+              "dc1-cert.ksn.kaspersky-labs.com",
+              "dc1-file.ksn.kaspersky-labs.com",
+              "dc1-pp.ksn.kaspersky-labs.com",
+              "dc1-st.ksn.kaspersky-labs.com",
+              "dc1.ksn.kaspersky-labs.com",
+              "dd-cdn.origin-apple.com.akadns.net",
+              "dejavu.apple.com",
+              "developer.microsoft.com",
+              "devimages-cdn.apple.com",
+              "devstreaming-cdn.apple.com",
+              "dg-meta.video.google.com",
+              "discussionschinese.apple.com",
+              "dl.google.com",
+              "dl.l.google.com",
+              "dnl-00.geo.kaspersky.com",
+              "dnl-01.geo.kaspersky.com",
+              "dnl-02.geo.kaspersky.com",
+              "dnl-03.geo.kaspersky.com",
+              "dnl-04.geo.kaspersky.com",
+              "dnl-05.geo.kaspersky.com",
+              "dnl-06.geo.kaspersky.com",
+              "dnl-07.geo.kaspersky.com",
+              "dnl-08.geo.kaspersky.com",
+              "dnl-09.geo.kaspersky.com",
+              "dnl-10.geo.kaspersky.com",
+              "dnl-11.geo.kaspersky.com",
+              "dnl-12.geo.kaspersky.com",
+              "dnl-13.geo.kaspersky.com",
+              "dnl-14.geo.kaspersky.com",
+              "dnl-15.geo.kaspersky.com",
+              "dnl-16.geo.kaspersky.com",
+              "dnl-17.geo.kaspersky.com",
+              "dnl-18.geo.kaspersky.com",
+              "dnl-19.geo.kaspersky.com",
+              "doubleclick-cn.net",
+              "doubleclick.net",
+              "download.developer.apple.com",
+              "download.microsoft.com",
+              "download.mlcc.google.com",
+              "download.tensorflow.google.com",
+              "download.visualstudio.microsoft.com",
+              "downloaddispatch.itunes.apple.com",
+              "dreamspark.download.prss.microsoft.com",
+              "dreamsparkuat.download.prss.microsoft.com",
+              "drivers.amd.com",
+              "edge.geo.kaspersky.com",
+              "end-api.shallow.ink",
+              "end.shallow.ink",
+              "entitlements-edge.itunes.apple.com",
+              "experiments.apple.com",
+              "f.c2r.ts.cdn.office.net",
+              "fides-pol.apple.com",
+              "firebase-settings.crashlytics.com",
+              "fontfiles.googleapis.com",
+              "fonts.googleapis.com",
+              "fonts.gstatic.com",
+              "fpinit.itunes.apple.com",
+              "g0.gstatic.com",
+              "g1.gstatic.com",
+              "g2.gstatic.com",
+              "g3.gstatic.com",
+              "gog.qtlglb.com",
+              "gonglchuangl.net",
+              "gongyichuangyi.net",
+              "google-analytics-cn.com",
+              "google-analytics.com",
+              "googleadservices-cn.com",
+              "googleadservices.com",
+              "googleanalytics.com",
+              "googleapis-cn.com",
+              "googleapps-cn.com",
+              "googleflights-cn.net",
+              "googleoptimize-cn.com",
+              "googleoptimize.com",
+              "googlesyndication-cn.com",
+              "googlesyndication.com",
+              "googletagmanager-cn.com",
+              "googletagmanager.com",
+              "googletagservices-cn.com",
+              "googletagservices.com",
+              "googletraveladservices-cn.com",
+              "googletraveladservices.com",
+              "googlevads-cn.com",
+              "gs-loc-cn.apple.com",
+              "gs-loc.apple.com",
+              "gsp10-ssl-cn.ls.apple.com",
+              "gsp11-cn.ls.apple.com",
+              "gsp12-cn.ls.apple.com",
+              "gsp13-cn.ls.apple.com",
+              "gsp4-cn.ls.apple.com",
+              "gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net",
+              "gsp5-cn.ls.apple.com",
+              "gsp85-cn-ssl.ls.apple.com",
+              "gspe11-2-cn-ssl.ls.apple.com",
+              "gspe12-cn-ssl.ls.apple.com",
+              "gspe19-2-cn-ssl.ls-apple.com.akadns.net",
+              "gspe19-2-cn-ssl.ls.apple.com",
+              "gspe19-cn-ssl.ls.apple.com",
+              "gspe19-cn.ls-apple.com.akadns.net",
+              "gspe19-cn.ls.apple.com",
+              "gspe21-ssl.ls.apple.com",
+              "gspe35-ssl.ls.apple.com",
+              "gspe79-cn-ssl.ls.apple.com",
+              "gspe85-cn-ssl.ls.apple.com",
+              "gstatic-cn.com",
+              "gstaticadssl.l.google.com",
+              "gtm.oasisfeng.com",
+              "guzzoni-apple-com.v.aaplimg.com",
+              "guzzoni.apple.com",
+              "guzzoni.smoot.apple.com",
+              "i.pki.goog",
+              "id6.me",
+              "images-cn-8.ssl-images-amazon.com",
+              "images-cn.ssl-images-amazon.com",
+              "images.apple.com.edgekey.net.globalredir.akadns.net",
+              "imasdk.googleapis.com",
+              "inappcheck-cn.itunes-apple.com.akadns.net",
+              "inappcheck-lb.itunes-apple.com.akadns.net",
+              "inappcheck.itunes.apple.com",
+              "init-kt.apple.com",
+              "init-p01md-lb.push-apple.com.akadns.net",
+              "init-p01md.apple.com",
+              "init-p01st-lb.push-apple.com.akadns.net",
+              "init-p01st.push.apple.com",
+              "init-s01st-lb.push-apple.com.akadns.net",
+              "init-s01st.push.apple.com",
+              "init.ess.apple.com",
+              "init.gc-lb.apple.com.akadns.net",
+              "init.gc.apple.com",
+              "init.itunes.apple.com",
+              "iosapps.itunes.apple.com",
+              "iosapps.itunes.g.aaplimg.com",
+              "ip.3322.net",
+              "ip.gymcalc.cn",
+              "ip.kutool.com",
+              "ip.plyz.net",
+              "ipcdn.apple.com",
+              "iphone-ld.apple.com",
+              "iphone-ld.origin-apple.com.akadns.net",
+              "ipv6test.wcode.net",
+              "is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net",
+              "is1-ssl.mzstatic.com",
+              "is1.mzstatic.com",
+              "is2-ssl.mzstatic.com",
+              "is2.mzstatic.com",
+              "is3-ssl.mzstatic.com",
+              "is3.mzstatic.com",
+              "is4-ssl.mzstatic.com",
+              "is4.mzstatic.com",
+              "is5-ssl.mzstatic.com",
+              "is5.mzstatic.com",
+              "itacademy.download.prss.microsoft.com",
+              "itacademyuat.download.prss.microsoft.com",
+              "itunes-apple.com.akadns.net",
+              "itunes.apple.com",
+              "itunesconnect.apple.com",
+              "izattime.qcomgeo2.com",
+              "js-cdn.music.apple.com",
+              "km.support.apple.com",
+              "ksn-cinfo-geo.kaspersky-labs.com",
+              "ksn-cinfo.geoksn.kaspersky.com",
+              "ksn-crypto-info-geo.kaspersky-labs.com",
+              "ksn-crypto-kas-geo.kaspersky-labs.com",
+              "ksn-crypto-tcert-geo.kaspersky-labs.com",
+              "ksn-crypto-url-geo.kaspersky-labs.com",
+              "ksn-crypto-verdict-geo.kaspersky-labs.com",
+              "ksn-crypto-wifiplus-geo.kaspersky-labs.com",
+              "ksn-crypto-wifiplus.geoksn.kaspersky.com",
+              "ksn-dc1-cert.geoksn.kaspersky.com",
+              "ksn-dc1-file.geoksn.kaspersky.com",
+              "ksn-dc1.geoksn.kaspersky.com",
+              "ksn-file-geo.kaspersky-labs.com",
+              "ksn-file.geoksn.kaspersky.com",
+              "ksn-info-geo.kaspersky-labs.com",
+              "ksn-info.geoksn.kaspersky.com",
+              "ksn-kas.geoksn.kaspersky.com",
+              "ksn-mdr.geoksn.kaspersky.com",
+              "ksn-tcert-geo.kaspersky-labs.com",
+              "ksn-tcert.geoksn.kaspersky.com",
+              "ksn-url-geo.kaspersky-labs.com",
+              "ksn-url.geoksn.kaspersky.com",
+              "ksn-verdict-geo.kaspersky-labs.com",
+              "ksn-verdict.geoksn.kaspersky.com",
+              "lex.download.prss.microsoft.com",
+              "lexuat.download.prss.microsoft.com",
+              "lv.queniujq.cn",
+              "maps.apple.com",
+              "mbs.download.prss.microsoft.com",
+              "mdr.ksn.kaspersky-labs.com",
+              "mensura.cdn-apple.com",
+              "mesu-cdn.apple.com.akadns.net",
+              "mesu-china.apple.com.akadns.net",
+              "mesu.apple.com",
+              "misc-assets.itunes.apple.com",
+              "ml.cdn-apple.com",
+              "mpnbenefits.download.prss.microsoft.com",
+              "mpnbenefitsrtl.download.prss.microsoft.com",
+              "mpnbenefitsrtluat.download.prss.microsoft.com",
+              "msdn.download.prss.microsoft.com",
+              "msdprod-ad.download.prss.microsoft.com",
+              "msproduct.download.prss.microsoft.com",
+              "music.apple.com",
+              "musicstatus.itunes.apple.com",
+              "musicstatus.music.apple.com",
+              "mvod.itunes.apple.com",
+              "myapp.itunes.apple.com",
+              "myvs.download.prss.microsoft.com",
+              "mzstorekit.itunes.apple.com",
+              "np-edge.itunes.apple.com",
+              "o.pki.goog",
+              "ocsp.apple.com",
+              "ocsp.pki.goog",
+              "ocsp2.apple.com",
+              "oemsoc.download.prss.microsoft.com",
+              "oemsocuat.download.prss.microsoft.com",
+              "officecdn.microsoft.com",
+              "officemkt.download.prss.microsoft.com",
+              "officemktuat.download.prss.microsoft.com",
+              "opencloud.wostore.cn",
+              "oscdn.apple.com",
+              "oscdn.origin-apple.com.akadns.net",
+              "osrelease.download.prss.microsoft.com",
+              "osxapps.itunes.apple.com",
+              "osxapps.itunes.g.aaplimg.com",
+              "p00.upd.kaspersky.com",
+              "p01.upd.kaspersky.com",
+              "p02.upd.kaspersky.com",
+              "p03.upd.kaspersky.com",
+              "p04.upd.kaspersky.com",
+              "p05.upd.kaspersky.com",
+              "p06.upd.kaspersky.com",
+              "p07.upd.kaspersky.com",
+              "p08.upd.kaspersky.com",
+              "p09.upd.kaspersky.com",
+              "p10.upd.kaspersky.com",
+              "p11.upd.kaspersky.com",
+              "p12.upd.kaspersky.com",
+              "p13.upd.kaspersky.com",
+              "p14.upd.kaspersky.com",
+              "p15.upd.kaspersky.com",
+              "p16.upd.kaspersky.com",
+              "p17.upd.kaspersky.com",
+              "p18.upd.kaspersky.com",
+              "p19.upd.kaspersky.com",
+              "pagead-googlehosted.l.google.com",
+              "pancake.apple.com",
+              "pba0.apple.com",
+              "pd-nk.itunes.apple.com",
+              "pd.itunes.apple.com",
+              "performanceparameters.googleapis.com",
+              "pki-goog.l.google.com",
+              "play-edge.itunes.apple.com",
+              "play.itunes.apple.com",
+              "play.music.apple.com",
+              "podcasts.apple.com",
+              "podcasts.itunes.apple.com",
+              "probe.siri.apple.com",
+              "prod-controlbe.floonet.goog",
+              "prod-databe.floonet.goog",
+              "prod-support.apple-support.akadns.net",
+              "prod.databe.floonet.goog",
+              "publicassets.cdn-apple.com",
+              "qiao-cn.com",
+              "qpx.googleflights.net",
+              "radio.itunes.apple.com",
+              "recaptcha-cn.net",
+              "recaptcha.net",
+              "redirector.bdn.dev",
+              "redirector.c.chat.google.com",
+              "redirector.c.mail.google.com",
+              "redirector.c.pack.google.com",
+              "redirector.c.play.google.com",
+              "redirector.c.youtubeeducation.com",
+              "redirector.gcpcdn.gvt1.com",
+              "redirector.gvt1.com",
+              "redirector.offline-maps.gvt1.com",
+              "redirector.snap.gvt1.com",
+              "redirector.xn--ngstr-lra8j.com",
+              "refresh-bkg.activation-v2.kaspersky.com",
+              "rsm.download.prss.microsoft.com",
+              "s.mzstatic.com",
+              "s00.upd.kaspersky.com",
+              "s01.upd.kaspersky.com",
+              "s02.upd.kaspersky.com",
+              "s03.upd.kaspersky.com",
+              "s04.upd.kaspersky.com",
+              "s05.upd.kaspersky.com",
+              "s06.upd.kaspersky.com",
+              "s07.upd.kaspersky.com",
+              "s08.upd.kaspersky.com",
+              "s09.upd.kaspersky.com",
+              "s1.mzstatic.com",
+              "s10.upd.kaspersky.com",
+              "s11.upd.kaspersky.com",
+              "s12.upd.kaspersky.com",
+              "s13.upd.kaspersky.com",
+              "s14.upd.kaspersky.com",
+              "s15.upd.kaspersky.com",
+              "s16.upd.kaspersky.com",
+              "s17.upd.kaspersky.com",
+              "s18.upd.kaspersky.com",
+              "s19.upd.kaspersky.com",
+              "s2.mzstatic.com",
+              "s3.mzstatic.com",
+              "s4.mzstatic.com",
+              "s5.mzstatic.com",
+              "safebrowsing-cache.google.com",
+              "safebrowsing.googleapis.com",
+              "sdx.microsoft.com",
+              "se-edge.itunes.apple.com",
+              "se2.itunes.apple.com",
+              "search.itunes.apple.com",
+              "seed-sequoia.siri.apple.com",
+              "seed-swallow.siri.apple.com",
+              "seed.siri.apple.com",
+              "sequoia.apple.com",
+              "service.urchin.com",
+              "sf-api-token-service.itunes.apple.com",
+              "sh-pod1-smp-device.apple.com",
+              "sh-pod2-smp-device.apple.com",
+              "sh-pod3-smp-device.apple.com",
+              "shazam-insights.cdn-apple.com",
+              "shell.cdn.office.net",
+              "smp-device-content.apple.com",
+              "software.download.prss.microsoft.com",
+              "sp.itunes.apple.com",
+              "speedysub.music.apple.com",
+              "ssl-google-analytics.l.google.com",
+              "ssl.gstatic.com",
+              "st-bak.viv.wanwang.space",
+              "staging-controlbe.floonet.goog",
+              "staging-databe.floonet.goog",
+              "staging.databe.floonet.goog",
+              "static.gc.apple.com",
+              "statics.teams.cdn.office.net",
+              "status.alibabacloud.com",
+              "stocks-sparkline-lb.apple.com.akadns.net",
+              "stocks-sparkline.apple.com",
+              "storage.moegirl.org.cn",
+              "store.apple.com",
+              "store.apple.com.edgekey.net",
+              "store.apple.com.edgekey.net.globalredir.akadns.net",
+              "store.storeimages.apple.com.akadns.net",
+              "store.storeimages.cdn-apple.com",
+              "storecorefulfillment.download.prss.microsoft.com",
+              "storeedge.microsoft.com",
+              "storeedgefd.dsx.mp.microsoft.com",
+              "streamingaudio.itunes.apple.com",
+              "su.itunes.apple.com",
+              "support-china.apple-support.akadns.net",
+              "support.apple.com",
+              "surface.download.prss.microsoft.com",
+              "surface.downloads.prss.microsoft.com",
+              "swallow-apple-com.v.aaplimg.com",
+              "swallow.apple.com",
+              "swcatalog-cdn.apple.com.akadns.net",
+              "swcatalog.apple.com",
+              "swcdn.apple.com",
+              "swcdn.g.aaplimg.com",
+              "swdist.apple.com",
+              "swdist.apple.com.akadns.net",
+              "swscan-cdn.apple.com.akadns.net",
+              "swscan.apple.com",
+              "sylvan.apple.com",
+              "sync.itunes.apple.com",
+              "tac.googleapis.com",
+              "tf-feedback.itunes.apple.com",
+              "time.xtracloud.net",
+              "tj-pod1-smp-device.apple.com",
+              "tj-pod2-smp-device.apple.com",
+              "tj-pod3-smp-device.apple.com",
+              "tools.google.com",
+              "ubisoftconnect.eo-edgefunctions7.com",
+              "universal-activity-service.itunes.apple.com",
+              "update.crashlytics.com",
+              "update.googleapis.com",
+              "updates-http.cdn-apple.com",
+              "updates-http.cdn-apple.com.akadns.net",
+              "updates.cdn-apple.com",
+              "uplaypc-s-ubisoft.cdn.ubionline.com.cn",
+              "upp.itunes.apple.com",
+              "v6test.ipgg.cn",
+              "valid.apple.com",
+              "valid.origin-apple.com.akadns.net",
+              "vlportal.download.prss.microsoft.com",
+              "volic.download.prss.microsoft.com",
+              "vscode.download.prss.microsoft.com",
+              "vz.download.prss.microsoft.com",
+              "wear.googleapis.com",
+              "weather-data.apple.com",
+              "weather-data.apple.com.akadns.net",
+              "weather-map.apple.com",
+              "weather-map2.apple.com",
+              "weatherkit.apple.com",
+              "windbg.download.prss.microsoft.com",
+              "www-google-analytics.l.google.com",
+              "www-googletagmanager.l.google.com",
+              "www.apple.com",
+              "www.apple.com.edgekey.net.globalredir.akadns.net",
+              "www.destinationurl.com",
+              "www.entrust.cn",
+              "www.gstatic.com",
+              "www.pxcc.com",
+              "www.recaptcha-cn.net",
+              "www.recaptcha.net",
+              "www.support.apple.com",
+              "xp.apple.com",
+              "xtratime.qcomgeo2.com",
+              "xz.pphimalayanrt.com"
+            ]
           },
           "contributions": [
             {
@@ -5126,7 +7143,7 @@
         },
         "geosite-github": {
           "status": "complete",
-          "rules": 1,
+          "rules": 60,
           "files": [
             "anywhere/geosite-github.arrs"
           ],
@@ -5136,23 +7153,75 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 6,
-          "redundant_rules_removed": 5,
+          "source_rules": 66,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 6,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "copilotprodattachments.blob.core.windows.net",
+              "github-api.arkoselabs.com",
+              "github-cloud.s3.amazonaws.com",
+              "github-production-release-asset-2e65be.s3.amazonaws.com",
+              "github-production-repository-file-5c1aeb.s3.amazonaws.com",
+              "github-production-repository-image-32fea6.s3.amazonaws.com",
+              "github-production-upload-manifest-file-7fdce7.s3.amazonaws.com",
+              "github-production-user-asset-6210df.s3.amazonaws.com",
+              "production-copilot-host-westus.webpubsub.azure.com",
+              "productionresultssa0.blob.core.windows.net",
+              "productionresultssa1.blob.core.windows.net",
+              "productionresultssa10.blob.core.windows.net",
+              "productionresultssa11.blob.core.windows.net",
+              "productionresultssa12.blob.core.windows.net",
+              "productionresultssa13.blob.core.windows.net",
+              "productionresultssa14.blob.core.windows.net",
+              "productionresultssa15.blob.core.windows.net",
+              "productionresultssa16.blob.core.windows.net",
+              "productionresultssa17.blob.core.windows.net",
+              "productionresultssa18.blob.core.windows.net",
+              "productionresultssa19.blob.core.windows.net",
+              "productionresultssa2.blob.core.windows.net",
+              "productionresultssa3.blob.core.windows.net",
+              "productionresultssa4.blob.core.windows.net",
+              "productionresultssa5.blob.core.windows.net",
+              "productionresultssa6.blob.core.windows.net",
+              "productionresultssa7.blob.core.windows.net",
+              "productionresultssa8.blob.core.windows.net",
+              "productionresultssa9.blob.core.windows.net"
+            ]
+          },
           "contributions": [
             {
-              "id": "acl4ssr",
-              "category": "Github",
-              "entries": 6,
-              "added_entries": 6,
-              "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Github.list",
-              "sha256": "da647aa0833ef543166cf2db88d308ced607e29f8be7ced083a9806fc030809c"
+              "id": "sagernet",
+              "category": "github",
+              "entries": 64,
+              "added_entries": 64,
+              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs",
+              "sha256": "ed1f4ab72e375af86630d9797bcc533ac0026435da8649a888fd2eaf54d58886"
+            },
+            {
+              "id": "loyalsoldier",
+              "category": "github",
+              "entries": 66,
+              "added_entries": 2
+            },
+            {
+              "id": "metacubex",
+              "category": "github",
+              "entries": 66,
+              "added_entries": 0
             }
           ],
-          "source_selection": "override"
+          "source_selection": "default"
         },
         "geosite-google": {
           "status": "complete",
-          "rules": 23,
+          "rules": 846,
           "files": [
             "anywhere/geosite-google.arrs"
           ],
@@ -5162,19 +7231,73 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 25,
-          "redundant_rules_removed": 2,
+          "source_rules": 1095,
+          "skipped_rules": 2,
+          "skipped": {
+            "counts": {
+              "domain_regex": 2
+            },
+            "values": {
+              "domain_regex": [
+                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+              ]
+            },
+            "examples": {
+              "domain_regex": [
+                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+              ]
+            }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 247,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "apps5.oingo.com",
+              "avail.googleflights.net",
+              "clickserve.cc-dt.com",
+              "dartsearch-cn.net",
+              "gongyichuangyi.net",
+              "google-ohttp-relay-safebrowsing.fastly-edge.com",
+              "googleapis-cn.com",
+              "googleapps-cn.com",
+              "googleflights-cn.net",
+              "gstatic-cn.com",
+              "gtm.oasisfeng.com",
+              "qiao-cn.com",
+              "qpx.googleflights.net",
+              "recaptcha-cn.net",
+              "recaptcha.net",
+              "www.destinationurl.com",
+              "www.pxcc.com",
+              "www.recaptcha-cn.net",
+              "www.recaptcha.net"
+            ]
+          },
           "contributions": [
             {
-              "id": "acl4ssr",
-              "category": "Google",
-              "entries": 25,
-              "added_entries": 25,
-              "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list",
-              "sha256": "16b21eebc7a8ab3c08dcdb0f601b5c0b7b4182f46643a6180dfb9bb6fb83bd61"
+              "id": "sagernet",
+              "category": "google",
+              "entries": 941,
+              "added_entries": 941,
+              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs",
+              "sha256": "67de78f83e73f406b7afa9c043797954d0e3c00b906a05d86b406a35f38a72d7"
+            },
+            {
+              "id": "loyalsoldier",
+              "category": "google",
+              "entries": 1081,
+              "added_entries": 154
+            },
+            {
+              "id": "metacubex",
+              "category": "google",
+              "entries": 1081,
+              "added_entries": 0
             }
           ],
-          "source_selection": "override"
+          "source_selection": "default"
         },
         "geosite-hbo": {
           "status": "complete",
@@ -5189,7 +7312,17 @@
             "icon-dark"
           ],
           "source_rules": 66,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 1,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "sagernet",
@@ -5216,7 +7349,7 @@
         },
         "geosite-microsoft": {
           "status": "complete",
-          "rules": 79,
+          "rules": 637,
           "files": [
             "anywhere/geosite-microsoft.arrs"
           ],
@@ -5226,36 +7359,134 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 79,
-          "redundant_rules_removed": 0,
+          "source_rules": 775,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 138,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "aurora-customization-usw2.lithium.com",
+              "github-api.arkoselabs.com",
+              "github-cloud.s3.amazonaws.com",
+              "github-production-release-asset-2e65be.s3.amazonaws.com",
+              "github-production-repository-file-5c1aeb.s3.amazonaws.com",
+              "github-production-repository-image-32fea6.s3.amazonaws.com",
+              "github-production-upload-manifest-file-7fdce7.s3.amazonaws.com",
+              "github-production-user-asset-6210df.s3.amazonaws.com",
+              "img-prod-cms-rt-microsoft-com.akamaized.net",
+              "img-s-msn-com.akamaized.net",
+              "mwf-service.akamaized.net",
+              "officecdn-microsoft-com.akamaized.net",
+              "rink.hockeyapp.net",
+              "statics-marketingsites-eas-ms-com.akamaized.net",
+              "statics-marketingsites-eus-ms-com.akamaized.net",
+              "statics-marketingsites-wcus-ms-com.akamaized.net",
+              "vsmarketplacebadge.apphb.com"
+            ]
+          },
           "contributions": [
             {
-              "id": "acl4ssr",
-              "category": "Microsoft",
-              "entries": 79,
-              "added_entries": 79,
-              "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Microsoft.list",
-              "sha256": "8df5719d9e188c950a86138a3799cc3ae8da7574e26264f2fb0fd7d22af91015"
+              "id": "sagernet",
+              "category": "microsoft",
+              "entries": 713,
+              "added_entries": 713,
+              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-microsoft.srs",
+              "sha256": "cae8a59a63d23e021df880b38041653a009c35ac2ad7be94e41f3921b3bb4eed"
+            },
+            {
+              "id": "loyalsoldier",
+              "category": "microsoft",
+              "entries": 761,
+              "added_entries": 56
+            },
+            {
+              "id": "metacubex",
+              "category": "microsoft",
+              "entries": 761,
+              "added_entries": 6
             }
           ],
-          "source_selection": "override"
+          "source_selection": "default"
         },
         "geosite-microsoft@cn": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 50. Examples: {'exact_domain': ['azuremigrate.download.prss.microsoft.com', 'azuremigratetest.download.prss.microsoft.com', 'azurestackhub.download.prss.microsoft.com', 'azurestackhubuat.download.prss.microsoft.com', 'b.c2r.ts.cdn.office.net']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 50
-            },
-            "examples": {
-              "exact_domain": [
-                "azuremigrate.download.prss.microsoft.com",
-                "azuremigratetest.download.prss.microsoft.com",
-                "azurestackhub.download.prss.microsoft.com",
-                "azurestackhubuat.download.prss.microsoft.com",
-                "b.c2r.ts.cdn.office.net"
-              ]
-            }
+          "status": "complete",
+          "rules": 189,
+          "files": [
+            "anywhere/geosite-microsoft@cn.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Microsoft CN",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 189,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "azuremigrate.download.prss.microsoft.com",
+              "azuremigratetest.download.prss.microsoft.com",
+              "azurestackhub.download.prss.microsoft.com",
+              "azurestackhubuat.download.prss.microsoft.com",
+              "b.c2r.ts.cdn.office.net",
+              "bj1.api.bing.com",
+              "cbdstest.download.prss.microsoft.com",
+              "cn.windowssearch.com",
+              "collaborate.download.prss.microsoft.com",
+              "collaborateppe.download.prss.microsoft.com",
+              "ctldl.windowsupdate.com",
+              "developer.microsoft.com",
+              "download.microsoft.com",
+              "download.visualstudio.microsoft.com",
+              "dreamspark.download.prss.microsoft.com",
+              "dreamsparkuat.download.prss.microsoft.com",
+              "f.c2r.ts.cdn.office.net",
+              "itacademy.download.prss.microsoft.com",
+              "itacademyuat.download.prss.microsoft.com",
+              "lex.download.prss.microsoft.com",
+              "lexuat.download.prss.microsoft.com",
+              "mbs.download.prss.microsoft.com",
+              "mpnbenefits.download.prss.microsoft.com",
+              "mpnbenefitsrtl.download.prss.microsoft.com",
+              "mpnbenefitsrtluat.download.prss.microsoft.com",
+              "msdn.download.prss.microsoft.com",
+              "msdprod-ad.download.prss.microsoft.com",
+              "msproduct.download.prss.microsoft.com",
+              "myvs.download.prss.microsoft.com",
+              "oemsoc.download.prss.microsoft.com",
+              "oemsocuat.download.prss.microsoft.com",
+              "officecdn.microsoft.com",
+              "officemkt.download.prss.microsoft.com",
+              "officemktuat.download.prss.microsoft.com",
+              "osrelease.download.prss.microsoft.com",
+              "rsm.download.prss.microsoft.com",
+              "sdx.microsoft.com",
+              "shell.cdn.office.net",
+              "software.download.prss.microsoft.com",
+              "statics.teams.cdn.office.net",
+              "storecorefulfillment.download.prss.microsoft.com",
+              "storeedge.microsoft.com",
+              "storeedgefd.dsx.mp.microsoft.com",
+              "surface.download.prss.microsoft.com",
+              "surface.downloads.prss.microsoft.com",
+              "vlportal.download.prss.microsoft.com",
+              "volic.download.prss.microsoft.com",
+              "vscode.download.prss.microsoft.com",
+              "vz.download.prss.microsoft.com",
+              "windbg.download.prss.microsoft.com"
+            ]
           },
           "contributions": [
             {
@@ -5283,7 +7514,7 @@
         },
         "geosite-netflix": {
           "status": "complete",
-          "rules": 7,
+          "rules": 24,
           "files": [
             "anywhere/geosite-netflix.arrs"
           ],
@@ -5293,32 +7524,83 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 7,
-          "redundant_rules_removed": 0,
-          "contributions": [
-            {
-              "id": "dler-netflix",
-              "category": "Netflix",
-              "entries": 7,
-              "added_entries": 7,
-              "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Media/Netflix.list",
-              "sha256": "ef257b1f82bd2fa08d96a48d3820e5f614f29c725f9b5ae4ba7ac3e9d8d990ab"
-            }
-          ],
-          "source_selection": "override"
-        },
-        "geosite-paypal": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 1. Examples: {'exact_domain': ['venmo.s3.amazonaws.com']}",
-          "issues": {
+          "source_rules": 28,
+          "skipped_rules": 4,
+          "skipped": {
             "counts": {
-              "exact_domain": 1
+              "domain_regex": 4
+            },
+            "values": {
+              "domain_regex": [
+                "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
+                "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+                "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
+                "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
+              ]
             },
             "examples": {
-              "exact_domain": [
-                "venmo.s3.amazonaws.com"
+              "domain_regex": [
+                "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
+                "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+                "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
+                "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
               ]
             }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
+          "contributions": [
+            {
+              "id": "sagernet",
+              "category": "netflix",
+              "entries": 28,
+              "added_entries": 28,
+              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-netflix.srs",
+              "sha256": "2ee5056e380a6cd35cbfc8a5142147db3e0b20acc4393ed49a8d1a29e076f652"
+            },
+            {
+              "id": "loyalsoldier",
+              "category": "netflix",
+              "entries": 28,
+              "added_entries": 0
+            },
+            {
+              "id": "metacubex",
+              "category": "netflix",
+              "entries": 28,
+              "added_entries": 0
+            }
+          ],
+          "source_selection": "default"
+        },
+        "geosite-paypal": {
+          "status": "complete",
+          "rules": 245,
+          "files": [
+            "anywhere/geosite-paypal.arrs"
+          ],
+          "parts": 1,
+          "display_name": "PayPal",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 245,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "venmo.s3.amazonaws.com"
+            ]
           },
           "contributions": [
             {
@@ -5357,7 +7639,17 @@
             "icon-dark"
           ],
           "source_rules": 12,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "sagernet",
@@ -5395,7 +7687,17 @@
             "icon-dark"
           ],
           "source_rules": 12,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "sagernet",
@@ -5422,7 +7724,7 @@
         },
         "geosite-steam": {
           "status": "complete",
-          "rules": 66,
+          "rules": 60,
           "files": [
             "anywhere/geosite-steam.arrs"
           ],
@@ -5432,34 +7734,88 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 69,
-          "redundant_rules_removed": 3,
+          "source_rules": 61,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 1,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "a4e8s8k3.map2.ssl.hwcdn.net",
+              "f3b7q2p3.ssl.hwcdn.net",
+              "lv.queniujq.cn",
+              "steambroadcast.akamaized.net",
+              "steamcdn-a.akamaihd.net",
+              "steamcloudsweden.blob.core.windows.net",
+              "steamcommunity-a.akamaihd.net",
+              "steamcommunity-a.akamaihd.net.edgesuite.net",
+              "steammobile.akamaized.net",
+              "steampipe-kr.akamaized.net",
+              "steampipe-partner.akamaized.net",
+              "steampipe.akamaized.net",
+              "steamstore-a.akamaihd.net",
+              "steamugcquincy.blob.core.windows.net",
+              "steamusercontent-a.akamaihd.net",
+              "steamuserimages-a.akamaihd.net",
+              "steamvideo-a.akamaihd.net",
+              "xz.pphimalayanrt.com"
+            ]
+          },
           "contributions": [
             {
-              "id": "blackmatrix7-steam",
-              "category": "Steam",
-              "entries": 69,
-              "added_entries": 69,
-              "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Steam/Steam.list",
-              "sha256": "290ebccc4be56defc7d36f85d8c9777101548a4f2147ca29fe50b794c6a8dec7"
+              "id": "sagernet",
+              "category": "steam",
+              "entries": 61,
+              "added_entries": 61,
+              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-steam.srs",
+              "sha256": "33d52b5765f38beb3018aa17ff1e224bffe498890037e06c159421b56a41ec7d"
+            },
+            {
+              "id": "loyalsoldier",
+              "category": "steam",
+              "entries": 61,
+              "added_entries": 0
+            },
+            {
+              "id": "metacubex",
+              "category": "steam",
+              "entries": 61,
+              "added_entries": 0
             }
           ],
-          "source_selection": "override"
+          "source_selection": "default"
         },
         "geosite-steam@cn": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 3. Examples: {'exact_domain': ['alibaba.cdn.steampipe.steamcontent.com', 'lv.queniujq.cn', 'xz.pphimalayanrt.com']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 3
-            },
-            "examples": {
-              "exact_domain": [
-                "alibaba.cdn.steampipe.steamcontent.com",
-                "lv.queniujq.cn",
-                "xz.pphimalayanrt.com"
-              ]
-            }
+          "status": "complete",
+          "rules": 19,
+          "files": [
+            "anywhere/geosite-steam@cn.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Steam CN",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 19,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "alibaba.cdn.steampipe.steamcontent.com",
+              "lv.queniujq.cn",
+              "xz.pphimalayanrt.com"
+            ]
           },
           "contributions": [
             {
@@ -5498,7 +7854,17 @@
             "icon-dark"
           ],
           "source_rules": 21,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
           "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
           "contributions": [
             {
               "id": "sagernet",
@@ -5524,17 +7890,30 @@
           "source_selection": "default"
         },
         "geosite-youtube": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 1. Examples: {'exact_domain': ['yt3.googleusercontent.com']}",
-          "issues": {
-            "counts": {
-              "exact_domain": 1
-            },
-            "examples": {
-              "exact_domain": [
-                "yt3.googleusercontent.com"
-              ]
-            }
+          "status": "complete",
+          "rules": 177,
+          "files": [
+            "anywhere/geosite-youtube.arrs"
+          ],
+          "parts": 1,
+          "display_name": "YouTube",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 179,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 2,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "yt3.googleusercontent.com"
+            ]
           },
           "contributions": [
             {
@@ -5561,23 +7940,61 @@
           "source_selection": "default"
         },
         "geosite-ai-!cn": {
-          "status": "unsupported",
-          "reason": "Cannot represent this complete category exactly: exact_domain: 51; domain_regex: 1; ip_asn: 3; process_name: 23. Examples: {'exact_domain': ['ai.developer.meta.com', 'alkalicore-pa.clients6.google.com', 'alkalimakersuite-pa.clients6.google.com', 'anthropic-com.ghost.io', 'anthropic.com.cdn.cloudflare.net'], 'domain_regex': ['^chatgpt-async-webps-prod-\\\\S+-\\\\d+\\\\.webpubsub\\\\.azure\\\\.com$'], 'ip_asn': ['14061', '399358', '401518'], 'process_name': ['Antigravity', 'Antigravity.exe', 'Augment', 'Augment.exe', 'ChatGPT']}",
-          "issues": {
+          "status": "complete",
+          "rules": 352,
+          "files": [
+            "anywhere/geosite-ai-!cn.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Global AI",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 410,
+          "skipped_rules": 27,
+          "skipped": {
             "counts": {
-              "exact_domain": 51,
               "domain_regex": 1,
               "ip_asn": 3,
               "process_name": 23
             },
-            "examples": {
-              "exact_domain": [
-                "ai.developer.meta.com",
-                "alkalicore-pa.clients6.google.com",
-                "alkalimakersuite-pa.clients6.google.com",
-                "anthropic-com.ghost.io",
-                "anthropic.com.cdn.cloudflare.net"
+            "values": {
+              "domain_regex": [
+                "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
               ],
+              "ip_asn": [
+                "14061",
+                "399358",
+                "401518"
+              ],
+              "process_name": [
+                "Antigravity",
+                "Antigravity.exe",
+                "Augment",
+                "Augment.exe",
+                "ChatGPT",
+                "ChatGPT.exe",
+                "Claude",
+                "Claude.exe",
+                "Codex",
+                "Codex.exe",
+                "Cursor",
+                "Cursor.exe",
+                "Windsurf",
+                "Windsurf.exe",
+                "antigravity",
+                "augment",
+                "chatgpt",
+                "claude",
+                "claude.exe",
+                "codex",
+                "cowork-svc.exe",
+                "cursor",
+                "windsurf"
+              ]
+            },
+            "examples": {
               "domain_regex": [
                 "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
               ],
@@ -5594,6 +8011,63 @@
                 "ChatGPT"
               ]
             }
+          },
+          "coverage": "partial",
+          "redundant_rules_removed": 31,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "ai.developer.meta.com",
+              "alkalicore-pa.clients6.google.com",
+              "alkalimakersuite-pa.clients6.google.com",
+              "anthropic-com.ghost.io",
+              "anthropic.com.cdn.cloudflare.net",
+              "antigravity-pa.googleapis.com",
+              "antigravity.googleapis.com",
+              "api.cloudflare.com",
+              "api.msn.com",
+              "appsgenaiserver-pa.clients.google.com",
+              "appsgenaiserver-pa.clients6.google.com",
+              "appsgenaiserver-pa.googleapis.com",
+              "assets.msn.com",
+              "aws-language-servers.us-east-1.amazonaws.com",
+              "aws-toolkit-language-servers.amazonaws.com",
+              "cdn.growthbook.io",
+              "cdn.usefathom.com",
+              "client-telemetry.us-east-1.amazonaws.com",
+              "cloudaicompanion.googleapis.com",
+              "cloudcode-pa.googleapis.com",
+              "codewhisperer.us-east-1.amazonaws.com",
+              "cognito-identity.us-east-1.amazonaws.com",
+              "copilot-proxy.githubusercontent.com",
+              "copilot-telemetry-service.githubusercontent.com",
+              "copilot-telemetry.githubusercontent.com",
+              "copilot-workspace.githubnext.com",
+              "copilotprodattachments.blob.core.windows.net",
+              "daily-cloudcode-pa.googleapis.com",
+              "developer.meta.com",
+              "gateway.bingviz.microsoft.net",
+              "gateway.bingviz.microsoftapp.net",
+              "geminiweb-pa.clients.google.com",
+              "geminiweb-pa.clients6.google.com",
+              "idetoolkits-hostedfiles.amazonaws.com",
+              "idetoolkits.amazonwebservices.com",
+              "in.appcenter.ms",
+              "llama.developer.meta.com",
+              "location.microsoft.com",
+              "notebooklm-pa.googleapis.com",
+              "notebooklm.googleapis.com",
+              "odc.officeapps.live.com",
+              "ppl-ai-file-upload.s3.amazonaws.com",
+              "pplx-res.cloudinary.com",
+              "production-copilot-host-westus.webpubsub.azure.com",
+              "q-developer-integration.us-east-1.api.aws",
+              "self.events.data.microsoft.com",
+              "servd-anthropic-website.b-cdn.net",
+              "static.cloudflareinsights.com",
+              "storage.googleapis.com",
+              "sydney.bing.com",
+              "webchannel-alkalimakersuite-pa.clients6.google.com"
+            ]
           },
           "contributions": [
             {
