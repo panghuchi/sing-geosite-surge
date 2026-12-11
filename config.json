@@ -380,13 +380,23 @@
   "outputs": {
     "surge": {
       "mode": "native",
-      "on_incompatible": "error"
+      "on_incompatible": "error",
+      "source_mode": "first",
+      "source_overrides": {
+        "geosite-ai-all": [
+          "vpsdance-ai"
+        ],
+        "geosite-ai-cn": [
+          "vpsdance-ai"
+        ]
+      }
     },
     "anywhere": {
       "mode": "domain-suffix",
       "on_incompatible": "report",
       "max_rules": 100000,
-      "on_unsupported": "skip"
+      "on_unsupported": "skip",
+      "source_mode": "merge"
     }
   },
   "presentation": {

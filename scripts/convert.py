@@ -95,6 +95,7 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
                     if hasattr(error, 'details'):
                         entry['issues'] = error.details
                 entry['contributions'] = contributions
+                entry['source_mode'] = options.get('source_mode', 'merge')
                 entry['source_selection'] = 'override' if tag in options.get('source_overrides', {}) else 'default'
                 entry.update({k:plan[k] for k in ('alias_of','replaces') if k in plan})
                 entries[tag] = entry
@@ -106,7 +107,8 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
             complete = len(entries)-len(failures)
             if options.get('on_incompatible', 'report')=='error' and failures:
                 raise Unsupported(name+' publication blocked: '+json.dumps(failures,ensure_ascii=False))
-            results[name] = {'mode':options.get('mode',exporter.DEFAULT_MODE), 'complete':complete,
+            results[name] = {'mode':options.get('mode',exporter.DEFAULT_MODE),
+                             'source_mode':options.get('source_mode', 'merge'), 'complete':complete,
                              'unsupported':len(failures),
                              'with_skipped':sum(bool(e.get('skipped_rules')) for e in entries.values()),
                              'categories':entries}
@@ -129,6 +131,7 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
         report = ['# Conversion report','',f'Source fingerprint: {revision}','']
         for name, result in results.items():
             report += ['## '+name,'',f"Generated: {result['complete']}; with skipped conditions: {result['with_skipped']}; incompatible (not published): {result['unsupported']}.",'']
+            report += ['Source mode: '+result['source_mode']+' (first available source only).' if result['source_mode'] == 'first' else 'Source mode: merge (union of configured sources).', '']
             if name == 'anywhere' and result['mode'] == 'domain-suffix':
                 report += ['Exact domains are mapped to suffixes (including subdomains). Unsupported conditions follow the configured error/skip policy; skipped entries are listed below.', '']
             if name=='surge':

@@ -102,3 +102,33 @@ class ClientSourcesTests(unittest.TestCase):
                 parse(text.encode())
         parsed = parse(b'DOMAIN-REGEX,^api\nPROCESS-NAME,App\nIP-ASN,1234,no-resolve')
         self.assertEqual(len(parsed['rules']), 3)
+
+
+class SourceModeTests(unittest.TestCase):
+    build = ClientSourcesTests.build
+    def test_first_mode_isolates_surge_while_anywhere_merges(self):
+        rows = [source('base', [{'domain_suffix': ['base.example']}]),
+                source('supplement', [{'domain_suffix': ['extra.example']}])]
+        options = {'surge': {'source_mode': 'first'}, 'anywhere': {'source_mode': 'merge'}}
+        manifest, files = self.build(project_sources(rows, []), options)
+        self.assertNotIn('extra.example', files['ruleset/geosite-test.list'])
+        self.assertIn('extra.example', files['anywhere/geosite-test.arrs'])
+        self.assertEqual([c['id'] for c in manifest['categories']['geosite-test']['contributions']], ['base'])
+        self.assertEqual(len(manifest['outputs']['anywhere']['categories']['geosite-test']['contributions']), 2)
+        self.assertIn('first available source only', files['README.md'])
+
+    def test_first_mode_skips_missing_optional_documents(self):
+        rows = [source('missing', []), source('available', [{'domain_suffix': ['available.example']}])]
+        rows[0]['documents'] = {}
+        manifest, files = self.build(rows, {'surge': {'source_mode': 'first'}})
+        self.assertEqual(manifest['categories']['geosite-test']['contributions'][0]['id'], 'available')
+
+    def test_first_mode_with_override_preserves_target_specific_source(self):
+        rows = [source('base', [{'domain_suffix': ['base.example']}]),
+                source('catalog', [{'domain_suffix': ['catalog.example']}])]
+        options = {'surge': {'source_mode': 'first', 'source_overrides': {'geosite-test': ['catalog']}}}
+        manifest, files = self.build(rows, options)
+        self.assertIn('catalog.example', files['ruleset/geosite-test.list'])
+        self.assertNotIn('base.example', files['ruleset/geosite-test.list'])
+        with self.assertRaisesRegex(ValueError, 'source_mode'):
+            self.build(rows, {'surge': {'source_mode': 'typo'}})

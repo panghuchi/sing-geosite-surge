@@ -1,6 +1,6 @@
 # sing-geosite-surge
 
-可配置的多源规则构建器：将 sing-box SRS、V2Ray Geosite、AI 服务目录和规则列表合并去重，生成 **Surge** 与 **Anywhere Proxy** 订阅。GitHub Actions 每天北京时间 **07:23** 更新，产物托管在 `rules` 分支。
+可配置的多源规则构建器：读取 sing-box SRS、V2Ray Geosite、AI 服务目录和规则列表，生成 **Surge** 与 **Anywhere Proxy** 订阅。Surge 每分类选取单一来源，Anywhere 多源合并补全。GitHub Actions 每天北京时间 **07:23** 更新，产物托管在 `rules` 分支。
 
 [生成规则与转换报告](https://github.com/panghuchi/sing-geosite-surge/tree/rules) · [配置](config.json) · [运行记录／手动更新](https://github.com/panghuchi/sing-geosite-surge/actions)
 
@@ -56,7 +56,7 @@ AI 输出三个总集和配置选中的厂商集，不按用途重复分类：
 | `status.json` | 发布时记录的检查时间、来源指纹和各客户端计数（含部分覆盖分类数） |
 | `licenses/` | 上游数据、图标的授权与来源声明 |
 
-文件名取决于目标分类，增加来源不会为同一分类创建另一套订阅链接。内容未变的文件不会产生 Git 内容差异，旧提交时间不代表未检查更新。
+文件名取决于目标分类，增加来源不会为同一分类创建另一套订阅链接，也不会自动补进采用 `first` 模式的 Surge 文件。内容未变的文件不会产生 Git 内容差异，旧提交时间不代表未检查更新。
 
 ## 设计与来源
 
@@ -80,7 +80,7 @@ AI 输出三个总集和配置选中的厂商集，不按用途重复分类：
 | [SagerNet/sing-geoip](https://github.com/SagerNet/sing-geoip)、[Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) | CN、Telegram GeoIP SRS |
 | [VPSDance/ai-proxy-rules](https://github.com/VPSDance/ai-proxy-rules) | AI 原始厂商 YAML 目录 |
 
-当前配置让两个客户端使用相同的完整来源，不为兼容性换成精简列表。Anywhere 直接消费统一模型，不读取本项目生成的 Surge 文件。
+两端共用源配置，但选源方式不同：Surge 每个分类只使用一个可用来源，普通 Geosite 优先 SagerNet，全部／国内 AI 总集显式使用 VPSDance，厂商集使用对应单源，GeoIP 使用各自单一 SRS 来源；Anywhere 合并所有适用的完整来源。不为兼容性换成精简列表。Anywhere 直接消费统一模型，不读取本项目生成的 Surge 文件。
 
 ## 配置
 
@@ -132,13 +132,15 @@ AI 目录源使用 `members_glob: "data/providers/*.yaml"` 选择成员，`notic
 ```json
 {
   "outputs": {
-    "surge": {"mode": "native", "on_incompatible": "error"},
-    "anywhere": {"mode": "domain-suffix", "on_unsupported": "skip", "on_incompatible": "report", "max_rules": 100000}
+    "surge": {"mode": "native", "source_mode": "first", "on_incompatible": "error"},
+    "anywhere": {"mode": "domain-suffix", "source_mode": "merge", "on_unsupported": "skip", "on_incompatible": "report", "max_rules": 100000}
   }
 }
 ```
 
-如需按客户端指定来源，在相应输出配置增加 `source_overrides`，例如 `{"geosite-google": ["source-a", "source-b"]}`。键为重命名后的最终标签，值替换该分类的默认来源集合；多个源仍按配置顺序合并去重。未知来源、目标拼写错误、来源不适用或缺少目标文档均报错，不回退。当前配置未启用覆盖。
+`source_mode: first` 按全局源配置顺序取该分类第一个有文档的来源，不与后续源合并；`source_mode: merge`（默认）合并所有适用来源。当前 Surge 使用 `first`，Anywhere 使用 `merge`。这里指跨源选择，同一源内的配置聚合和去重仍正常执行。
+
+如需按客户端指定来源，在相应输出配置增加 `source_overrides`，例如 `{"geosite-google": ["source-a", "source-b"]}`。键为重命名后的最终标签，值替换该分类的默认来源集合；来源集合按配置顺序排列，再应用该客户端的 `source_mode`。未知来源、目标拼写错误、来源不适用或缺少目标文档均报错，不回退。当前 Surge 为全部／国内 AI 总集指定 VPSDance，避免误取只包含海外分类的 SagerNet 聚合；Anywhere 未配置覆盖。
 
 `aliases` 额外输出别名；`renames` 更名并移除旧目标；`output_paths` 自定义输出文件基名；`publish_base_url` 指定生成链接的根地址。当前将 `geosite-category-ai-!cn` 重命名为 `geosite-ai-!cn`，避免重复文件。
 
@@ -185,7 +187,7 @@ python3 -m unittest discover -s tests -v
 - 合并按类型和内容去重，规范化等价写法；进程和正则保留大小写。不同分类保留重叠，便于指定不同策略。
 - 原子构建避免半成品；已发布成功的分类若消失或变为不兼容，阻止整次发布并保留旧版。Surge 显式更名还须证明文件内容相同。
 - `manifest.outputs[client].categories[tag]` 记录状态、文件／分片、依赖、实际来源及贡献；失败项有 `issues`，生成项含适用的转换与跳过记录。`status: complete` 和输出层的 `complete` 计数表示成功生成文件，覆盖是否完整另看 `coverage`；`with_skipped` 统计有遗漏的生成分类。顶层 `categories` 保留 Surge 兼容接口。
-- `contributions` 记录上游 URL、SHA-256、原始规范化条目数和新增条目数；`source_selection` 区分默认与覆盖来源。`upstream_revision` 是来源元数据指纹，不是某一仓库的提交 SHA。检查时间见发布后的 `status.json`。
+- `contributions` 记录上游 URL、SHA-256、原始规范化条目数和新增条目数；`source_selection` 区分默认与覆盖来源，`source_mode` 记录单源选择或多源合并。`upstream_revision` 是来源元数据指纹，不是某一仓库的提交 SHA。检查时间见发布后的 `status.json`。
 
 ## 扩展与格式依据
 

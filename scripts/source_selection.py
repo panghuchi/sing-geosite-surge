@@ -9,6 +9,8 @@ def validate(sources, outputs, tags):
                                     any(not isinstance(name, str) or name not in outputs for name in allowed)):
             raise ValueError('source outputs must name configured exporters: ' + source['id'])
     for client, options in outputs.items():
+        if options.get('source_mode', 'merge') not in ('merge', 'first'):
+            raise ValueError('source_mode must be merge or first')
         overrides = options.get('source_overrides', {})
         if not isinstance(overrides, dict):
             raise ValueError('source_overrides must be a mapping')
@@ -27,4 +29,8 @@ def select(sources, client, options, tag, target):
         provided = {s['id'] for s in candidates if target in s['documents']}
         if provided != set(selected):
             raise ValueError('override source unavailable for ' + client + '/' + tag)
-    return [s for s in candidates if target in s['category_map']]
+    candidates = [s for s in candidates if target in s['category_map']]
+    if options.get('source_mode', 'merge') == 'first':
+        # Missing optional categories must not shadow a later available document.
+        return next(([s] for s in candidates if target in s['documents']), [])
+    return candidates
