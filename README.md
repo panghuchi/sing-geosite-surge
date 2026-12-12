@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: c5aef9fcbe7e9429dd89f2eaec0144ced9daedca48e4035ae81024d375a95d04
+Source fingerprint: 3941991d19a028271498248134385b5abd5fc8a83229ace06a09b84fd1ee50b0
 
 ## surge
 
@@ -124,18 +124,23 @@ qodercn-jb.oss-cn-hangzhou.aliyuncs.com
 
 ### geosite-ai-all — domain expansion
 
-67 exact domains mapped to suffixes:
+73 exact domains mapped to suffixes:
 
 ```text
 ai.developer.meta.com
 ai.youdao.com
 aicloud-fe.ydstatic.com
+aicode.clients.google.com
+aicode.clients6.google.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 anthropic-com.ghost.io
 anthropic.com.cdn.cloudflare.net
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 api.cloudflare.com
 api.hunyuan.cloud.tencent.com
 api.minimaxi.com
@@ -192,6 +197,7 @@ static.cloudflareinsights.com
 storage.googleapis.com
 sydney.bing.com
 tokenplan.youdao.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 yiyan.baidu.com
 ```
@@ -1160,7 +1166,7 @@ Partial coverage: 1 unsupported conditions omitted.
 
 ### geosite-geolocation-!cn — domain expansion
 
-105 exact domains mapped to suffixes:
+102 exact domains mapped to suffixes:
 
 ```text
 1password.drift.click
@@ -1208,8 +1214,8 @@ live-patreon-marketing.pantheonsite.io
 medone-education.thieme.com
 muse.jhu.edu
 nbbb1bb7.pmhcjk.com
-ntp-c.colorado.edu
 ntp.time.nl
+ntp.ufe.cz
 ntp0.ntp-servers.net
 ntp1.ntp-servers.net
 ntp1.time.nl
@@ -1254,13 +1260,10 @@ straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 supercell.helpshift.com
 time.chu.nrc.ca
 time.hko.hk
+time.nrc.ca
 time.smg.gov.mo
 time.ufe.cz
 ubisoft.siteintercept.qualtrics.com
-ut1-time.colorado.edu
-utcnist.colorado.edu
-utcnist2.colorado.edu
-utcnist3.colorado.edu
 vsmarketplacebadge.apphb.com
 widgets.stripst.com
 wrds-www.wharton.upenn.edu
@@ -2227,16 +2230,21 @@ yt3.googleusercontent.com
 
 ### geosite-ai-!cn — domain expansion
 
-51 exact domains mapped to suffixes:
+57 exact domains mapped to suffixes:
 
 ```text
 ai.developer.meta.com
+aicode.clients.google.com
+aicode.clients6.google.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 anthropic-com.ghost.io
 anthropic.com.cdn.cloudflare.net
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 api.cloudflare.com
 api.msn.com
 appsgenaiserver-pa.clients.google.com
@@ -2280,6 +2288,7 @@ servd-anthropic-website.b-cdn.net
 static.cloudflareinsights.com
 storage.googleapis.com
 sydney.bing.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 ```
 
@@ -2359,12 +2368,12 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-ai-zhipu | vpsdance-ai | 5 | 5 |
 | geosite-apple | sagernet | 1665 | 1665 |
 | geosite-apple@cn | sagernet | 302 | 302 |
-| geosite-cn | sagernet | 9680 | 9680 |
+| geosite-cn | sagernet | 9685 | 9685 |
 | geosite-disney | sagernet | 223 | 223 |
 | geoip-cn | geoip-cn | 8101 | 8101 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
-| geosite-geolocation-!cn | sagernet | 24026 | 24026 |
-| geosite-geolocation-cn | sagernet | 9679 | 9679 |
+| geosite-geolocation-!cn | sagernet | 24028 | 24028 |
+| geosite-geolocation-cn | sagernet | 9684 | 9684 |
 | geosite-github | sagernet | 64 | 64 |
 | geosite-google | sagernet | 941 | 941 |
 | geosite-hbo | sagernet | 65 | 65 |
@@ -2378,4 +2387,4 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-steam@cn | sagernet | 17 | 17 |
 | geosite-telegram | sagernet | 21 | 21 |
 | geosite-youtube | sagernet | 178 | 178 |
-| geosite-ai-!cn | sagernet | 228 | 228 |
+| geosite-ai-!cn | sagernet | 230 | 230 |
