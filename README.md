@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: 3941991d19a028271498248134385b5abd5fc8a83229ace06a09b84fd1ee50b0
+Source fingerprint: aabf64c3d72a67dd52e102a02d33131140891f7ffca224e63e388fe1ecc880e6
 
 ## surge
 
@@ -345,13 +345,18 @@ cursor
 
 ### geosite-ai-google — domain expansion
 
-15 exact domains mapped to suffixes:
+21 exact domains mapped to suffixes:
 
 ```text
+aicode.clients.google.com
+aicode.clients6.google.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
@@ -362,6 +367,7 @@ geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 ```
 
@@ -2345,7 +2351,7 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
 | geosite-ai-alibaba | vpsdance-ai | 11 | 11 |
-| geosite-ai-all | vpsdance-ai | 429 | 429 |
+| geosite-ai-all | vpsdance-ai | 435 | 435 |
 | geosite-ai-amazon | vpsdance-ai | 16 | 16 |
 | geosite-ai-anthropic | sagernet-anthropic | 21 | 21 |
 | geosite-ai-baidu | vpsdance-ai | 3 | 3 |
@@ -2353,7 +2359,7 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-ai-cn | vpsdance-ai | 73 | 73 |
 | geosite-ai-cursor | vpsdance-ai | 8 | 8 |
 | geosite-ai-deepseek | vpsdance-ai | 2 | 2 |
-| geosite-ai-google | vpsdance-ai | 54 | 54 |
+| geosite-ai-google | vpsdance-ai | 60 | 60 |
 | geosite-ai-meta | vpsdance-ai | 13 | 13 |
 | geosite-ai-microsoft | vpsdance-ai | 36 | 36 |
 | geosite-ai-midjourney | vpsdance-ai | 1 | 1 |
@@ -2370,9 +2376,9 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-apple@cn | sagernet | 302 | 302 |
 | geosite-cn | sagernet | 9685 | 9685 |
 | geosite-disney | sagernet | 223 | 223 |
-| geoip-cn | geoip-cn | 8101 | 8101 |
+| geoip-cn | geoip-cn | 8168 | 8168 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
-| geosite-geolocation-!cn | sagernet | 24028 | 24028 |
+| geosite-geolocation-!cn | sagernet | 24029 | 24029 |
 | geosite-geolocation-cn | sagernet | 9684 | 9684 |
 | geosite-github | sagernet | 64 | 64 |
 | geosite-google | sagernet | 941 | 941 |
@@ -2387,4 +2393,4 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-steam@cn | sagernet | 17 | 17 |
 | geosite-telegram | sagernet | 21 | 21 |
 | geosite-youtube | sagernet | 178 | 178 |
-| geosite-ai-!cn | sagernet | 230 | 230 |
+| geosite-ai-!cn | sagernet | 238 | 238 |
