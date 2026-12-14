@@ -11,6 +11,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 1, 2604:f20::/32
 1, 2607:6bc0::/32
 2, abtestvm-sg.bytedance.com
+2, agent.xfyun.cn
 2, agentclientprotocol.com
 2, ai.cloudflare.com
 2, ai.com
@@ -126,6 +127,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, comfyregistry.org
 2, commandcode.ai
 2, console.aws.a2z.com
+2, console.xfyun.cn
 2, context7.com
 2, continue.dev
 2, copilot-proxy.githubusercontent.com
@@ -259,6 +261,11 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, lovart.ai
 2, lpsnmedia.net
 2, lumalabs.ai
+2, maas-api.cn-huabei-1.xf-yun.com
+2, maas-coding-api.cn-huabei-1.xf-yun.com
+2, maas-token-api-lac.xf-yun.com
+2, maas-token-api.cn-huabei-1.xf-yun.com
+2, maas.xfyun.cn
 2, magnific.com
 2, makersuite.google.com
 2, manus.im
@@ -368,8 +375,12 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, sora.com
 2, sourcegraph.com
 2, spacexsi.com
+2, spark-api-open.xf-yun.com
+2, spark-api.xf-yun.com
+2, spark-openapi-n.cn-huabei-1.xf-yun.com
 2, spicywriter.com
 2, sso.amazonaws.com
+2, sso.xfyun.cn
 2, stability.ai
 2, starling.zijieapi.com
 2, static.cloudflareinsights.com
@@ -413,6 +424,8 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, x.ai
 2, xiaoaiassist.com
 2, xiaomimimo.com
+2, xingchen-api.xf-yun.com
+2, xinghuo.xfyun.cn
 2, xingyeai.com
 2, yiyan.baidu.com
 2, yoma.cn

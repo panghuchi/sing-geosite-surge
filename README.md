@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: aabf64c3d72a67dd52e102a02d33131140891f7ffca224e63e388fe1ecc880e6
+Source fingerprint: 4e793c3043614ef1a84a13f5a21a78f054e9fb56a07e610e62d2073198834d1b
 
 ## surge
 
@@ -124,9 +124,10 @@ qodercn-jb.oss-cn-hangzhou.aliyuncs.com
 
 ### geosite-ai-all — domain expansion
 
-73 exact domains mapped to suffixes:
+86 exact domains mapped to suffixes:
 
 ```text
+agent.xfyun.cn
 ai.developer.meta.com
 ai.youdao.com
 aicloud-fe.ydstatic.com
@@ -160,6 +161,7 @@ cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
 codewhisperer.us-east-1.amazonaws.com
 cognito-identity.us-east-1.amazonaws.com
+console.xfyun.cn
 copilot-proxy.githubusercontent.com
 copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
@@ -179,6 +181,11 @@ idetoolkits.amazonwebservices.com
 in.appcenter.ms
 llama.developer.meta.com
 location.microsoft.com
+maas-api.cn-huabei-1.xf-yun.com
+maas-coding-api.cn-huabei-1.xf-yun.com
+maas-token-api-lac.xf-yun.com
+maas-token-api.cn-huabei-1.xf-yun.com
+maas.xfyun.cn
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
 odc.officeapps.live.com
@@ -193,12 +200,18 @@ qianfan.baidubce.com
 qodercn-jb.oss-cn-hangzhou.aliyuncs.com
 self.events.data.microsoft.com
 servd-anthropic-website.b-cdn.net
+spark-api-open.xf-yun.com
+spark-api.xf-yun.com
+spark-openapi-n.cn-huabei-1.xf-yun.com
+sso.xfyun.cn
 static.cloudflareinsights.com
 storage.googleapis.com
 sydney.bing.com
 tokenplan.youdao.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
+xingchen-api.xf-yun.com
+xinghuo.xfyun.cn
 yiyan.baidu.com
 ```
 
@@ -309,9 +322,10 @@ yiyan.baidu.com
 
 ### geosite-ai-cn — domain expansion
 
-17 exact domains mapped to suffixes:
+30 exact domains mapped to suffixes:
 
 ```text
+agent.xfyun.cn
 ai.youdao.com
 aicloud-fe.ydstatic.com
 api.hunyuan.cloud.tencent.com
@@ -319,15 +333,27 @@ api.minimax.io
 api.minimaxi.com
 ark.cn-beijing.volces.com
 bailian.console.aliyun.com
+console.xfyun.cn
 dashscope.aliyuncs.com
 ernie.baidu.com
 hunyuan.tencentcloudapi.com
+maas-api.cn-huabei-1.xf-yun.com
+maas-coding-api.cn-huabei-1.xf-yun.com
+maas-token-api-lac.xf-yun.com
+maas-token-api.cn-huabei-1.xf-yun.com
+maas.xfyun.cn
 openapi.youdao.com
 qanything.ai
 qanything.youdao.com
 qianfan.baidubce.com
 qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+spark-api-open.xf-yun.com
+spark-api.xf-yun.com
+spark-openapi-n.cn-huabei-1.xf-yun.com
+sso.xfyun.cn
 tokenplan.youdao.com
+xingchen-api.xf-yun.com
+xinghuo.xfyun.cn
 yiyan.baidu.com
 ```
 
@@ -2351,12 +2377,12 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
 | geosite-ai-alibaba | vpsdance-ai | 11 | 11 |
-| geosite-ai-all | vpsdance-ai | 435 | 435 |
+| geosite-ai-all | vpsdance-ai | 448 | 448 |
 | geosite-ai-amazon | vpsdance-ai | 16 | 16 |
 | geosite-ai-anthropic | sagernet-anthropic | 21 | 21 |
 | geosite-ai-baidu | vpsdance-ai | 3 | 3 |
 | geosite-ai-bytedance | vpsdance-ai | 35 | 35 |
-| geosite-ai-cn | vpsdance-ai | 73 | 73 |
+| geosite-ai-cn | vpsdance-ai | 86 | 86 |
 | geosite-ai-cursor | vpsdance-ai | 8 | 8 |
 | geosite-ai-deepseek | vpsdance-ai | 2 | 2 |
 | geosite-ai-google | vpsdance-ai | 60 | 60 |

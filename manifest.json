@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "aabf64c3d72a67dd52e102a02d33131140891f7ffca224e63e388fe1ecc880e6",
+  "upstream_revision": "4e793c3043614ef1a84a13f5a21a78f054e9fb56a07e610e62d2073198834d1b",
   "decoder": "sing-box version 1.14.4",
   "complete": 44,
   "unsupported": 0,
@@ -114,7 +114,7 @@
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
-      "sha256": "eebe2743c40a65d3197f272c853bfd48cde5a4b86fb40f0d6c55ec3ad46b23cb",
+      "sha256": "61fbf109bab87f69b73d0afe40b40776945e51bbab8193e1fd794de344bb38e0",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -126,7 +126,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "9bb2fa2c1755f6c8d05577a2dd36890f0f6054f70ac0a092c4c880ac376f701e",
+      "sha256": "346e6ea9fe56ad1d72d5b1b9a91cd849fdfae705c09c4c2619e283d53e7fbf4d",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -164,7 +164,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "ed526dc2d6e1a131e8ffc97c1b73d7d6c0523eb435f17d7661d455659b5a222d",
+      "sha256": "dc80120c10d4f7d997ddcf92ec63b1d6fb87dc87240d3f19a468971aa2b3d553",
       "labels": {
         "adobe-firefly": {
           "provider": "adobe-firefly",
@@ -395,6 +395,11 @@
           "provider": "ideogram",
           "scope": "global",
           "name": "Ideogram"
+        },
+        "iflytek": {
+          "provider": "iflytek",
+          "scope": "cn",
+          "name": "iFLYTEK AI"
         },
         "inflection": {
           "provider": "inflection",
@@ -867,6 +872,10 @@
           "archive_member": "data/providers/ideogram.yaml",
           "sha256": "1b3e9de4b2afb1a8e14374904b6f7c0c781c228b6ae41c9e1993f59b23430cf4"
         },
+        "iflytek": {
+          "archive_member": "data/providers/iflytek.yaml",
+          "sha256": "4045fd889b89dd8f6a83cd7a1fbb2cd9bb98c5f86fbf02d54bc9a17b38617e0d"
+        },
         "inflection": {
           "archive_member": "data/providers/inflection.yaml",
           "sha256": "a3609937e8c0be6efefb9fd79da5acbcc0ac5da78737df708328f473a9d83a0b"
@@ -1149,6 +1158,7 @@
           "heygen",
           "huggingface",
           "ideogram",
+          "iflytek",
           "inflection",
           "jasper",
           "jetbrains-ai",
@@ -1212,6 +1222,7 @@
           "baidu-ai",
           "bytedance-ai-cn",
           "deepseek",
+          "iflytek",
           "minimax",
           "modelscope",
           "moonshot-ai",
@@ -1401,7 +1412,7 @@
     },
     "geosite-ai-all": {
       "status": "complete",
-      "rules": 435,
+      "rules": 448,
       "ruleset": "ruleset/geosite-ai-all.list",
       "script": "scripts/srs-regex-4755eea1712abbf7.js",
       "script_name": "srs-regex-4755eea1712abbf7",
@@ -1413,8 +1424,8 @@
         {
           "id": "vpsdance-ai",
           "category": "ai-all",
-          "entries": 435,
-          "added_entries": 435,
+          "entries": 448,
+          "added_entries": 448,
           "members": [
             "adobe-firefly",
             "alibaba-ai",
@@ -1462,6 +1473,7 @@
             "heygen",
             "huggingface",
             "ideogram",
+            "iflytek",
             "inflection",
             "jasper",
             "jetbrains-ai",
@@ -1604,20 +1616,21 @@
     },
     "geosite-ai-cn": {
       "status": "complete",
-      "rules": 73,
+      "rules": 86,
       "ruleset": "ruleset/geosite-ai-cn.list",
       "domainset": "domainset/geosite-ai-cn.txt",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-cn",
-          "entries": 73,
-          "added_entries": 73,
+          "entries": 86,
+          "added_entries": 86,
           "members": [
             "alibaba-ai",
             "baidu-ai",
             "bytedance-ai-cn",
             "deepseek",
+            "iflytek",
             "minimax",
             "modelscope",
             "moonshot-ai",
@@ -2379,7 +2392,7 @@
         },
         "geosite-ai-all": {
           "status": "complete",
-          "rules": 435,
+          "rules": 448,
           "ruleset": "ruleset/geosite-ai-all.list",
           "script": "scripts/srs-regex-4755eea1712abbf7.js",
           "script_name": "srs-regex-4755eea1712abbf7",
@@ -2391,8 +2404,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-all",
-              "entries": 435,
-              "added_entries": 435,
+              "entries": 448,
+              "added_entries": 448,
               "members": [
                 "adobe-firefly",
                 "alibaba-ai",
@@ -2440,6 +2453,7 @@
                 "heygen",
                 "huggingface",
                 "ideogram",
+                "iflytek",
                 "inflection",
                 "jasper",
                 "jetbrains-ai",
@@ -2582,20 +2596,21 @@
         },
         "geosite-ai-cn": {
           "status": "complete",
-          "rules": 73,
+          "rules": 86,
           "ruleset": "ruleset/geosite-ai-cn.list",
           "domainset": "domainset/geosite-ai-cn.txt",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-cn",
-              "entries": 73,
-              "added_entries": 73,
+              "entries": 86,
+              "added_entries": 86,
               "members": [
                 "alibaba-ai",
                 "baidu-ai",
                 "bytedance-ai-cn",
                 "deepseek",
+                "iflytek",
                 "minimax",
                 "modelscope",
                 "moonshot-ai",
@@ -3380,7 +3395,7 @@
         },
         "geosite-ai-all": {
           "status": "complete",
-          "rules": 427,
+          "rules": 440,
           "files": [
             "anywhere/geosite-ai-all.arrs"
           ],
@@ -3390,7 +3405,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 487,
+          "source_rules": 500,
           "skipped_rules": 27,
           "skipped": {
             "counts": {
@@ -3455,6 +3470,7 @@
           "redundant_rules_removed": 33,
           "transformations": {
             "exact_domain_to_suffix": [
+              "agent.xfyun.cn",
               "ai.developer.meta.com",
               "ai.youdao.com",
               "aicloud-fe.ydstatic.com",
@@ -3488,6 +3504,7 @@
               "cloudcode-pa.googleapis.com",
               "codewhisperer.us-east-1.amazonaws.com",
               "cognito-identity.us-east-1.amazonaws.com",
+              "console.xfyun.cn",
               "copilot-proxy.githubusercontent.com",
               "copilot-telemetry-service.githubusercontent.com",
               "copilot-telemetry.githubusercontent.com",
@@ -3507,6 +3524,11 @@
               "in.appcenter.ms",
               "llama.developer.meta.com",
               "location.microsoft.com",
+              "maas-api.cn-huabei-1.xf-yun.com",
+              "maas-coding-api.cn-huabei-1.xf-yun.com",
+              "maas-token-api-lac.xf-yun.com",
+              "maas-token-api.cn-huabei-1.xf-yun.com",
+              "maas.xfyun.cn",
               "notebooklm-pa.googleapis.com",
               "notebooklm.googleapis.com",
               "odc.officeapps.live.com",
@@ -3521,12 +3543,18 @@
               "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
               "self.events.data.microsoft.com",
               "servd-anthropic-website.b-cdn.net",
+              "spark-api-open.xf-yun.com",
+              "spark-api.xf-yun.com",
+              "spark-openapi-n.cn-huabei-1.xf-yun.com",
+              "sso.xfyun.cn",
               "static.cloudflareinsights.com",
               "storage.googleapis.com",
               "sydney.bing.com",
               "tokenplan.youdao.com",
               "webchannel-alkalimakersuite-pa.clients.google.com",
               "webchannel-alkalimakersuite-pa.clients6.google.com",
+              "xingchen-api.xf-yun.com",
+              "xinghuo.xfyun.cn",
               "yiyan.baidu.com"
             ]
           },
@@ -3561,8 +3589,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-all",
-              "entries": 435,
-              "added_entries": 249,
+              "entries": 448,
+              "added_entries": 262,
               "members": [
                 "adobe-firefly",
                 "alibaba-ai",
@@ -3610,6 +3638,7 @@
                 "heygen",
                 "huggingface",
                 "ideogram",
+                "iflytek",
                 "inflection",
                 "jasper",
                 "jetbrains-ai",
@@ -3883,7 +3912,7 @@
         },
         "geosite-ai-cn": {
           "status": "complete",
-          "rules": 73,
+          "rules": 86,
           "files": [
             "anywhere/geosite-ai-cn.arrs"
           ],
@@ -3893,7 +3922,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 73,
+          "source_rules": 86,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -3904,6 +3933,7 @@
           "redundant_rules_removed": 0,
           "transformations": {
             "exact_domain_to_suffix": [
+              "agent.xfyun.cn",
               "ai.youdao.com",
               "aicloud-fe.ydstatic.com",
               "api.hunyuan.cloud.tencent.com",
@@ -3911,15 +3941,27 @@
               "api.minimaxi.com",
               "ark.cn-beijing.volces.com",
               "bailian.console.aliyun.com",
+              "console.xfyun.cn",
               "dashscope.aliyuncs.com",
               "ernie.baidu.com",
               "hunyuan.tencentcloudapi.com",
+              "maas-api.cn-huabei-1.xf-yun.com",
+              "maas-coding-api.cn-huabei-1.xf-yun.com",
+              "maas-token-api-lac.xf-yun.com",
+              "maas-token-api.cn-huabei-1.xf-yun.com",
+              "maas.xfyun.cn",
               "openapi.youdao.com",
               "qanything.ai",
               "qanything.youdao.com",
               "qianfan.baidubce.com",
               "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
+              "spark-api-open.xf-yun.com",
+              "spark-api.xf-yun.com",
+              "spark-openapi-n.cn-huabei-1.xf-yun.com",
+              "sso.xfyun.cn",
               "tokenplan.youdao.com",
+              "xingchen-api.xf-yun.com",
+              "xinghuo.xfyun.cn",
               "yiyan.baidu.com"
             ]
           },
@@ -3927,13 +3969,14 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-cn",
-              "entries": 73,
-              "added_entries": 73,
+              "entries": 86,
+              "added_entries": 86,
               "members": [
                 "alibaba-ai",
                 "baidu-ai",
                 "bytedance-ai-cn",
                 "deepseek",
+                "iflytek",
                 "minimax",
                 "modelscope",
                 "moonshot-ai",
@@ -5430,14 +5473,14 @@
             {
               "id": "loyalsoldier",
               "category": "cn",
-              "entries": 108653,
-              "added_entries": 102012
+              "entries": 108615,
+              "added_entries": 101974
             },
             {
               "id": "metacubex",
               "category": "cn",
               "entries": 110177,
-              "added_entries": 4158
+              "added_entries": 4196
             }
           ],
           "source_mode": "merge",
