@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: 4e793c3043614ef1a84a13f5a21a78f054e9fb56a07e610e62d2073198834d1b
+Source fingerprint: 0d3e13645a3a466469286ee821eb501cc49da0c899d3ce63657db0c8c5906ef9
 
 ## surge
 
@@ -2377,7 +2377,7 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
 | geosite-ai-alibaba | vpsdance-ai | 11 | 11 |
-| geosite-ai-all | vpsdance-ai | 448 | 448 |
+| geosite-ai-all | vpsdance-ai | 449 | 449 |
 | geosite-ai-amazon | vpsdance-ai | 16 | 16 |
 | geosite-ai-anthropic | sagernet-anthropic | 21 | 21 |
 | geosite-ai-baidu | vpsdance-ai | 3 | 3 |
@@ -2385,7 +2385,7 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-ai-cn | vpsdance-ai | 86 | 86 |
 | geosite-ai-cursor | vpsdance-ai | 8 | 8 |
 | geosite-ai-deepseek | vpsdance-ai | 2 | 2 |
-| geosite-ai-google | vpsdance-ai | 60 | 60 |
+| geosite-ai-google | vpsdance-ai | 61 | 61 |
 | geosite-ai-meta | vpsdance-ai | 13 | 13 |
 | geosite-ai-microsoft | vpsdance-ai | 36 | 36 |
 | geosite-ai-midjourney | vpsdance-ai | 1 | 1 |
@@ -2404,10 +2404,10 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-disney | sagernet | 223 | 223 |
 | geoip-cn | geoip-cn | 8168 | 8168 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
-| geosite-geolocation-!cn | sagernet | 24029 | 24029 |
+| geosite-geolocation-!cn | sagernet | 24033 | 24033 |
 | geosite-geolocation-cn | sagernet | 9684 | 9684 |
 | geosite-github | sagernet | 64 | 64 |
-| geosite-google | sagernet | 941 | 941 |
+| geosite-google | sagernet | 942 | 942 |
 | geosite-hbo | sagernet | 65 | 65 |
 | geosite-microsoft | sagernet | 713 | 713 |
 | geosite-microsoft@cn | sagernet | 189 | 189 |
@@ -2419,4 +2419,4 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-steam@cn | sagernet | 17 | 17 |
 | geosite-telegram | sagernet | 21 | 21 |
 | geosite-youtube | sagernet | 178 | 178 |
-| geosite-ai-!cn | sagernet | 238 | 238 |
+| geosite-ai-!cn | sagernet | 239 | 239 |

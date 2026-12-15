@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "4e793c3043614ef1a84a13f5a21a78f054e9fb56a07e610e62d2073198834d1b",
+  "upstream_revision": "0d3e13645a3a466469286ee821eb501cc49da0c899d3ce63657db0c8c5906ef9",
   "decoder": "sing-box version 1.14.4",
   "complete": 44,
   "unsupported": 0,
@@ -19,11 +19,11 @@
         },
         "category-ai-!cn": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ai-%21cn.srs",
-          "sha256": "9523503ebd0c4432640292ad1b6f9aa1da6c576349f335378ed3394b4eaf0c23"
+          "sha256": "fc5d4f484914b9f7712762bfdcd6a6fffc97b555bea49de3b49e7c8983e1732a"
         },
         "cn": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs",
-          "sha256": "6ae982e6ba194cd03d0b8056fceb1751e2724f95114050c83e0054767bbe54c8"
+          "sha256": "7e8af1a752b147a7783b4cc9d9f0b08eaa612d7ded51dbd69d6ded9d9d2e28c9"
         },
         "disney": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-disney.srs",
@@ -31,11 +31,11 @@
         },
         "geolocation-!cn": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-%21cn.srs",
-          "sha256": "85b9ea5e4f382d5d702c6f01bbef99533a1ad06410e13a4430995c0dd038aa36"
+          "sha256": "33c0a18e23080a79a267940b5d50817ce9a4653edf13fd7cb13b1212b8910b2e"
         },
         "geolocation-cn": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-          "sha256": "930149bd1d1c596ac308dd5e3eae5fec74a334f605b2f6f5c90781ac11b83b11"
+          "sha256": "f231f83ade83035dede1002c3896ef48ca015b47ecb6ae4807664cd93b7808c9"
         },
         "github": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs",
@@ -43,7 +43,7 @@
         },
         "google": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs",
-          "sha256": "67de78f83e73f406b7afa9c043797954d0e3c00b906a05d86b406a35f38a72d7"
+          "sha256": "9e2bf0ecc4b259a7d284b78ae1e51e105e396ecb09a164d4bf10ad5ce4e63252"
         },
         "hbo": {
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-hbo.srs",
@@ -114,7 +114,7 @@
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
-      "sha256": "61fbf109bab87f69b73d0afe40b40776945e51bbab8193e1fd794de344bb38e0",
+      "sha256": "338ee3a952623c7e8d62e59ee1076bb43f645a124fac749a8e0e66d8687ba196",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -126,7 +126,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "346e6ea9fe56ad1d72d5b1b9a91cd849fdfae705c09c4c2619e283d53e7fbf4d",
+      "sha256": "39938593b6cbc7b143daf4ab057a3576fe01a77f0d7b140def3f9f96e182b1b2",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -164,7 +164,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "dc80120c10d4f7d997ddcf92ec63b1d6fb87dc87240d3f19a468971aa2b3d553",
+      "sha256": "116e00baa2119fe5cd8dbe3113300e574e16d66c334b25bc2cbcd4554a0279d4",
       "labels": {
         "adobe-firefly": {
           "provider": "adobe-firefly",
@@ -842,7 +842,7 @@
         },
         "google-ai": {
           "archive_member": "data/providers/google-ai.yaml",
-          "sha256": "8ec2b8ca97860caa91d6545f27c23fcd3779df042bb0b522c06ad970fd77673b"
+          "sha256": "1ceb0ebaa12a792cf94c2e41865d8f38052250b6bc1a53e6962d70fecd8b712e"
         },
         "grammarly": {
           "archive_member": "data/providers/grammarly.yaml",
@@ -1412,7 +1412,7 @@
     },
     "geosite-ai-all": {
       "status": "complete",
-      "rules": 448,
+      "rules": 449,
       "ruleset": "ruleset/geosite-ai-all.list",
       "script": "scripts/srs-regex-4755eea1712abbf7.js",
       "script_name": "srs-regex-4755eea1712abbf7",
@@ -1424,8 +1424,8 @@
         {
           "id": "vpsdance-ai",
           "category": "ai-all",
-          "entries": 448,
-          "added_entries": 448,
+          "entries": 449,
+          "added_entries": 449,
           "members": [
             "adobe-firefly",
             "alibaba-ai",
@@ -1687,14 +1687,14 @@
     },
     "geosite-ai-google": {
       "status": "complete",
-      "rules": 60,
+      "rules": 61,
       "ruleset": "ruleset/geosite-ai-google.list",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-google",
-          "entries": 60,
-          "added_entries": 60,
+          "entries": 61,
+          "added_entries": 61,
           "members": [
             "google-ai"
           ]
@@ -1989,7 +1989,7 @@
           "entries": 9685,
           "added_entries": 9685,
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs",
-          "sha256": "6ae982e6ba194cd03d0b8056fceb1751e2724f95114050c83e0054767bbe54c8"
+          "sha256": "7e8af1a752b147a7783b4cc9d9f0b08eaa612d7ded51dbd69d6ded9d9d2e28c9"
         }
       ],
       "source_mode": "first",
@@ -2048,7 +2048,7 @@
     },
     "geosite-geolocation-!cn": {
       "status": "complete",
-      "rules": 24438,
+      "rules": 24442,
       "ruleset": "ruleset/geosite-geolocation-!cn.list",
       "script": "scripts/srs-regex-e8071294e76010b8.js",
       "script_name": "srs-regex-e8071294e76010b8",
@@ -2067,10 +2067,10 @@
         {
           "id": "sagernet",
           "category": "geolocation-!cn",
-          "entries": 24029,
-          "added_entries": 24029,
+          "entries": 24033,
+          "added_entries": 24033,
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-%21cn.srs",
-          "sha256": "85b9ea5e4f382d5d702c6f01bbef99533a1ad06410e13a4430995c0dd038aa36"
+          "sha256": "33c0a18e23080a79a267940b5d50817ce9a4653edf13fd7cb13b1212b8910b2e"
         }
       ],
       "source_mode": "first",
@@ -2096,7 +2096,7 @@
           "entries": 9684,
           "added_entries": 9684,
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-          "sha256": "930149bd1d1c596ac308dd5e3eae5fec74a334f605b2f6f5c90781ac11b83b11"
+          "sha256": "f231f83ade83035dede1002c3896ef48ca015b47ecb6ae4807664cd93b7808c9"
         }
       ],
       "source_mode": "first",
@@ -2122,7 +2122,7 @@
     },
     "geosite-google": {
       "status": "complete",
-      "rules": 940,
+      "rules": 941,
       "ruleset": "ruleset/geosite-google.list",
       "script": "scripts/srs-regex-c655c4ba98a68fbf.js",
       "script_name": "srs-regex-c655c4ba98a68fbf",
@@ -2135,10 +2135,10 @@
         {
           "id": "sagernet",
           "category": "google",
-          "entries": 941,
-          "added_entries": 941,
+          "entries": 942,
+          "added_entries": 942,
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs",
-          "sha256": "67de78f83e73f406b7afa9c043797954d0e3c00b906a05d86b406a35f38a72d7"
+          "sha256": "9e2bf0ecc4b259a7d284b78ae1e51e105e396ecb09a164d4bf10ad5ce4e63252"
         }
       ],
       "source_mode": "first",
@@ -2340,7 +2340,7 @@
     },
     "geosite-ai-!cn": {
       "status": "complete",
-      "rules": 238,
+      "rules": 239,
       "ruleset": "ruleset/geosite-ai-!cn.list",
       "script": "scripts/srs-regex-5c16223b7bda31c8.js",
       "script_name": "srs-regex-5c16223b7bda31c8",
@@ -2352,10 +2352,10 @@
         {
           "id": "sagernet",
           "category": "category-ai-!cn",
-          "entries": 238,
-          "added_entries": 238,
+          "entries": 239,
+          "added_entries": 239,
           "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ai-%21cn.srs",
-          "sha256": "9523503ebd0c4432640292ad1b6f9aa1da6c576349f335378ed3394b4eaf0c23"
+          "sha256": "fc5d4f484914b9f7712762bfdcd6a6fffc97b555bea49de3b49e7c8983e1732a"
         }
       ],
       "source_mode": "first",
@@ -2392,7 +2392,7 @@
         },
         "geosite-ai-all": {
           "status": "complete",
-          "rules": 448,
+          "rules": 449,
           "ruleset": "ruleset/geosite-ai-all.list",
           "script": "scripts/srs-regex-4755eea1712abbf7.js",
           "script_name": "srs-regex-4755eea1712abbf7",
@@ -2404,8 +2404,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-all",
-              "entries": 448,
-              "added_entries": 448,
+              "entries": 449,
+              "added_entries": 449,
               "members": [
                 "adobe-firefly",
                 "alibaba-ai",
@@ -2667,14 +2667,14 @@
         },
         "geosite-ai-google": {
           "status": "complete",
-          "rules": 60,
+          "rules": 61,
           "ruleset": "ruleset/geosite-ai-google.list",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-google",
-              "entries": 60,
-              "added_entries": 60,
+              "entries": 61,
+              "added_entries": 61,
               "members": [
                 "google-ai"
               ]
@@ -2969,7 +2969,7 @@
               "entries": 9685,
               "added_entries": 9685,
               "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs",
-              "sha256": "6ae982e6ba194cd03d0b8056fceb1751e2724f95114050c83e0054767bbe54c8"
+              "sha256": "7e8af1a752b147a7783b4cc9d9f0b08eaa612d7ded51dbd69d6ded9d9d2e28c9"
             }
           ],
           "source_mode": "first",
@@ -3028,7 +3028,7 @@
         },
         "geosite-geolocation-!cn": {
           "status": "complete",
-          "rules": 24438,
+          "rules": 24442,
           "ruleset": "ruleset/geosite-geolocation-!cn.list",
           "script": "scripts/srs-regex-e8071294e76010b8.js",
           "script_name": "srs-regex-e8071294e76010b8",
@@ -3047,10 +3047,10 @@
             {
               "id": "sagernet",
               "category": "geolocation-!cn",
-              "entries": 24029,
-              "added_entries": 24029,
+              "entries": 24033,
+              "added_entries": 24033,
               "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-%21cn.srs",
-              "sha256": "85b9ea5e4f382d5d702c6f01bbef99533a1ad06410e13a4430995c0dd038aa36"
+              "sha256": "33c0a18e23080a79a267940b5d50817ce9a4653edf13fd7cb13b1212b8910b2e"
             }
           ],
           "source_mode": "first",
@@ -3076,7 +3076,7 @@
               "entries": 9684,
               "added_entries": 9684,
               "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-              "sha256": "930149bd1d1c596ac308dd5e3eae5fec74a334f605b2f6f5c90781ac11b83b11"
+              "sha256": "f231f83ade83035dede1002c3896ef48ca015b47ecb6ae4807664cd93b7808c9"
             }
           ],
           "source_mode": "first",
@@ -3102,7 +3102,7 @@
         },
         "geosite-google": {
           "status": "complete",
-          "rules": 940,
+          "rules": 941,
           "ruleset": "ruleset/geosite-google.list",
           "script": "scripts/srs-regex-c655c4ba98a68fbf.js",
           "script_name": "srs-regex-c655c4ba98a68fbf",
@@ -3115,10 +3115,10 @@
             {
               "id": "sagernet",
               "category": "google",
-              "entries": 941,
-              "added_entries": 941,
+              "entries": 942,
+              "added_entries": 942,
               "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs",
-              "sha256": "67de78f83e73f406b7afa9c043797954d0e3c00b906a05d86b406a35f38a72d7"
+              "sha256": "9e2bf0ecc4b259a7d284b78ae1e51e105e396ecb09a164d4bf10ad5ce4e63252"
             }
           ],
           "source_mode": "first",
@@ -3320,7 +3320,7 @@
         },
         "geosite-ai-!cn": {
           "status": "complete",
-          "rules": 238,
+          "rules": 239,
           "ruleset": "ruleset/geosite-ai-!cn.list",
           "script": "scripts/srs-regex-5c16223b7bda31c8.js",
           "script_name": "srs-regex-5c16223b7bda31c8",
@@ -3332,10 +3332,10 @@
             {
               "id": "sagernet",
               "category": "category-ai-!cn",
-              "entries": 238,
-              "added_entries": 238,
+              "entries": 239,
+              "added_entries": 239,
               "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ai-%21cn.srs",
-              "sha256": "9523503ebd0c4432640292ad1b6f9aa1da6c576349f335378ed3394b4eaf0c23"
+              "sha256": "fc5d4f484914b9f7712762bfdcd6a6fffc97b555bea49de3b49e7c8983e1732a"
             }
           ],
           "source_mode": "first",
@@ -3395,7 +3395,7 @@
         },
         "geosite-ai-all": {
           "status": "complete",
-          "rules": 440,
+          "rules": 442,
           "files": [
             "anywhere/geosite-ai-all.arrs"
           ],
@@ -3405,7 +3405,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 500,
+          "source_rules": 502,
           "skipped_rules": 27,
           "skipped": {
             "counts": {
@@ -3562,8 +3562,8 @@
             {
               "id": "sagernet",
               "category": "ai-all",
-              "entries": 238,
-              "added_entries": 238,
+              "entries": 239,
+              "added_entries": 239,
               "members": [
                 "category-ai-!cn"
               ]
@@ -3571,7 +3571,7 @@
             {
               "id": "loyalsoldier",
               "category": "ai-all",
-              "entries": 238,
+              "entries": 239,
               "added_entries": 0,
               "members": [
                 "category-ai-!cn"
@@ -3580,8 +3580,8 @@
             {
               "id": "metacubex",
               "category": "ai-all",
-              "entries": 238,
-              "added_entries": 0,
+              "entries": 240,
+              "added_entries": 1,
               "members": [
                 "category-ai-!cn"
               ]
@@ -3589,7 +3589,7 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-all",
-              "entries": 448,
+              "entries": 449,
               "added_entries": 262,
               "members": [
                 "adobe-firefly",
@@ -4086,7 +4086,7 @@
         },
         "geosite-ai-google": {
           "status": "complete",
-          "rules": 57,
+          "rules": 58,
           "files": [
             "anywhere/geosite-ai-google.arrs"
           ],
@@ -4096,7 +4096,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 60,
+          "source_rules": 61,
           "skipped_rules": 3,
           "skipped": {
             "counts": {
@@ -4148,8 +4148,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-google",
-              "entries": 60,
-              "added_entries": 60,
+              "entries": 61,
+              "added_entries": 61,
               "members": [
                 "google-ai"
               ]
@@ -5468,7 +5468,7 @@
               "entries": 9685,
               "added_entries": 9685,
               "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs",
-              "sha256": "6ae982e6ba194cd03d0b8056fceb1751e2724f95114050c83e0054767bbe54c8"
+              "sha256": "7e8af1a752b147a7783b4cc9d9f0b08eaa612d7ded51dbd69d6ded9d9d2e28c9"
             },
             {
               "id": "loyalsoldier",
@@ -5626,7 +5626,7 @@
         },
         "geosite-geolocation-!cn": {
           "status": "complete",
-          "rules": 26693,
+          "rules": 26696,
           "files": [
             "anywhere/geosite-geolocation-!cn.arrs"
           ],
@@ -5636,7 +5636,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 27850,
+          "source_rules": 27853,
           "skipped_rules": 151,
           "skipped": {
             "counts": {
@@ -5919,21 +5919,21 @@
             {
               "id": "sagernet",
               "category": "geolocation-!cn",
-              "entries": 24029,
-              "added_entries": 24029,
+              "entries": 24033,
+              "added_entries": 24033,
               "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-%21cn.srs",
-              "sha256": "85b9ea5e4f382d5d702c6f01bbef99533a1ad06410e13a4430995c0dd038aa36"
+              "sha256": "33c0a18e23080a79a267940b5d50817ce9a4653edf13fd7cb13b1212b8910b2e"
             },
             {
               "id": "loyalsoldier",
               "category": "geolocation-!cn",
-              "entries": 27462,
-              "added_entries": 3818
+              "entries": 27465,
+              "added_entries": 3817
             },
             {
               "id": "metacubex",
               "category": "geolocation-!cn",
-              "entries": 27419,
+              "entries": 27422,
               "added_entries": 3
             }
           ],
@@ -6551,7 +6551,7 @@
               "entries": 9684,
               "added_entries": 9684,
               "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-              "sha256": "930149bd1d1c596ac308dd5e3eae5fec74a334f605b2f6f5c90781ac11b83b11"
+              "sha256": "f231f83ade83035dede1002c3896ef48ca015b47ecb6ae4807664cd93b7808c9"
             },
             {
               "id": "loyalsoldier",
@@ -6562,7 +6562,7 @@
             {
               "id": "metacubex",
               "category": "geolocation-cn",
-              "entries": 5576,
+              "entries": 5574,
               "added_entries": 0
             }
           ],
@@ -6650,7 +6650,7 @@
         },
         "geosite-google": {
           "status": "complete",
-          "rules": 846,
+          "rules": 849,
           "files": [
             "anywhere/geosite-google.arrs"
           ],
@@ -6660,7 +6660,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 1101,
+          "source_rules": 1104,
           "skipped_rules": 2,
           "skipped": {
             "counts": {
@@ -6708,22 +6708,22 @@
             {
               "id": "sagernet",
               "category": "google",
-              "entries": 941,
-              "added_entries": 941,
+              "entries": 942,
+              "added_entries": 942,
               "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs",
-              "sha256": "67de78f83e73f406b7afa9c043797954d0e3c00b906a05d86b406a35f38a72d7"
+              "sha256": "9e2bf0ecc4b259a7d284b78ae1e51e105e396ecb09a164d4bf10ad5ce4e63252"
             },
             {
               "id": "loyalsoldier",
               "category": "google",
-              "entries": 1087,
+              "entries": 1088,
               "added_entries": 160
             },
             {
               "id": "metacubex",
               "category": "google",
-              "entries": 1087,
-              "added_entries": 0
+              "entries": 1090,
+              "added_entries": 2
             }
           ],
           "source_mode": "merge",
@@ -7331,7 +7331,7 @@
         },
         "geosite-youtube": {
           "status": "complete",
-          "rules": 177,
+          "rules": 178,
           "files": [
             "anywhere/geosite-youtube.arrs"
           ],
@@ -7341,7 +7341,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 179,
+          "source_rules": 180,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -7373,8 +7373,8 @@
             {
               "id": "metacubex",
               "category": "youtube",
-              "entries": 178,
-              "added_entries": 0
+              "entries": 179,
+              "added_entries": 1
             }
           ],
           "source_mode": "merge",
@@ -7382,7 +7382,7 @@
         },
         "geosite-ai-!cn": {
           "status": "complete",
-          "rules": 359,
+          "rules": 361,
           "files": [
             "anywhere/geosite-ai-!cn.arrs"
           ],
@@ -7392,7 +7392,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 417,
+          "source_rules": 419,
           "skipped_rules": 27,
           "skipped": {
             "counts": {
@@ -7520,27 +7520,27 @@
             {
               "id": "sagernet",
               "category": "category-ai-!cn",
-              "entries": 238,
-              "added_entries": 238,
+              "entries": 239,
+              "added_entries": 239,
               "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ai-%21cn.srs",
-              "sha256": "9523503ebd0c4432640292ad1b6f9aa1da6c576349f335378ed3394b4eaf0c23"
+              "sha256": "fc5d4f484914b9f7712762bfdcd6a6fffc97b555bea49de3b49e7c8983e1732a"
             },
             {
               "id": "loyalsoldier",
               "category": "category-ai-!cn",
-              "entries": 238,
+              "entries": 239,
               "added_entries": 0
             },
             {
               "id": "metacubex",
               "category": "category-ai-!cn",
-              "entries": 238,
-              "added_entries": 0
+              "entries": 240,
+              "added_entries": 1
             },
             {
               "id": "vpsdance-ai",
               "category": "category-ai-!cn",
-              "entries": 362,
+              "entries": 363,
               "added_entries": 179,
               "members": [
                 "adobe-firefly",
