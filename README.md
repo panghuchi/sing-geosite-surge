@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: 0d3e13645a3a466469286ee821eb501cc49da0c899d3ce63657db0c8c5906ef9
+Source fingerprint: 0b480c9bb07c7abcfefcf28e7ec8b1b69c7d7609add5c8924de2977a5ab80b4e
 
 ## surge
 
@@ -91,7 +91,7 @@ Exact domains are mapped to suffixes (including subdomains). Unsupported conditi
 | geosite-ai-zhipu | [anywhere/geosite-ai-zhipu.arrs](anywhere/geosite-ai-zhipu.arrs) | complete | vpsdance-ai (default) |
 | geosite-apple | [anywhere/geosite-apple.arrs](anywhere/geosite-apple.arrs) | complete | sagernet, loyalsoldier, metacubex (default) |
 | geosite-apple@cn | [anywhere/geosite-apple@cn.arrs](anywhere/geosite-apple@cn.arrs) | complete | sagernet, loyalsoldier, metacubex (default) |
-| geosite-cn | [anywhere/geosite-cn_01.arrs](anywhere/geosite-cn_01.arrs), [anywhere/geosite-cn_02.arrs](anywhere/geosite-cn_02.arrs) | partial coverage (skipped 9) | sagernet, loyalsoldier, metacubex (default) |
+| geosite-cn | [anywhere/geosite-cn_01.arrs](anywhere/geosite-cn_01.arrs), [anywhere/geosite-cn_02.arrs](anywhere/geosite-cn_02.arrs) | partial coverage (skipped 8) | sagernet, loyalsoldier, metacubex (default) |
 | geosite-disney | [anywhere/geosite-disney.arrs](anywhere/geosite-disney.arrs) | partial coverage (skipped 1) | sagernet, loyalsoldier, metacubex (default) |
 | geoip-cn | [anywhere/geoip-cn.arrs](anywhere/geoip-cn.arrs) | complete | geoip-cn (default) |
 | geoip-telegram | [anywhere/geoip-telegram.arrs](anywhere/geoip-telegram.arrs) | complete | geoip-telegram (default) |
@@ -1159,14 +1159,13 @@ xtratime.qcomgeo2.com
 
 ### geosite-cn — skipped conditions
 
-Partial coverage: 9 unsupported conditions omitted.
+Partial coverage: 8 unsupported conditions omitted.
 
-#### domain_regex (9)
+#### domain_regex (8)
 
 ```text
 .+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
 .+\.awsdns-cn-[0-9][a-e0-9]\.cn$
-^(.+\.)*zh\.okaapps\.com$
 ^.+-mihayo\.akamaized\.net$
 ^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
 ^epicgames-download\d-\d+\.file\.myqcloud\.com$
@@ -2400,14 +2399,14 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-ai-zhipu | vpsdance-ai | 5 | 5 |
 | geosite-apple | sagernet | 1665 | 1665 |
 | geosite-apple@cn | sagernet | 302 | 302 |
-| geosite-cn | sagernet | 9685 | 9685 |
+| geosite-cn | sagernet | 9684 | 9684 |
 | geosite-disney | sagernet | 223 | 223 |
 | geoip-cn | geoip-cn | 8168 | 8168 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
-| geosite-geolocation-!cn | sagernet | 24033 | 24033 |
-| geosite-geolocation-cn | sagernet | 9684 | 9684 |
+| geosite-geolocation-!cn | sagernet | 24041 | 24041 |
+| geosite-geolocation-cn | sagernet | 9683 | 9683 |
 | geosite-github | sagernet | 64 | 64 |
-| geosite-google | sagernet | 942 | 942 |
+| geosite-google | sagernet | 944 | 944 |
 | geosite-hbo | sagernet | 65 | 65 |
 | geosite-microsoft | sagernet | 713 | 713 |
 | geosite-microsoft@cn | sagernet | 189 | 189 |
@@ -2418,5 +2417,5 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-steam | sagernet | 61 | 61 |
 | geosite-steam@cn | sagernet | 17 | 17 |
 | geosite-telegram | sagernet | 21 | 21 |
-| geosite-youtube | sagernet | 178 | 178 |
-| geosite-ai-!cn | sagernet | 239 | 239 |
+| geosite-youtube | sagernet | 179 | 179 |
+| geosite-ai-!cn | sagernet | 240 | 240 |
