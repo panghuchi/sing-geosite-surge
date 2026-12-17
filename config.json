@@ -72,6 +72,28 @@
       "notice_paths": [
         "LICENSE"
       ]
+    },
+    {
+      "id": "cn-additional-mrs",
+      "format": "mihomo-domain-mrs",
+      "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.mrs",
+      "targets": {
+        "direct-extra": "direct-extra"
+      },
+      "outputs": [
+        "surge"
+      ]
+    },
+    {
+      "id": "wwqgtxx-direct-mrs",
+      "format": "mihomo-domain-mrs",
+      "url": "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/direct.mrs",
+      "targets": {
+        "direct-extra": "direct-extra"
+      },
+      "outputs": [
+        "surge"
+      ]
     }
   ],
   "aggregations": [
@@ -389,7 +411,13 @@
         "geosite-ai-cn": [
           "vpsdance-ai"
         ]
-      }
+      },
+      "source_modes": {
+        "direct-extra": "merge"
+      },
+      "compact_domain_targets": [
+        "direct-extra"
+      ]
     },
     "anywhere": {
       "mode": "domain-suffix",
@@ -623,5 +651,8 @@
       "anywhere-china/NOTICE.txt": "assets/icons/ANYWHERE-CHINA-NOTICE.txt",
       "anywhere-gfw/NOTICE.txt": "assets/icons/ANYWHERE-GFW-NOTICE.txt"
     }
+  },
+  "output_paths": {
+    "direct-extra": "direct-extra"
   }
 }

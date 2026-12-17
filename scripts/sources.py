@@ -11,6 +11,7 @@ from urllib.parse import urlparse, quote
 from urllib.request import urlopen
 from urllib.error import HTTPError
 from geosite_dat import extract
+from mrs import load_mrs
 from provider_yaml import load_provider_archive
 from rule_list import load as load_rule_list
 
@@ -65,7 +66,7 @@ def load_srs(config, categories, fetch, binary):
 
 
 # New formats register a reader here. Readers only need to produce the same IR.
-ADAPTERS = {'classical-rule-list': load_rule_list, 'v2ray-geosite': load_dat, 'sing-box-srs': load_srs, 'provider-yaml-archive': load_provider_archive}
+ADAPTERS = {'mihomo-domain-mrs': load_mrs, 'classical-rule-list': load_rule_list, 'v2ray-geosite': load_dat, 'sing-box-srs': load_srs, 'provider-yaml-archive': load_provider_archive}
 
 
 def category_name(name):

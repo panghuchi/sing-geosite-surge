@@ -1,6 +1,10 @@
 """Client source routing, independent of formats, category names and exporters."""
 
 
+def source_mode(options, tag):
+    return options.get('source_modes', {}).get(tag, options.get('source_mode', 'merge'))
+
+
 def validate(sources, outputs, tags):
     ids = {source['id'] for source in sources}
     for source in sources:
@@ -11,6 +15,10 @@ def validate(sources, outputs, tags):
     for client, options in outputs.items():
         if options.get('source_mode', 'merge') not in ('merge', 'first'):
             raise ValueError('source_mode must be merge or first')
+        modes = options.get('source_modes', {})
+        if not isinstance(modes, dict) or any(tag not in tags or mode not in ('first', 'merge')
+                                              for tag, mode in modes.items()):
+            raise ValueError('invalid per-target source_modes')
         overrides = options.get('source_overrides', {})
         if not isinstance(overrides, dict):
             raise ValueError('source_overrides must be a mapping')
@@ -30,7 +38,7 @@ def select(sources, client, options, tag, target):
         if provided != set(selected):
             raise ValueError('override source unavailable for ' + client + '/' + tag)
     candidates = [s for s in candidates if target in s['category_map']]
-    if options.get('source_mode', 'merge') == 'first':
+    if source_mode(options, tag) == 'first':
         # Missing optional categories must not shadow a later available document.
         return next(([s] for s in candidates if target in s['documents']), [])
     return candidates

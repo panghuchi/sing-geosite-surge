@@ -12,7 +12,7 @@ import tempfile
 from sources import load_sources
 from merging import merge_category
 from aggregation import project_sources
-from source_selection import select as select_sources, validate as validate_selection
+from source_selection import select as select_sources, source_mode, validate as validate_selection
 from presentation import prepare as prepare_presentation, for_target
 
 
@@ -95,7 +95,7 @@ def build(loaded_sources, output, binary='sing-box', workers=4, strict=True, ali
                     if hasattr(error, 'details'):
                         entry['issues'] = error.details
                 entry['contributions'] = contributions
-                entry['source_mode'] = options.get('source_mode', 'merge')
+                entry['source_mode'] = source_mode(options, tag)
                 entry['source_selection'] = 'override' if tag in options.get('source_overrides', {}) else 'default'
                 entry.update({k:plan[k] for k in ('alias_of','replaces') if k in plan})
                 entries[tag] = entry

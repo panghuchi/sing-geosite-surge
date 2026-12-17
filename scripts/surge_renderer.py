@@ -108,6 +108,25 @@ def convert(document, regex_handler=None):
 
 
 
+def compact_domains(lines):
+    suffixes = {line.partition(',')[2] for line in lines if line.startswith('DOMAIN-SUFFIX,')}
+
+    def covered(name):
+        while '.' in name:
+            name = name.split('.', 1)[1]
+            if name in suffixes:
+                return True
+        return False
+
+    for line in lines:
+        kind, _, name = line.partition(',')
+        if kind == 'DOMAIN' and (name in suffixes or covered(name)):
+            continue
+        if kind == 'DOMAIN-SUFFIX' and covered(name):
+            continue
+        yield line
+
+
 def render(document, tag, stem, identity, options):
     patterns = []
     script_name = 'srs-regex-' + hashlib.sha256(identity.encode()).hexdigest()[:16]
@@ -119,6 +138,11 @@ def render(document, tag, stem, identity, options):
         patterns.append(pattern)
         return script_name
     lines, domains = convert(document, handle_regex)
+    if tag in options.get('compact_domain_targets', []):
+        lines = list(compact_domains(lines))
+        if domains is not None:
+            domains = sorted(line.partition(',')[2] if line.startswith('DOMAIN,')
+                             else '.' + line.partition(',')[2] for line in lines)
     rulepath = 'ruleset/' + stem + '.list'
     artifacts = {rulepath: '\n'.join(lines) + '\n'}
     entry = {'status':'complete', 'rules':len(lines), 'ruleset':rulepath}

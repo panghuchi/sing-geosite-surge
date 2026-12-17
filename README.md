@@ -19,6 +19,12 @@ RULE-SET,https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules/ru
 
 部分正则转为 `DOMAIN-WILDCARD`，其余通过兼容性检查后生成规则脚本。报告标有 SCRIPT 或 manifest 含 `requires_module` 的分类，须安装并启用 [Regex Support 模块](https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules/regex-support.sgmodule)，同时启用 Surge 脚本。新增脚本分类后同步更新模块。模块只注册脚本，不添加路由策略、DNS 或 MITM 设置；脚本不联网、不查询 DNS，远程脚本每日检查更新。IP 规则带 `no-resolve`。
 
+Surge 专用的 [direct-extra.list](https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules/ruleset/direct-extra.list) 每天从配置中的 CN Additional 和 wwqgtxx Direct 两份 MRS 域名集重新生成。精确域名与后缀保留各自的匹配语义，重复和已覆盖的条目会去除。可将以下规则放在明确走代理的规则之后、`FINAL` 之前。
+
+```ini
+RULE-SET,https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules/ruleset/direct-extra.list,DIRECT,extended-matching
+```
+
 ### Anywhere Proxy
 
 在客户端导入已生成文件的 Raw URL，再指定策略，例如：
@@ -138,7 +144,7 @@ AI 目录源使用 `members_glob: "data/providers/*.yaml"` 选择成员，`notic
 }
 ```
 
-`source_mode: first` 按全局源配置顺序取该分类第一个有文档的来源，不与后续源合并；`source_mode: merge`（默认）合并所有适用来源。当前 Surge 使用 `first`，Anywhere 使用 `merge`。这里指跨源选择，同一源内的配置聚合和去重仍正常执行。
+`source_mode: first` 按全局源配置顺序取该分类第一个有文档的来源，不与后续源合并；`source_mode: merge`（默认）合并所有适用来源。Surge 默认使用 `first`，通过 `source_modes` 为 `direct-extra` 单独启用 `merge`。Anywhere 使用 `merge`，而两个 MRS 源通过 `outputs` 限定为 Surge。这里指跨源选择，同一源内的配置聚合和去重仍正常执行。
 
 如需按客户端指定来源，在相应输出配置增加 `source_overrides`，例如 `{"geosite-google": ["source-a", "source-b"]}`。键为重命名后的最终标签，值替换该分类的默认来源集合；来源集合按配置顺序排列，再应用该客户端的 `source_mode`。未知来源、目标拼写错误、来源不适用或缺少目标文档均报错，不回退。当前 Surge 为全部／国内 AI 总集指定 VPSDance，避免误取只包含海外分类的 SagerNet 聚合；Anywhere 未配置覆盖。
 
@@ -180,6 +186,8 @@ python3 -m pip install -r requirements.txt
 python3 scripts/convert.py --config config.json --output dist --sing-box /path/to/sing-box
 python3 -m unittest discover -s tests -v
 ```
+
+启用 `mihomo-domain-mrs` 源时，需将 Mihomo 1.19.35 加入 PATH。
 
 输出目录必须不存在；`--workers` 控制目标合并并发。无需手动克隆上游。CI 先测试再构建、发布；空分类清单跳过生成与发布。
 
