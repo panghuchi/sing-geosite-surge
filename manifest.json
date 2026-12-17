@@ -1,8 +1,8 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "e173f8ee6bfff3177b2d712ec5c90f53b113f2c04901c79ae52af4130a793a94",
+  "upstream_revision": "6c8fd2ec72c6d61cce23bc53cb67a1196c58ee787aad6dc78f36f22142e3d2fb",
   "decoder": "sing-box version 1.14.4",
-  "complete": 44,
+  "complete": 45,
   "unsupported": 0,
   "sources": [
     {
@@ -1388,6 +1388,36 @@
           "windsurf"
         ]
       }
+    },
+    {
+      "id": "cn-additional-mrs",
+      "files": {
+        "direct-extra": {
+          "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.mrs",
+          "sha256": "09cfe85a69be61c9d49214784f93a299372ebc2603235e73a512d6e2d7a3f0cf"
+        }
+      },
+      "missing_categories": [],
+      "publish": true,
+      "outputs": [
+        "surge"
+      ],
+      "members": {}
+    },
+    {
+      "id": "wwqgtxx-direct-mrs",
+      "files": {
+        "direct-extra": {
+          "url": "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/direct.mrs",
+          "sha256": "9092554f5d85be9693b13aee7d76276490454d25eb919f0e7113bfe708ffccda"
+        }
+      },
+      "missing_categories": [],
+      "publish": true,
+      "outputs": [
+        "surge"
+      ],
+      "members": {}
     }
   ],
   "categories": {
@@ -1995,6 +2025,32 @@
       "source_mode": "first",
       "source_selection": "default"
     },
+    "direct-extra": {
+      "status": "complete",
+      "rules": 127623,
+      "ruleset": "ruleset/direct-extra.list",
+      "domainset": "domainset/direct-extra.txt",
+      "contributions": [
+        {
+          "id": "cn-additional-mrs",
+          "category": "direct-extra",
+          "entries": 44611,
+          "added_entries": 44611,
+          "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.mrs",
+          "sha256": "09cfe85a69be61c9d49214784f93a299372ebc2603235e73a512d6e2d7a3f0cf"
+        },
+        {
+          "id": "wwqgtxx-direct-mrs",
+          "category": "direct-extra",
+          "entries": 108607,
+          "added_entries": 97927,
+          "url": "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/direct.mrs",
+          "sha256": "9092554f5d85be9693b13aee7d76276490454d25eb919f0e7113bfe708ffccda"
+        }
+      ],
+      "source_mode": "merge",
+      "source_selection": "default"
+    },
     "geosite-disney": {
       "status": "complete",
       "rules": 224,
@@ -2367,7 +2423,7 @@
     "surge": {
       "mode": "native",
       "source_mode": "first",
-      "complete": 44,
+      "complete": 45,
       "unsupported": 0,
       "with_skipped": 0,
       "categories": {
@@ -2973,6 +3029,32 @@
             }
           ],
           "source_mode": "first",
+          "source_selection": "default"
+        },
+        "direct-extra": {
+          "status": "complete",
+          "rules": 127623,
+          "ruleset": "ruleset/direct-extra.list",
+          "domainset": "domainset/direct-extra.txt",
+          "contributions": [
+            {
+              "id": "cn-additional-mrs",
+              "category": "direct-extra",
+              "entries": 44611,
+              "added_entries": 44611,
+              "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.mrs",
+              "sha256": "09cfe85a69be61c9d49214784f93a299372ebc2603235e73a512d6e2d7a3f0cf"
+            },
+            {
+              "id": "wwqgtxx-direct-mrs",
+              "category": "direct-extra",
+              "entries": 108607,
+              "added_entries": 97927,
+              "url": "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/direct.mrs",
+              "sha256": "9092554f5d85be9693b13aee7d76276490454d25eb919f0e7113bfe708ffccda"
+            }
+          ],
+          "source_mode": "merge",
           "source_selection": "default"
         },
         "geosite-disney": {

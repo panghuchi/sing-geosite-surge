@@ -1,10 +1,10 @@
 # Conversion report
 
-Source fingerprint: e173f8ee6bfff3177b2d712ec5c90f53b113f2c04901c79ae52af4130a793a94
+Source fingerprint: 6c8fd2ec72c6d61cce23bc53cb67a1196c58ee787aad6dc78f36f22142e3d2fb
 
 ## surge
 
-Generated: 44; with skipped conditions: 0; incompatible (not published): 0.
+Generated: 45; with skipped conditions: 0; incompatible (not published): 0.
 
 Source mode: first (first available source only).
 
@@ -37,6 +37,7 @@ SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Su
 | geosite-apple | [ruleset/geosite-apple.list](ruleset/geosite-apple.list) | complete | sagernet (default) |
 | geosite-apple@cn | [ruleset/geosite-apple@cn.list](ruleset/geosite-apple@cn.list), [domainset/geosite-apple@cn.txt](domainset/geosite-apple@cn.txt) | complete | sagernet (default) |
 | geosite-cn | [ruleset/geosite-cn.list](ruleset/geosite-cn.list) | complete (SCRIPT) | sagernet (default) |
+| direct-extra | [ruleset/direct-extra.list](ruleset/direct-extra.list), [domainset/direct-extra.txt](domainset/direct-extra.txt) | complete | cn-additional-mrs, wwqgtxx-direct-mrs (default) |
 | geosite-disney | [ruleset/geosite-disney.list](ruleset/geosite-disney.list) | complete | sagernet (default) |
 | geoip-cn | [ruleset/geoip-cn.list](ruleset/geoip-cn.list) | complete | geoip-cn (default) |
 | geoip-telegram | [ruleset/geoip-telegram.list](ruleset/geoip-telegram.list) | complete | geoip-telegram (default) |
@@ -2400,6 +2401,8 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-apple | sagernet | 1665 | 1665 |
 | geosite-apple@cn | sagernet | 302 | 302 |
 | geosite-cn | sagernet | 9684 | 9684 |
+| direct-extra | cn-additional-mrs | 44611 | 44611 |
+| direct-extra | wwqgtxx-direct-mrs | 108607 | 97927 |
 | geosite-disney | sagernet | 223 | 223 |
 | geoip-cn | geoip-cn | 8168 | 8168 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
