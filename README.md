@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: 0b480c9bb07c7abcfefcf28e7ec8b1b69c7d7609add5c8924de2977a5ab80b4e
+Source fingerprint: e173f8ee6bfff3177b2d712ec5c90f53b113f2c04901c79ae52af4130a793a94
 
 ## surge
 
@@ -2376,7 +2376,7 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
 | geosite-ai-alibaba | vpsdance-ai | 11 | 11 |
-| geosite-ai-all | vpsdance-ai | 449 | 449 |
+| geosite-ai-all | vpsdance-ai | 450 | 450 |
 | geosite-ai-amazon | vpsdance-ai | 16 | 16 |
 | geosite-ai-anthropic | sagernet-anthropic | 21 | 21 |
 | geosite-ai-baidu | vpsdance-ai | 3 | 3 |
@@ -2391,7 +2391,7 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-ai-minimax | vpsdance-ai | 4 | 4 |
 | geosite-ai-mistral | vpsdance-ai | 1 | 1 |
 | geosite-ai-moonshot | vpsdance-ai | 3 | 3 |
-| geosite-ai-openai | vpsdance-ai | 55 | 55 |
+| geosite-ai-openai | vpsdance-ai | 56 | 56 |
 | geosite-ai-perplexity | vpsdance-ai | 5 | 5 |
 | geosite-ai-tencent | vpsdance-ai | 5 | 5 |
 | geosite-ai-windsurf | vpsdance-ai | 7 | 7 |
