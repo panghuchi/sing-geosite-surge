@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "6c8fd2ec72c6d61cce23bc53cb67a1196c58ee787aad6dc78f36f22142e3d2fb",
+  "upstream_revision": "a3f63288443a70393a09decb76e4bfc709d47accacfcc18e55fdbb06904be005",
   "decoder": "sing-box version 1.14.4",
   "complete": 45,
   "unsupported": 0,
@@ -114,7 +114,7 @@
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
-      "sha256": "af10196111a0de56d070f39cc5eab6f8ae724f827ef4da226d74d4115cb930cc",
+      "sha256": "3074cfdfdfd12cde82245f4de14cc1ffc12cdec8e677e056a7f3aa33c12daabe",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -126,7 +126,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "efc67820c087c8ab64add55bb659ae8dc539692f799304d817d5a2fc3298937b",
+      "sha256": "4bcc438ebd2a3508b99279bb384add33247c9138b20d88dc79aac8bdd0fb5ab9",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -164,7 +164,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "01b401b0786ce35d4ba877874fd53ae6af2301a32f8c512f5aaf10053014ea2b",
+      "sha256": "fede93e682fa3727571f68c93c8c3f5a962cbb8ee9c09ef5b8449e05007dbe26",
       "labels": {
         "adobe-firefly": {
           "provider": "adobe-firefly",
@@ -1409,7 +1409,7 @@
       "files": {
         "direct-extra": {
           "url": "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/direct.mrs",
-          "sha256": "9092554f5d85be9693b13aee7d76276490454d25eb919f0e7113bfe708ffccda"
+          "sha256": "ce63b0742714be8cf541a93cf864131e2ca08e401714e26f75ae0492bfb98e43"
         }
       },
       "missing_categories": [],
@@ -2027,7 +2027,7 @@
     },
     "direct-extra": {
       "status": "complete",
-      "rules": 127623,
+      "rules": 127287,
       "ruleset": "ruleset/direct-extra.list",
       "domainset": "domainset/direct-extra.txt",
       "contributions": [
@@ -2042,10 +2042,10 @@
         {
           "id": "wwqgtxx-direct-mrs",
           "category": "direct-extra",
-          "entries": 108607,
-          "added_entries": 97927,
+          "entries": 108321,
+          "added_entries": 97519,
           "url": "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/direct.mrs",
-          "sha256": "9092554f5d85be9693b13aee7d76276490454d25eb919f0e7113bfe708ffccda"
+          "sha256": "ce63b0742714be8cf541a93cf864131e2ca08e401714e26f75ae0492bfb98e43"
         }
       ],
       "source_mode": "merge",
@@ -3033,7 +3033,7 @@
         },
         "direct-extra": {
           "status": "complete",
-          "rules": 127623,
+          "rules": 127287,
           "ruleset": "ruleset/direct-extra.list",
           "domainset": "domainset/direct-extra.txt",
           "contributions": [
@@ -3048,10 +3048,10 @@
             {
               "id": "wwqgtxx-direct-mrs",
               "category": "direct-extra",
-              "entries": 108607,
-              "added_entries": 97927,
+              "entries": 108321,
+              "added_entries": 97519,
               "url": "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/direct.mrs",
-              "sha256": "9092554f5d85be9693b13aee7d76276490454d25eb919f0e7113bfe708ffccda"
+              "sha256": "ce63b0742714be8cf541a93cf864131e2ca08e401714e26f75ae0492bfb98e43"
             }
           ],
           "source_mode": "merge",
@@ -4798,7 +4798,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 1672,
+          "source_rules": 1674,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -4806,7 +4806,7 @@
             "examples": {}
           },
           "coverage": "complete",
-          "redundant_rules_removed": 246,
+          "redundant_rules_removed": 248,
           "transformations": {
             "exact_domain_to_suffix": [
               "appleworldwidedeveloper.hb-api.omtrdc.net",
@@ -4834,14 +4834,14 @@
             {
               "id": "loyalsoldier",
               "category": "apple",
-              "entries": 1671,
-              "added_entries": 7
+              "entries": 1668,
+              "added_entries": 4
             },
             {
               "id": "metacubex",
               "category": "apple",
-              "entries": 1671,
-              "added_entries": 0
+              "entries": 1673,
+              "added_entries": 5
             }
           ],
           "source_mode": "merge",
@@ -4849,7 +4849,7 @@
         },
         "geosite-apple@cn": {
           "status": "complete",
-          "rules": 250,
+          "rules": 251,
           "files": [
             "anywhere/geosite-apple@cn.arrs"
           ],
@@ -4859,7 +4859,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 302,
+          "source_rules": 304,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -4867,7 +4867,7 @@
             "examples": {}
           },
           "coverage": "complete",
-          "redundant_rules_removed": 52,
+          "redundant_rules_removed": 53,
           "transformations": {
             "exact_domain_to_suffix": [
               "a1.mzstatic.com",
@@ -4880,6 +4880,7 @@
               "amp-api-edge-lb-cn.itunes-apple.com.akadns.net",
               "amp-api-edge-lb.itunes-apple.com.akadns.net",
               "amp-api-edge.apps.apple.com",
+              "amp-api-edge.media.apple.com",
               "amp-api-edge.music.apple.com",
               "amp-api-search-edge.apps.apple.com",
               "amp-api-updates.apps.apple.com",
@@ -5051,6 +5052,7 @@
               "s3.mzstatic.com",
               "s4.mzstatic.com",
               "s5.mzstatic.com",
+              "sandbox.itunes.apple.com",
               "se-edge.itunes.apple.com",
               "se2.itunes.apple.com",
               "search.itunes.apple.com",
@@ -5124,13 +5126,13 @@
             {
               "id": "loyalsoldier",
               "category": "apple@cn",
-              "entries": 302,
-              "added_entries": 0
+              "entries": 304,
+              "added_entries": 2
             },
             {
               "id": "metacubex",
               "category": "apple@cn",
-              "entries": 302,
+              "entries": 304,
               "added_entries": 0
             }
           ],
@@ -5139,7 +5141,7 @@
         },
         "geosite-cn": {
           "status": "complete",
-          "rules": 112954,
+          "rules": 112955,
           "files": [
             "anywhere/geosite-cn_01.arrs",
             "anywhere/geosite-cn_02.arrs"
@@ -5150,7 +5152,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 116014,
+          "source_rules": 116061,
           "skipped_rules": 8,
           "skipped": {
             "counts": {
@@ -5179,7 +5181,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 3052,
+          "redundant_rules_removed": 3098,
           "transformations": {
             "exact_domain_to_suffix": [
               "2mdn-cn.net",
@@ -5554,14 +5556,14 @@
             {
               "id": "loyalsoldier",
               "category": "cn",
-              "entries": 108659,
-              "added_entries": 102019
+              "entries": 108287,
+              "added_entries": 102021
             },
             {
               "id": "metacubex",
               "category": "cn",
               "entries": 110177,
-              "added_entries": 4311
+              "added_entries": 4356
             }
           ],
           "source_mode": "merge",
@@ -5618,14 +5620,14 @@
             {
               "id": "loyalsoldier",
               "category": "disney",
-              "entries": 225,
-              "added_entries": 2
+              "entries": 223,
+              "added_entries": 0
             },
             {
               "id": "metacubex",
               "category": "disney",
               "entries": 225,
-              "added_entries": 0
+              "added_entries": 2
             }
           ],
           "source_mode": "merge",
@@ -5707,7 +5709,7 @@
         },
         "geosite-geolocation-!cn": {
           "status": "complete",
-          "rules": 26706,
+          "rules": 26707,
           "files": [
             "anywhere/geosite-geolocation-!cn.arrs"
           ],
@@ -5717,7 +5719,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 27863,
+          "source_rules": 27207,
           "skipped_rules": 151,
           "skipped": {
             "counts": {
@@ -5889,7 +5891,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 1006,
+          "redundant_rules_removed": 349,
           "transformations": {
             "exact_domain_to_suffix": [
               "1password.drift.click",
@@ -6008,14 +6010,14 @@
             {
               "id": "loyalsoldier",
               "category": "geolocation-!cn",
-              "entries": 27472,
-              "added_entries": 3817
+              "entries": 26855,
+              "added_entries": 3163
             },
             {
               "id": "metacubex",
               "category": "geolocation-!cn",
-              "entries": 27431,
-              "added_entries": 5
+              "entries": 26961,
+              "added_entries": 3
             }
           ],
           "source_mode": "merge",
@@ -6023,7 +6025,7 @@
         },
         "geosite-geolocation-cn": {
           "status": "complete",
-          "rules": 9072,
+          "rules": 9084,
           "files": [
             "anywhere/geosite-geolocation-cn.arrs"
           ],
@@ -6033,28 +6035,13 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 9694,
-          "skipped_rules": 20,
+          "source_rules": 9706,
+          "skipped_rules": 8,
           "skipped": {
             "counts": {
-              "children_only_suffix": 12,
               "domain_regex": 8
             },
             "values": {
-              "children_only_suffix": [
-                "alibaba",
-                "alipay",
-                "citic",
-                "icbc",
-                "sina",
-                "taobao",
-                "tmall",
-                "unicom",
-                "weibo",
-                "xn--8y0a063a",
-                "xn--9krt00a",
-                "xn--fiq64b"
-              ],
               "domain_regex": [
                 ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
                 ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
@@ -6067,13 +6054,6 @@
               ]
             },
             "examples": {
-              "children_only_suffix": [
-                "alibaba",
-                "alipay",
-                "citic",
-                "icbc",
-                "sina"
-              ],
               "domain_regex": [
                 ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
                 ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
@@ -6084,7 +6064,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 602,
+          "redundant_rules_removed": 614,
           "transformations": {
             "exact_domain_to_suffix": [
               "2mdn-cn.net",
@@ -6637,14 +6617,14 @@
             {
               "id": "loyalsoldier",
               "category": "geolocation-cn",
-              "entries": 5577,
-              "added_entries": 11
+              "entries": 8594,
+              "added_entries": 20
             },
             {
               "id": "metacubex",
               "category": "geolocation-cn",
               "entries": 5577,
-              "added_entries": 0
+              "added_entries": 3
             }
           ],
           "source_mode": "merge",
@@ -6716,14 +6696,14 @@
             {
               "id": "loyalsoldier",
               "category": "github",
-              "entries": 66,
-              "added_entries": 2
+              "entries": 64,
+              "added_entries": 0
             },
             {
               "id": "metacubex",
               "category": "github",
               "entries": 66,
-              "added_entries": 0
+              "added_entries": 2
             }
           ],
           "source_mode": "merge",
@@ -6797,14 +6777,14 @@
             {
               "id": "loyalsoldier",
               "category": "google",
-              "entries": 1090,
-              "added_entries": 160
+              "entries": 970,
+              "added_entries": 40
             },
             {
               "id": "metacubex",
               "category": "google",
               "entries": 1090,
-              "added_entries": 0
+              "added_entries": 120
             }
           ],
           "source_mode": "merge",
@@ -6913,14 +6893,14 @@
             {
               "id": "loyalsoldier",
               "category": "microsoft",
-              "entries": 761,
-              "added_entries": 56
+              "entries": 713,
+              "added_entries": 8
             },
             {
               "id": "metacubex",
               "category": "microsoft",
               "entries": 761,
-              "added_entries": 6
+              "added_entries": 54
             }
           ],
           "source_mode": "merge",

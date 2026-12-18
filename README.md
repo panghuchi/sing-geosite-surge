@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: 6c8fd2ec72c6d61cce23bc53cb67a1196c58ee787aad6dc78f36f22142e3d2fb
+Source fingerprint: a3f63288443a70393a09decb76e4bfc709d47accacfcc18e55fdbb06904be005
 
 ## surge
 
@@ -97,7 +97,7 @@ Exact domains are mapped to suffixes (including subdomains). Unsupported conditi
 | geoip-cn | [anywhere/geoip-cn.arrs](anywhere/geoip-cn.arrs) | complete | geoip-cn (default) |
 | geoip-telegram | [anywhere/geoip-telegram.arrs](anywhere/geoip-telegram.arrs) | complete | geoip-telegram (default) |
 | geosite-geolocation-!cn | [anywhere/geosite-geolocation-!cn.arrs](anywhere/geosite-geolocation-!cn.arrs) | partial coverage (skipped 151) | sagernet, loyalsoldier, metacubex (default) |
-| geosite-geolocation-cn | [anywhere/geosite-geolocation-cn.arrs](anywhere/geosite-geolocation-cn.arrs) | partial coverage (skipped 20) | sagernet, loyalsoldier, metacubex (default) |
+| geosite-geolocation-cn | [anywhere/geosite-geolocation-cn.arrs](anywhere/geosite-geolocation-cn.arrs) | partial coverage (skipped 8) | sagernet, loyalsoldier, metacubex (default) |
 | geosite-github | [anywhere/geosite-github.arrs](anywhere/geosite-github.arrs) | complete | sagernet, loyalsoldier, metacubex (default) |
 | geosite-google | [anywhere/geosite-google.arrs](anywhere/geosite-google.arrs) | partial coverage (skipped 2) | sagernet, loyalsoldier, metacubex (default) |
 | geosite-hbo | [anywhere/geosite-hbo.arrs](anywhere/geosite-hbo.arrs) | complete | sagernet, loyalsoldier, metacubex (default) |
@@ -548,7 +548,7 @@ www.apple.com.edgekey.net.globalredir.akadns.net
 
 ### geosite-apple@cn — domain expansion
 
-240 exact domains mapped to suffixes:
+242 exact domains mapped to suffixes:
 
 ```text
 a1.mzstatic.com
@@ -561,6 +561,7 @@ adcdownload.apple.com.akadns.net
 amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 amp-api-edge-lb.itunes-apple.com.akadns.net
 amp-api-edge.apps.apple.com
+amp-api-edge.media.apple.com
 amp-api-edge.music.apple.com
 amp-api-search-edge.apps.apple.com
 amp-api-updates.apps.apple.com
@@ -732,6 +733,7 @@ s2.mzstatic.com
 s3.mzstatic.com
 s4.mzstatic.com
 s5.mzstatic.com
+sandbox.itunes.apple.com
 se-edge.itunes.apple.com
 se2.itunes.apple.com
 search.itunes.apple.com
@@ -2010,24 +2012,7 @@ xz.pphimalayanrt.com
 
 ### geosite-geolocation-cn — skipped conditions
 
-Partial coverage: 20 unsupported conditions omitted.
-
-#### children_only_suffix (12)
-
-```text
-alibaba
-alipay
-citic
-icbc
-sina
-taobao
-tmall
-unicom
-weibo
-xn--8y0a063a
-xn--9krt00a
-xn--fiq64b
-```
+Partial coverage: 8 unsupported conditions omitted.
 
 #### domain_regex (8)
 
@@ -2402,7 +2387,7 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-apple@cn | sagernet | 302 | 302 |
 | geosite-cn | sagernet | 9684 | 9684 |
 | direct-extra | cn-additional-mrs | 44611 | 44611 |
-| direct-extra | wwqgtxx-direct-mrs | 108607 | 97927 |
+| direct-extra | wwqgtxx-direct-mrs | 108321 | 97519 |
 | geosite-disney | sagernet | 223 | 223 |
 | geoip-cn | geoip-cn | 8168 | 8168 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
