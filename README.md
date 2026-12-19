@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: a3f63288443a70393a09decb76e4bfc709d47accacfcc18e55fdbb06904be005
+Source fingerprint: f8280e1774de5e6bcc8db47c18603cb5e7b5a1522cbbece8dd98cf55112199d1
 
 ## surge
 
@@ -797,7 +797,7 @@ xp.apple.com
 
 ### geosite-cn — domain expansion
 
-358 exact domains mapped to suffixes:
+360 exact domains mapped to suffixes:
 
 ```text
 2mdn-cn.net
@@ -812,6 +812,7 @@ alibaba.cdn.steampipe.steamcontent.com
 amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 amp-api-edge-lb.itunes-apple.com.akadns.net
 amp-api-edge.apps.apple.com
+amp-api-edge.media.apple.com
 amp-api-edge.music.apple.com
 amp-api-search-edge.apps.apple.com
 amp-api-updates.apps.apple.com
@@ -1078,6 +1079,7 @@ redirector.xn--ngstr-lra8j.com
 refresh-bkg.activation-v2.kaspersky.com
 safebrowsing-cache.google.com
 safebrowsing.googleapis.com
+sandbox.itunes.apple.com
 se-edge.itunes.apple.com
 se2.itunes.apple.com
 search.itunes.apple.com
@@ -1469,7 +1471,7 @@ Partial coverage: 151 unsupported conditions omitted.
 
 ### geosite-geolocation-cn — domain expansion
 
-536 exact domains mapped to suffixes:
+538 exact domains mapped to suffixes:
 
 ```text
 2mdn-cn.net
@@ -1491,6 +1493,7 @@ alibaba.cdn.steampipe.steamcontent.com
 amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 amp-api-edge-lb.itunes-apple.com.akadns.net
 amp-api-edge.apps.apple.com
+amp-api-edge.media.apple.com
 amp-api-edge.music.apple.com
 amp-api-search-edge.apps.apple.com
 amp-api-updates.apps.apple.com
@@ -1907,6 +1910,7 @@ s4.mzstatic.com
 s5.mzstatic.com
 safebrowsing-cache.google.com
 safebrowsing.googleapis.com
+sandbox.itunes.apple.com
 sdx.microsoft.com
 se-edge.itunes.apple.com
 se2.itunes.apple.com
@@ -2383,16 +2387,16 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-ai-windsurf | vpsdance-ai | 7 | 7 |
 | geosite-ai-xiaomi | vpsdance-ai | 3 | 3 |
 | geosite-ai-zhipu | vpsdance-ai | 5 | 5 |
-| geosite-apple | sagernet | 1665 | 1665 |
-| geosite-apple@cn | sagernet | 302 | 302 |
-| geosite-cn | sagernet | 9684 | 9684 |
+| geosite-apple | sagernet | 1667 | 1667 |
+| geosite-apple@cn | sagernet | 304 | 304 |
+| geosite-cn | sagernet | 9689 | 9689 |
 | direct-extra | cn-additional-mrs | 44611 | 44611 |
-| direct-extra | wwqgtxx-direct-mrs | 108321 | 97519 |
+| direct-extra | wwqgtxx-direct-mrs | 108293 | 97492 |
 | geosite-disney | sagernet | 223 | 223 |
 | geoip-cn | geoip-cn | 8168 | 8168 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
-| geosite-geolocation-!cn | sagernet | 24041 | 24041 |
-| geosite-geolocation-cn | sagernet | 9683 | 9683 |
+| geosite-geolocation-!cn | sagernet | 24043 | 24043 |
+| geosite-geolocation-cn | sagernet | 9688 | 9688 |
 | geosite-github | sagernet | 64 | 64 |
 | geosite-google | sagernet | 944 | 944 |
 | geosite-hbo | sagernet | 65 | 65 |
@@ -2406,4 +2410,4 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-steam@cn | sagernet | 17 | 17 |
 | geosite-telegram | sagernet | 21 | 21 |
 | geosite-youtube | sagernet | 179 | 179 |
-| geosite-ai-!cn | sagernet | 240 | 240 |
+| geosite-ai-!cn | sagernet | 242 | 242 |
