@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: f8280e1774de5e6bcc8db47c18603cb5e7b5a1522cbbece8dd98cf55112199d1
+Source fingerprint: e56239de2566d9cda30ac005b69fc8c40575c100660fe0d52b8bd22d8c8b19cc
 
 ## surge
 
@@ -2389,14 +2389,14 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-ai-zhipu | vpsdance-ai | 5 | 5 |
 | geosite-apple | sagernet | 1667 | 1667 |
 | geosite-apple@cn | sagernet | 304 | 304 |
-| geosite-cn | sagernet | 9689 | 9689 |
+| geosite-cn | sagernet | 9691 | 9691 |
 | direct-extra | cn-additional-mrs | 44611 | 44611 |
-| direct-extra | wwqgtxx-direct-mrs | 108293 | 97492 |
+| direct-extra | wwqgtxx-direct-mrs | 108294 | 97492 |
 | geosite-disney | sagernet | 223 | 223 |
 | geoip-cn | geoip-cn | 8168 | 8168 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
-| geosite-geolocation-!cn | sagernet | 24043 | 24043 |
-| geosite-geolocation-cn | sagernet | 9688 | 9688 |
+| geosite-geolocation-!cn | sagernet | 24046 | 24046 |
+| geosite-geolocation-cn | sagernet | 9690 | 9690 |
 | geosite-github | sagernet | 64 | 64 |
 | geosite-google | sagernet | 944 | 944 |
 | geosite-hbo | sagernet | 65 | 65 |
