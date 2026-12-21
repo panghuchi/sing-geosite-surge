@@ -1,95 +1,14 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "d3699ae93916e38c286f7283e5bcd68715a9c20a6065df3a2f32b60b4a7c9adf",
+  "upstream_revision": "d346b84cd7f208654fe873be08e3ad1c3638371f744f524773d44ba9ef6d6517",
   "decoder": "sing-box version 1.14.4",
-  "complete": 45,
+  "complete": 44,
   "unsupported": 0,
   "sources": [
     {
-      "id": "sagernet",
-      "url_template": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-{category}.srs",
-      "files": {
-        "apple": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-apple.srs",
-          "sha256": "db8d8b83d9720cca46bd594f54a7715cb8ecd20ba9c8c4975ba81fe385000e83"
-        },
-        "apple@cn": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-apple%40cn.srs",
-          "sha256": "02b99587e3ecf6788d4a34342430ef78e96296574cc110c5ccc526957f7311ed"
-        },
-        "category-ai-!cn": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ai-%21cn.srs",
-          "sha256": "a46acce22b94be6a906c6ac3fa674151b8fa7e87b2cbf9b969cbe883a093e7a3"
-        },
-        "cn": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs",
-          "sha256": "3b3e2dc000c1e4a958cc7baeacee7d4118f71e2c5eb1d99670408b644f3d8c01"
-        },
-        "disney": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-disney.srs",
-          "sha256": "b01c1c77d0c38dd5cbb14ed4c58c16ac53fa5db28519d6f24790cdbe127b2bf7"
-        },
-        "geolocation-!cn": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-%21cn.srs",
-          "sha256": "96576bd83f6204b400e61d0dd9fb95be602e3818935e66acd59fbd5c51e5c3a4"
-        },
-        "geolocation-cn": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-          "sha256": "9e8e9717aa033deebdd6ec7d1ac308a583fe8b9fb6cc0c7428f6dc512f107392"
-        },
-        "github": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs",
-          "sha256": "ed1f4ab72e375af86630d9797bcc533ac0026435da8649a888fd2eaf54d58886"
-        },
-        "google": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs",
-          "sha256": "f768416f8b07568a0f92ed004732f3ebec335240b75833839758a770f070bc7e"
-        },
-        "hbo": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-hbo.srs",
-          "sha256": "911a0c50a77f58acd98ee4752afa27899e88887d151c1cfe1542feddb0729b7c"
-        },
-        "microsoft": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-microsoft.srs",
-          "sha256": "cae8a59a63d23e021df880b38041653a009c35ac2ad7be94e41f3921b3bb4eed"
-        },
-        "microsoft@cn": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-microsoft%40cn.srs",
-          "sha256": "1146540413a651e5f894ed0c10ea8f5e964103bf2341d7f0812a3a872c94928d"
-        },
-        "netflix": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-netflix.srs",
-          "sha256": "2ee5056e380a6cd35cbfc8a5142147db3e0b20acc4393ed49a8d1a29e076f652"
-        },
-        "paypal": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-paypal.srs",
-          "sha256": "ccac37ea4efe9de6f90bb1cc78003c49665283d65c548144880a7aaf97fc01e4"
-        },
-        "paypal@cn": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-paypal%40cn.srs",
-          "sha256": "143aec5ccf5c8ac25b386759d8aca1b1d7f0c85f9c35d7b71695da00d72eaff0"
-        },
-        "reddit": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-reddit.srs",
-          "sha256": "b80f4adbdb8f131c9ff94b107bfbef2ca9fe3c9b5256b597973a4bde0624a72c"
-        },
-        "steam": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-steam.srs",
-          "sha256": "33d52b5765f38beb3018aa17ff1e224bffe498890037e06c159421b56a41ec7d"
-        },
-        "steam@cn": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-steam%40cn.srs",
-          "sha256": "f41f2725ded1be9388b188b930e572a303417de4e66ebb275a67e89e979b6110"
-        },
-        "telegram": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-telegram.srs",
-          "sha256": "df9790ad68a8e9f9f586ce3658e0b68c1f06486af110f777988ff438d72f8001"
-        },
-        "youtube": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-youtube.srs",
-          "sha256": "39795888360308fe9d05bcaf55294ee36a62761b7c0eb86c0e837a59b3f439d3"
-        }
-      },
+      "id": "metacubex",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
+      "sha256": "2b349a80639f4bff8c31b8fe485d8149343c169028beaeded16599f2585fbce4",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -97,36 +16,11 @@
           "category-ai-!cn"
         ]
       }
-    },
-    {
-      "id": "sagernet-anthropic",
-      "url_template": null,
-      "files": {
-        "anthropic": {
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-anthropic.srs",
-          "sha256": "0d46edd90f2eed3e33734fbb2b4ec873f6e7829b484f55368e3f9141263254b7"
-        }
-      },
-      "missing_categories": [],
-      "publish": true,
-      "members": {}
     },
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
       "sha256": "31d02d843e26c8d2cd99ddd914211b1c78bf70ebfac88ff77d27134ac8685602",
-      "missing_categories": [],
-      "publish": true,
-      "members": {
-        "ai-all": [
-          "category-ai-!cn"
-        ]
-      }
-    },
-    {
-      "id": "metacubex",
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "2b349a80639f4bff8c31b8fe485d8149343c169028beaeded16599f2585fbce4",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -164,7 +58,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "460772c6243eba7dcc2af8e346b3344629ffe6e2c087f6c55cb36afcd87341ce",
+      "sha256": "afda325f2c4bf231cdbb0dbe9cb28ac50fa423cf206fa4a1ddabf3a2c7da19ce",
       "labels": {
         "302-ai": {
           "provider": "302-ai",
@@ -196,10 +90,25 @@
           "scope": "global",
           "name": "Anthropic"
         },
+        "anythingllm": {
+          "provider": "anythingllm",
+          "scope": "global",
+          "name": "AnythingLLM"
+        },
+        "artificial-analysis": {
+          "provider": "artificial-analysis",
+          "scope": "global",
+          "name": "Artificial Analysis"
+        },
         "augment-code": {
           "provider": "augment-code",
           "scope": "global",
           "name": "Augment Code"
+        },
+        "baichuan-ai": {
+          "provider": "baichuan-ai",
+          "scope": "cn",
+          "name": "Baichuan AI"
         },
         "baidu-ai": {
           "provider": "baidu-ai",
@@ -261,6 +170,11 @@
           "scope": "global",
           "name": "Cloudflare AI"
         },
+        "codebuddy": {
+          "provider": "codebuddy",
+          "scope": "cn",
+          "name": "CodeBuddy / WorkBuddy"
+        },
         "coderabbit": {
           "provider": "coderabbit",
           "scope": "global",
@@ -280,6 +194,11 @@
           "provider": "command-code",
           "scope": "global",
           "name": "Command Code"
+        },
+        "context7": {
+          "provider": "context7",
+          "scope": "global",
+          "name": "Context7"
         },
         "continue": {
           "provider": "continue",
@@ -441,6 +360,11 @@
           "scope": "global",
           "name": "Kiro"
         },
+        "kling-ai": {
+          "provider": "kling-ai",
+          "scope": "cn",
+          "name": "Kling AI"
+        },
         "langchain": {
           "provider": "langchain",
           "scope": "global",
@@ -450,6 +374,11 @@
           "provider": "leonardo-ai",
           "scope": "global",
           "name": "Leonardo AI"
+        },
+        "liblib": {
+          "provider": "liblib",
+          "scope": "cn",
+          "name": "LiblibAI / LibTV"
         },
         "lmarena": {
           "provider": "lmarena",
@@ -490,6 +419,16 @@
           "provider": "meta-ai",
           "scope": "global",
           "name": "Meta AI"
+        },
+        "metaso": {
+          "provider": "metaso",
+          "scope": "cn",
+          "name": "Metaso"
+        },
+        "miaoda": {
+          "provider": "miaoda",
+          "scope": "cn",
+          "name": "Baidu Miaoda"
         },
         "midjourney": {
           "provider": "midjourney",
@@ -556,6 +495,11 @@
           "scope": "global",
           "name": "OpenRouter"
         },
+        "openspec": {
+          "provider": "openspec",
+          "scope": "global",
+          "name": "OpenSpec"
+        },
         "otter-ai": {
           "provider": "otter-ai",
           "scope": "global",
@@ -611,6 +555,16 @@
           "scope": "global",
           "name": "Runway"
         },
+        "rwkv": {
+          "provider": "rwkv",
+          "scope": "cn",
+          "name": "RWKV"
+        },
+        "sensenova": {
+          "provider": "sensenova",
+          "scope": "cn",
+          "name": "SenseNova"
+        },
         "siliconflow": {
           "provider": "siliconflow",
           "scope": "cn",
@@ -640,6 +594,11 @@
           "provider": "synthesia",
           "scope": "global",
           "name": "Synthesia"
+        },
+        "tabbit": {
+          "provider": "tabbit",
+          "scope": "cn",
+          "name": "Tabbit"
         },
         "tabnine": {
           "provider": "tabnine",
@@ -737,7 +696,7 @@
         },
         "alibaba-ai": {
           "archive_member": "data/providers/alibaba-ai.yaml",
-          "sha256": "2fd116dba273dd980f3bbb6b5fa171d9fd4ee1a995762c7913839a2c247aa5b1"
+          "sha256": "262e0a8b9c2e8cecb8803ee1a1b4f243e65754409a4a0f8f8e3b1dfefeaa6f14"
         },
         "amazon-q": {
           "archive_member": "data/providers/amazon-q.yaml",
@@ -747,13 +706,25 @@
           "archive_member": "data/providers/anthropic.yaml",
           "sha256": "9fce598bb503358a2b42b469eb472c253c2f088d3421812e1d7459755f1e9a0c"
         },
+        "anythingllm": {
+          "archive_member": "data/providers/anythingllm.yaml",
+          "sha256": "4a9fc1ff81582e6cab492dd3dd124da63ea38eb0c29202d9866f74dae2fa0833"
+        },
+        "artificial-analysis": {
+          "archive_member": "data/providers/artificial-analysis.yaml",
+          "sha256": "ac53067dc7dd5ade415ef3c170231406ef0dcd574a72b08c8c5dc593aa02144e"
+        },
         "augment-code": {
           "archive_member": "data/providers/augment-code.yaml",
           "sha256": "40e9ccd84bd3b6d5043bcf75020c8731d18ecb7d391a5b2e2759742ab1729ff5"
         },
+        "baichuan-ai": {
+          "archive_member": "data/providers/baichuan-ai.yaml",
+          "sha256": "b4755de65c70694854bec06100cbea180244b8d8dcbd79b3cf87f341ec43fda6"
+        },
         "baidu-ai": {
           "archive_member": "data/providers/baidu-ai.yaml",
-          "sha256": "6fcacc44993611c742cd6ff9fff0537f88ccb7ccadc083d0a46973f530d8ebd2"
+          "sha256": "7f0a71e3fe7cf769e61d4003c293e034bca3cacfd6a216ceac0edd9036c20e83"
         },
         "black-forest-labs": {
           "archive_member": "data/providers/black-forest-labs.yaml",
@@ -769,7 +740,7 @@
         },
         "bytedance-ai": {
           "archive_member": "data/providers/bytedance-ai.yaml",
-          "sha256": "c55f6b97e344775ecabf64483f1ad4c1de7ce6285e0b4a615af8efb41cc6c5cb"
+          "sha256": "9e7a6083aa3f3871ac8eabcff31a4de927adbc7f1d47360efc1ac74703f40ec4"
         },
         "cerebras": {
           "archive_member": "data/providers/cerebras.yaml",
@@ -799,6 +770,10 @@
           "archive_member": "data/providers/cloudflare-ai.yaml",
           "sha256": "4b3b05ecb936c9c4a905463235e69c9e1b4ec15b07484aa11fdb9c45d09f62f1"
         },
+        "codebuddy": {
+          "archive_member": "data/providers/codebuddy.yaml",
+          "sha256": "43d24fc95272d40584caa6b4beaf42b6cc53dc80f3ad9c4fce85c65b658ecbe0"
+        },
         "coderabbit": {
           "archive_member": "data/providers/coderabbit.yaml",
           "sha256": "804286c5218ee961390a06f536b23dfdd50e542b6cf2a4b5f9983c5350a6f1fd"
@@ -814,6 +789,10 @@
         "command-code": {
           "archive_member": "data/providers/command-code.yaml",
           "sha256": "a1028449844fd5bea9ca0d36320e2a4c77005275e09135d1f71718ab63fee411"
+        },
+        "context7": {
+          "archive_member": "data/providers/context7.yaml",
+          "sha256": "91311672bb4302077a887683c310815bf92383c6480fb73d7332196e3a12bba5"
         },
         "continue": {
           "archive_member": "data/providers/continue.yaml",
@@ -845,7 +824,7 @@
         },
         "devin": {
           "archive_member": "data/providers/devin.yaml",
-          "sha256": "37135b7465f492b26c59290742e05251a4677196d222c94e6fc494331e694268"
+          "sha256": "74edfbf0857b5853b2bfa54304f8b8a978de981843bda0ffed2a18d4ef0b7d25"
         },
         "dia-browser": {
           "archive_member": "data/providers/dia-browser.yaml",
@@ -943,6 +922,10 @@
           "archive_member": "data/providers/kiro.yaml",
           "sha256": "d16fc018d92a4fbe0e5f8cf8c34d6be65ce8ebfba06015cadb89088b488f895f"
         },
+        "kling-ai": {
+          "archive_member": "data/providers/kling-ai.yaml",
+          "sha256": "4a0b5ad1d01533181d4847fe0a0fbc95e08d54d2f43be0135e8c727c1400742a"
+        },
         "langchain": {
           "archive_member": "data/providers/langchain.yaml",
           "sha256": "cdb3530d88c2e9bcd97b3d65d3d991ad3be100ccee57cbcd822ae841ac5080bb"
@@ -951,9 +934,13 @@
           "archive_member": "data/providers/leonardo-ai.yaml",
           "sha256": "56a926d31f6b5c8ccc82eaa9309fa952001ad6e68bf99e44a6f5a9d732082b1f"
         },
+        "liblib": {
+          "archive_member": "data/providers/liblib.yaml",
+          "sha256": "ac1f77f4a9a5fd506da15c1b663a7a0fdf12d563e01e65f417eba021e248ef36"
+        },
         "lmarena": {
           "archive_member": "data/providers/lmarena.yaml",
-          "sha256": "812e4f3757b650e1c49d55dfa0aa99adeb6d641e98ba171697909e9a5993a907"
+          "sha256": "c110b049ebbc88431ec1a0ae5e7d7eed7e32068cd7651c3acd39a8a64cfc77f7"
         },
         "lmstudio": {
           "archive_member": "data/providers/lmstudio.yaml",
@@ -983,13 +970,21 @@
           "archive_member": "data/providers/meta-ai.yaml",
           "sha256": "3488a9aea551ca328a8de973cf96c90adfab7b9702138f9a43b45604fbe0ea86"
         },
+        "metaso": {
+          "archive_member": "data/providers/metaso.yaml",
+          "sha256": "01898d63b9d0b8b1995156e9d689721a15b5f00a88ca88900e1426a626fb9dfd"
+        },
+        "miaoda": {
+          "archive_member": "data/providers/miaoda.yaml",
+          "sha256": "980977d589ff1a41e5b03a83155b33973406502223361ab931b22e8aabbaa0f2"
+        },
         "midjourney": {
           "archive_member": "data/providers/midjourney.yaml",
           "sha256": "45ab4fc939a98b322c1b9e80cc50e885d0574e8149d0688db5a2b9643cda9286"
         },
         "minimax": {
           "archive_member": "data/providers/minimax.yaml",
-          "sha256": "c6f268901e802e838df3518fa14e67c8e6ad3a8e4aa0fc391889df3557940fbe"
+          "sha256": "f8f861feeb0cfcb9d3ef8b428f6bbb1325ff0c815737a728fb866b23ca074a01"
         },
         "mistral-ai": {
           "archive_member": "data/providers/mistral-ai.yaml",
@@ -1001,7 +996,7 @@
         },
         "moonshot-ai": {
           "archive_member": "data/providers/moonshot-ai.yaml",
-          "sha256": "e5cf4931bf54732748c4f703d3d71aeaeb89dba480eb25d7c45a62108c18f4a7"
+          "sha256": "e31cfa3b19c94dc79abe6feb2c7a6d278a32003fa032dea3b95f5fe41ee61e44"
         },
         "novita-ai": {
           "archive_member": "data/providers/novita-ai.yaml",
@@ -1017,7 +1012,7 @@
         },
         "openai": {
           "archive_member": "data/providers/openai.yaml",
-          "sha256": "6a31f288fe7ba6dcf4fd533b25530f3c3a2b1b56ac79ba5e4fe67f4e1726319f"
+          "sha256": "391a2aaeb40cf981be2a81c28f1c29e8bc2171082423b45cd06e2cb73b69fee4"
         },
         "openart": {
           "archive_member": "data/providers/openart.yaml",
@@ -1025,7 +1020,7 @@
         },
         "openclaw": {
           "archive_member": "data/providers/openclaw.yaml",
-          "sha256": "83be5a74b56909c745f273574561d3d303d5f3d7151618efd462bf08ef5c9c33"
+          "sha256": "5fafbac24139a72436bdbf28e65f0b975fbaf3ccc147ef5c2e4acda9c9054ba5"
         },
         "opencode": {
           "archive_member": "data/providers/opencode.yaml",
@@ -1034,6 +1029,10 @@
         "openrouter": {
           "archive_member": "data/providers/openrouter.yaml",
           "sha256": "784372a11afce6f373d6ff6d92bd7a2dc76bee13de320c3aaaae623ba55a6d5a"
+        },
+        "openspec": {
+          "archive_member": "data/providers/openspec.yaml",
+          "sha256": "91b89b8d54050eac0fdafd820943404d608f62d76a85055a7c814d5e60de61a7"
         },
         "otter-ai": {
           "archive_member": "data/providers/otter-ai.yaml",
@@ -1079,6 +1078,14 @@
           "archive_member": "data/providers/runway.yaml",
           "sha256": "c191527612ba57ab270fdcb80dc2c4ab2c8baddd3c575f95a90e3f3e76225acc"
         },
+        "rwkv": {
+          "archive_member": "data/providers/rwkv.yaml",
+          "sha256": "98cc295e0aefd4b32ded30b678bdc4ba90f69905d28916d7af49a59ca39a91b9"
+        },
+        "sensenova": {
+          "archive_member": "data/providers/sensenova.yaml",
+          "sha256": "4bb4f1ee1ae081e33d8fe421186f5402952b7d62eeffad5b0b418873eeee3bfd"
+        },
         "siliconflow": {
           "archive_member": "data/providers/siliconflow.yaml",
           "sha256": "c01c55a44d8670ec76b6d22c814e52686b5b33c2d6a9e5602f6fafe8f6172bc0"
@@ -1102,6 +1109,10 @@
         "synthesia": {
           "archive_member": "data/providers/synthesia.yaml",
           "sha256": "9331af9942d6eb68f28cd59dc7085e9f09a5ef37a0d36b31fd5f36733e14e6e8"
+        },
+        "tabbit": {
+          "archive_member": "data/providers/tabbit.yaml",
+          "sha256": "6f3e4963ea4c6f039085de9834a908013fe0f8d30a8bdd1eb82bcfa895a06fe1"
         },
         "tabnine": {
           "archive_member": "data/providers/tabnine.yaml",
@@ -1181,7 +1192,10 @@
           "alibaba-ai",
           "amazon-q",
           "anthropic",
+          "anythingllm",
+          "artificial-analysis",
           "augment-code",
+          "baichuan-ai",
           "baidu-ai",
           "black-forest-labs",
           "bolt",
@@ -1194,10 +1208,12 @@
           "cline",
           "clipdrop",
           "cloudflare-ai",
+          "codebuddy",
           "coderabbit",
           "cohere",
           "comfyui",
           "command-code",
+          "context7",
           "continue",
           "copilot",
           "crewai",
@@ -1230,8 +1246,10 @@
           "jetbrains-ai",
           "kilo",
           "kiro",
+          "kling-ai",
           "langchain",
           "leonardo-ai",
+          "liblib",
           "lmarena",
           "lmstudio",
           "longcat",
@@ -1240,6 +1258,8 @@
           "luma-ai",
           "manus",
           "meta-ai",
+          "metaso",
+          "miaoda",
           "midjourney",
           "minimax",
           "mistral-ai",
@@ -1253,6 +1273,7 @@
           "openclaw",
           "opencode",
           "openrouter",
+          "openspec",
           "otter-ai",
           "perplexity",
           "phind",
@@ -1264,12 +1285,15 @@
           "replicate",
           "replit",
           "runway",
+          "rwkv",
+          "sensenova",
           "siliconflow",
           "sourcegraph",
           "stability-ai",
           "stepfun",
           "suno",
           "synthesia",
+          "tabbit",
           "tabnine",
           "tencent-ai",
           "together-ai",
@@ -1289,18 +1313,27 @@
         ],
         "ai-cn": [
           "alibaba-ai",
+          "baichuan-ai",
           "baidu-ai",
           "bytedance-ai-cn",
+          "codebuddy",
           "deepseek",
           "huawei-maas",
           "iflytek",
+          "kling-ai",
+          "liblib",
           "longcat",
+          "metaso",
+          "miaoda",
           "minimax",
           "modelscope",
           "moonshot-ai",
           "ppio",
+          "rwkv",
+          "sensenova",
           "siliconflow",
           "stepfun",
+          "tabbit",
           "tencent-ai",
           "volcengine-ai",
           "xiaomi-ai",
@@ -1313,6 +1346,8 @@
           "aihubmix",
           "amazon-q",
           "anthropic",
+          "anythingllm",
+          "artificial-analysis",
           "augment-code",
           "black-forest-labs",
           "bolt",
@@ -1328,6 +1363,7 @@
           "cohere",
           "comfyui",
           "command-code",
+          "context7",
           "continue",
           "copilot",
           "crewai",
@@ -1376,6 +1412,7 @@
           "openclaw",
           "opencode",
           "openrouter",
+          "openspec",
           "otter-ai",
           "perplexity",
           "phind",
@@ -1465,50 +1502,20 @@
           "windsurf"
         ]
       }
-    },
-    {
-      "id": "cn-additional-mrs",
-      "files": {
-        "direct-extra": {
-          "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.mrs",
-          "sha256": "09cfe85a69be61c9d49214784f93a299372ebc2603235e73a512d6e2d7a3f0cf"
-        }
-      },
-      "missing_categories": [],
-      "publish": true,
-      "outputs": [
-        "surge"
-      ],
-      "members": {}
-    },
-    {
-      "id": "wwqgtxx-direct-mrs",
-      "files": {
-        "direct-extra": {
-          "url": "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/direct.mrs",
-          "sha256": "bb25699f4179011574db32eff5b58449ad49cdbaa18176f68dd57771a672ed88"
-        }
-      },
-      "missing_categories": [],
-      "publish": true,
-      "outputs": [
-        "surge"
-      ],
-      "members": {}
     }
   ],
   "categories": {
     "geosite-ai-alibaba": {
       "status": "complete",
-      "rules": 16,
+      "rules": 18,
       "ruleset": "ruleset/geosite-ai-alibaba.list",
       "domainset": "domainset/geosite-ai-alibaba.txt",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-alibaba",
-          "entries": 16,
-          "added_entries": 16,
+          "entries": 18,
+          "added_entries": 18,
           "members": [
             "alibaba-ai"
           ]
@@ -1519,7 +1526,7 @@
     },
     "geosite-ai-all": {
       "status": "complete",
-      "rules": 472,
+      "rules": 508,
       "ruleset": "ruleset/geosite-ai-all.list",
       "script": "scripts/srs-regex-4755eea1712abbf7.js",
       "script_name": "srs-regex-4755eea1712abbf7",
@@ -1531,8 +1538,8 @@
         {
           "id": "vpsdance-ai",
           "category": "ai-all",
-          "entries": 472,
-          "added_entries": 472,
+          "entries": 508,
+          "added_entries": 508,
           "members": [
             "302-ai",
             "adobe-firefly",
@@ -1540,7 +1547,10 @@
             "alibaba-ai",
             "amazon-q",
             "anthropic",
+            "anythingllm",
+            "artificial-analysis",
             "augment-code",
+            "baichuan-ai",
             "baidu-ai",
             "black-forest-labs",
             "bolt",
@@ -1553,10 +1563,12 @@
             "cline",
             "clipdrop",
             "cloudflare-ai",
+            "codebuddy",
             "coderabbit",
             "cohere",
             "comfyui",
             "command-code",
+            "context7",
             "continue",
             "copilot",
             "crewai",
@@ -1589,8 +1601,10 @@
             "jetbrains-ai",
             "kilo",
             "kiro",
+            "kling-ai",
             "langchain",
             "leonardo-ai",
+            "liblib",
             "lmarena",
             "lmstudio",
             "longcat",
@@ -1599,6 +1613,8 @@
             "luma-ai",
             "manus",
             "meta-ai",
+            "metaso",
+            "miaoda",
             "midjourney",
             "minimax",
             "mistral-ai",
@@ -1612,6 +1628,7 @@
             "openclaw",
             "opencode",
             "openrouter",
+            "openspec",
             "otter-ai",
             "perplexity",
             "phind",
@@ -1623,12 +1640,15 @@
             "replicate",
             "replit",
             "runway",
+            "rwkv",
+            "sensenova",
             "siliconflow",
             "sourcegraph",
             "stability-ai",
             "stepfun",
             "suno",
             "synthesia",
+            "tabbit",
             "tabnine",
             "tencent-ai",
             "together-ai",
@@ -1678,12 +1698,10 @@
       "domainset": "domainset/geosite-ai-anthropic.txt",
       "contributions": [
         {
-          "id": "sagernet-anthropic",
+          "id": "metacubex",
           "category": "anthropic",
           "entries": 21,
-          "added_entries": 21,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-anthropic.srs",
-          "sha256": "0d46edd90f2eed3e33734fbb2b4ec873f6e7829b484f55368e3f9141263254b7"
+          "added_entries": 21
         }
       ],
       "source_mode": "first",
@@ -1691,15 +1709,15 @@
     },
     "geosite-ai-baidu": {
       "status": "complete",
-      "rules": 3,
+      "rules": 4,
       "ruleset": "ruleset/geosite-ai-baidu.list",
       "domainset": "domainset/geosite-ai-baidu.txt",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-baidu",
-          "entries": 3,
-          "added_entries": 3,
+          "entries": 4,
+          "added_entries": 4,
           "members": [
             "baidu-ai"
           ]
@@ -1710,15 +1728,15 @@
     },
     "geosite-ai-bytedance": {
       "status": "complete",
-      "rules": 35,
+      "rules": 36,
       "ruleset": "ruleset/geosite-ai-bytedance.list",
       "domainset": "domainset/geosite-ai-bytedance.txt",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-bytedance",
-          "entries": 35,
-          "added_entries": 35,
+          "entries": 36,
+          "added_entries": 36,
           "members": [
             "bytedance-ai",
             "bytedance-ai-cn"
@@ -1730,29 +1748,38 @@
     },
     "geosite-ai-cn": {
       "status": "complete",
-      "rules": 101,
+      "rules": 127,
       "ruleset": "ruleset/geosite-ai-cn.list",
       "domainset": "domainset/geosite-ai-cn.txt",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-cn",
-          "entries": 101,
-          "added_entries": 101,
+          "entries": 127,
+          "added_entries": 127,
           "members": [
             "alibaba-ai",
+            "baichuan-ai",
             "baidu-ai",
             "bytedance-ai-cn",
+            "codebuddy",
             "deepseek",
             "huawei-maas",
             "iflytek",
+            "kling-ai",
+            "liblib",
             "longcat",
+            "metaso",
+            "miaoda",
             "minimax",
             "modelscope",
             "moonshot-ai",
             "ppio",
+            "rwkv",
+            "sensenova",
             "siliconflow",
             "stepfun",
+            "tabbit",
             "tencent-ai",
             "volcengine-ai",
             "xiaomi-ai",
@@ -1878,15 +1905,15 @@
     },
     "geosite-ai-minimax": {
       "status": "complete",
-      "rules": 4,
+      "rules": 6,
       "ruleset": "ruleset/geosite-ai-minimax.list",
       "domainset": "domainset/geosite-ai-minimax.txt",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-minimax",
-          "entries": 4,
-          "added_entries": 4,
+          "entries": 6,
+          "added_entries": 6,
           "members": [
             "minimax"
           ]
@@ -1935,7 +1962,7 @@
     },
     "geosite-ai-openai": {
       "status": "complete",
-      "rules": 50,
+      "rules": 52,
       "ruleset": "ruleset/geosite-ai-openai.list",
       "script": "scripts/srs-regex-245c8575054aa1d4.js",
       "script_name": "srs-regex-245c8575054aa1d4",
@@ -1947,8 +1974,8 @@
         {
           "id": "vpsdance-ai",
           "category": "ai-openai",
-          "entries": 50,
-          "added_entries": 50,
+          "entries": 52,
+          "added_entries": 52,
           "members": [
             "openai"
           ]
@@ -2053,16 +2080,15 @@
     },
     "geosite-apple": {
       "status": "complete",
-      "rules": 1667,
+      "rules": 1673,
       "ruleset": "ruleset/geosite-apple.list",
+      "domainset": "domainset/geosite-apple.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "apple",
-          "entries": 1667,
-          "added_entries": 1667,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-apple.srs",
-          "sha256": "db8d8b83d9720cca46bd594f54a7715cb8ecd20ba9c8c4975ba81fe385000e83"
+          "entries": 1673,
+          "added_entries": 1673
         }
       ],
       "source_mode": "first",
@@ -2075,12 +2101,10 @@
       "domainset": "domainset/geosite-apple@cn.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "apple@cn",
           "entries": 304,
-          "added_entries": 304,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-apple%40cn.srs",
-          "sha256": "02b99587e3ecf6788d4a34342430ef78e96296574cc110c5ccc526957f7311ed"
+          "added_entries": 304
         }
       ],
       "source_mode": "first",
@@ -2088,68 +2112,30 @@
     },
     "geosite-cn": {
       "status": "complete",
-      "rules": 9725,
+      "rules": 110177,
       "ruleset": "ruleset/geosite-cn.list",
-      "script": "scripts/srs-regex-37d00eb58f97e30b.js",
-      "script_name": "srs-regex-37d00eb58f97e30b",
-      "requires_module": "regex-support.sgmodule",
-      "regex_patterns": [
-        "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
-        "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
-        "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
-        "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
-      ],
+      "domainset": "domainset/geosite-cn.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "cn",
-          "entries": 9725,
-          "added_entries": 9725,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs",
-          "sha256": "3b3e2dc000c1e4a958cc7baeacee7d4118f71e2c5eb1d99670408b644f3d8c01"
+          "entries": 110177,
+          "added_entries": 110177
         }
       ],
       "source_mode": "first",
       "source_selection": "default"
     },
-    "direct-extra": {
-      "status": "complete",
-      "rules": 127167,
-      "ruleset": "ruleset/direct-extra.list",
-      "domainset": "domainset/direct-extra.txt",
-      "contributions": [
-        {
-          "id": "cn-additional-mrs",
-          "category": "direct-extra",
-          "entries": 44611,
-          "added_entries": 44611,
-          "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.mrs",
-          "sha256": "09cfe85a69be61c9d49214784f93a299372ebc2603235e73a512d6e2d7a3f0cf"
-        },
-        {
-          "id": "wwqgtxx-direct-mrs",
-          "category": "direct-extra",
-          "entries": 108201,
-          "added_entries": 97399,
-          "url": "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/direct.mrs",
-          "sha256": "bb25699f4179011574db32eff5b58449ad49cdbaa18176f68dd57771a672ed88"
-        }
-      ],
-      "source_mode": "merge",
-      "source_selection": "default"
-    },
     "geosite-disney": {
       "status": "complete",
-      "rules": 224,
+      "rules": 226,
       "ruleset": "ruleset/geosite-disney.list",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "disney",
-          "entries": 223,
-          "added_entries": 223,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-disney.srs",
-          "sha256": "b01c1c77d0c38dd5cbb14ed4c58c16ac53fa5db28519d6f24790cdbe127b2bf7"
+          "entries": 225,
+          "added_entries": 225
         }
       ],
       "source_mode": "first",
@@ -2191,7 +2177,7 @@
     },
     "geosite-geolocation-!cn": {
       "status": "complete",
-      "rules": 24476,
+      "rules": 27414,
       "ruleset": "ruleset/geosite-geolocation-!cn.list",
       "script": "scripts/srs-regex-e8071294e76010b8.js",
       "script_name": "srs-regex-e8071294e76010b8",
@@ -2208,12 +2194,10 @@
       ],
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "geolocation-!cn",
-          "entries": 24067,
-          "added_entries": 24067,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-%21cn.srs",
-          "sha256": "96576bd83f6204b400e61d0dd9fb95be602e3818935e66acd59fbd5c51e5c3a4"
+          "entries": 27005,
+          "added_entries": 27005
         }
       ],
       "source_mode": "first",
@@ -2221,25 +2205,14 @@
     },
     "geosite-geolocation-cn": {
       "status": "complete",
-      "rules": 9724,
+      "rules": 5589,
       "ruleset": "ruleset/geosite-geolocation-cn.list",
-      "script": "scripts/srs-regex-7bdbc02ad7a4e3a2.js",
-      "script_name": "srs-regex-7bdbc02ad7a4e3a2",
-      "requires_module": "regex-support.sgmodule",
-      "regex_patterns": [
-        "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
-        "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
-        "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
-        "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
-      ],
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "geolocation-cn",
-          "entries": 9724,
-          "added_entries": 9724,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-          "sha256": "9e8e9717aa033deebdd6ec7d1ac308a583fe8b9fb6cc0c7428f6dc512f107392"
+          "entries": 5586,
+          "added_entries": 5586
         }
       ],
       "source_mode": "first",
@@ -2247,17 +2220,15 @@
     },
     "geosite-github": {
       "status": "complete",
-      "rules": 64,
+      "rules": 66,
       "ruleset": "ruleset/geosite-github.list",
       "domainset": "domainset/geosite-github.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "github",
-          "entries": 64,
-          "added_entries": 64,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs",
-          "sha256": "ed1f4ab72e375af86630d9797bcc533ac0026435da8649a888fd2eaf54d58886"
+          "entries": 66,
+          "added_entries": 66
         }
       ],
       "source_mode": "first",
@@ -2265,7 +2236,7 @@
     },
     "geosite-google": {
       "status": "complete",
-      "rules": 943,
+      "rules": 1089,
       "ruleset": "ruleset/geosite-google.list",
       "script": "scripts/srs-regex-c655c4ba98a68fbf.js",
       "script_name": "srs-regex-c655c4ba98a68fbf",
@@ -2276,12 +2247,10 @@
       ],
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "google",
-          "entries": 944,
-          "added_entries": 944,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs",
-          "sha256": "f768416f8b07568a0f92ed004732f3ebec335240b75833839758a770f070bc7e"
+          "entries": 1090,
+          "added_entries": 1090
         }
       ],
       "source_mode": "first",
@@ -2291,14 +2260,13 @@
       "status": "complete",
       "rules": 65,
       "ruleset": "ruleset/geosite-hbo.list",
+      "domainset": "domainset/geosite-hbo.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "hbo",
           "entries": 65,
-          "added_entries": 65,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-hbo.srs",
-          "sha256": "911a0c50a77f58acd98ee4752afa27899e88887d151c1cfe1542feddb0729b7c"
+          "added_entries": 65
         }
       ],
       "source_mode": "first",
@@ -2306,16 +2274,14 @@
     },
     "geosite-microsoft": {
       "status": "complete",
-      "rules": 713,
+      "rules": 761,
       "ruleset": "ruleset/geosite-microsoft.list",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "microsoft",
-          "entries": 713,
-          "added_entries": 713,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-microsoft.srs",
-          "sha256": "cae8a59a63d23e021df880b38041653a009c35ac2ad7be94e41f3921b3bb4eed"
+          "entries": 761,
+          "added_entries": 761
         }
       ],
       "source_mode": "first",
@@ -2328,12 +2294,10 @@
       "domainset": "domainset/geosite-microsoft@cn.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "microsoft@cn",
           "entries": 189,
-          "added_entries": 189,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-microsoft%40cn.srs",
-          "sha256": "1146540413a651e5f894ed0c10ea8f5e964103bf2341d7f0812a3a872c94928d"
+          "added_entries": 189
         }
       ],
       "source_mode": "first",
@@ -2345,12 +2309,10 @@
       "ruleset": "ruleset/geosite-netflix.list",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "netflix",
           "entries": 28,
-          "added_entries": 28,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-netflix.srs",
-          "sha256": "2ee5056e380a6cd35cbfc8a5142147db3e0b20acc4393ed49a8d1a29e076f652"
+          "added_entries": 28
         }
       ],
       "source_mode": "first",
@@ -2363,12 +2325,10 @@
       "domainset": "domainset/geosite-paypal.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "paypal",
           "entries": 245,
-          "added_entries": 245,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-paypal.srs",
-          "sha256": "ccac37ea4efe9de6f90bb1cc78003c49665283d65c548144880a7aaf97fc01e4"
+          "added_entries": 245
         }
       ],
       "source_mode": "first",
@@ -2381,12 +2341,10 @@
       "domainset": "domainset/geosite-paypal@cn.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "paypal@cn",
           "entries": 12,
-          "added_entries": 12,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-paypal%40cn.srs",
-          "sha256": "143aec5ccf5c8ac25b386759d8aca1b1d7f0c85f9c35d7b71695da00d72eaff0"
+          "added_entries": 12
         }
       ],
       "source_mode": "first",
@@ -2399,12 +2357,10 @@
       "domainset": "domainset/geosite-reddit.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "reddit",
           "entries": 12,
-          "added_entries": 12,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-reddit.srs",
-          "sha256": "b80f4adbdb8f131c9ff94b107bfbef2ca9fe3c9b5256b597973a4bde0624a72c"
+          "added_entries": 12
         }
       ],
       "source_mode": "first",
@@ -2417,12 +2373,10 @@
       "domainset": "domainset/geosite-steam.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "steam",
           "entries": 61,
-          "added_entries": 61,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-steam.srs",
-          "sha256": "33d52b5765f38beb3018aa17ff1e224bffe498890037e06c159421b56a41ec7d"
+          "added_entries": 61
         }
       ],
       "source_mode": "first",
@@ -2430,17 +2384,15 @@
     },
     "geosite-steam@cn": {
       "status": "complete",
-      "rules": 17,
+      "rules": 19,
       "ruleset": "ruleset/geosite-steam@cn.list",
       "domainset": "domainset/geosite-steam@cn.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "steam@cn",
-          "entries": 17,
-          "added_entries": 17,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-steam%40cn.srs",
-          "sha256": "f41f2725ded1be9388b188b930e572a303417de4e66ebb275a67e89e979b6110"
+          "entries": 19,
+          "added_entries": 19
         }
       ],
       "source_mode": "first",
@@ -2453,12 +2405,10 @@
       "domainset": "domainset/geosite-telegram.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "telegram",
           "entries": 21,
-          "added_entries": 21,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-telegram.srs",
-          "sha256": "df9790ad68a8e9f9f586ce3658e0b68c1f06486af110f777988ff438d72f8001"
+          "added_entries": 21
         }
       ],
       "source_mode": "first",
@@ -2468,14 +2418,13 @@
       "status": "complete",
       "rules": 179,
       "ruleset": "ruleset/geosite-youtube.list",
+      "domainset": "domainset/geosite-youtube.txt",
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "youtube",
           "entries": 179,
-          "added_entries": 179,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-youtube.srs",
-          "sha256": "39795888360308fe9d05bcaf55294ee36a62761b7c0eb86c0e837a59b3f439d3"
+          "added_entries": 179
         }
       ],
       "source_mode": "first",
@@ -2493,12 +2442,10 @@
       ],
       "contributions": [
         {
-          "id": "sagernet",
+          "id": "metacubex",
           "category": "category-ai-!cn",
           "entries": 251,
-          "added_entries": 251,
-          "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ai-%21cn.srs",
-          "sha256": "a46acce22b94be6a906c6ac3fa674151b8fa7e87b2cbf9b969cbe883a093e7a3"
+          "added_entries": 251
         }
       ],
       "source_mode": "first",
@@ -2510,21 +2457,21 @@
     "surge": {
       "mode": "native",
       "source_mode": "first",
-      "complete": 45,
+      "complete": 44,
       "unsupported": 0,
       "with_skipped": 0,
       "categories": {
         "geosite-ai-alibaba": {
           "status": "complete",
-          "rules": 16,
+          "rules": 18,
           "ruleset": "ruleset/geosite-ai-alibaba.list",
           "domainset": "domainset/geosite-ai-alibaba.txt",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-alibaba",
-              "entries": 16,
-              "added_entries": 16,
+              "entries": 18,
+              "added_entries": 18,
               "members": [
                 "alibaba-ai"
               ]
@@ -2535,7 +2482,7 @@
         },
         "geosite-ai-all": {
           "status": "complete",
-          "rules": 472,
+          "rules": 508,
           "ruleset": "ruleset/geosite-ai-all.list",
           "script": "scripts/srs-regex-4755eea1712abbf7.js",
           "script_name": "srs-regex-4755eea1712abbf7",
@@ -2547,8 +2494,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-all",
-              "entries": 472,
-              "added_entries": 472,
+              "entries": 508,
+              "added_entries": 508,
               "members": [
                 "302-ai",
                 "adobe-firefly",
@@ -2556,7 +2503,10 @@
                 "alibaba-ai",
                 "amazon-q",
                 "anthropic",
+                "anythingllm",
+                "artificial-analysis",
                 "augment-code",
+                "baichuan-ai",
                 "baidu-ai",
                 "black-forest-labs",
                 "bolt",
@@ -2569,10 +2519,12 @@
                 "cline",
                 "clipdrop",
                 "cloudflare-ai",
+                "codebuddy",
                 "coderabbit",
                 "cohere",
                 "comfyui",
                 "command-code",
+                "context7",
                 "continue",
                 "copilot",
                 "crewai",
@@ -2605,8 +2557,10 @@
                 "jetbrains-ai",
                 "kilo",
                 "kiro",
+                "kling-ai",
                 "langchain",
                 "leonardo-ai",
+                "liblib",
                 "lmarena",
                 "lmstudio",
                 "longcat",
@@ -2615,6 +2569,8 @@
                 "luma-ai",
                 "manus",
                 "meta-ai",
+                "metaso",
+                "miaoda",
                 "midjourney",
                 "minimax",
                 "mistral-ai",
@@ -2628,6 +2584,7 @@
                 "openclaw",
                 "opencode",
                 "openrouter",
+                "openspec",
                 "otter-ai",
                 "perplexity",
                 "phind",
@@ -2639,12 +2596,15 @@
                 "replicate",
                 "replit",
                 "runway",
+                "rwkv",
+                "sensenova",
                 "siliconflow",
                 "sourcegraph",
                 "stability-ai",
                 "stepfun",
                 "suno",
                 "synthesia",
+                "tabbit",
                 "tabnine",
                 "tencent-ai",
                 "together-ai",
@@ -2694,12 +2654,10 @@
           "domainset": "domainset/geosite-ai-anthropic.txt",
           "contributions": [
             {
-              "id": "sagernet-anthropic",
+              "id": "metacubex",
               "category": "anthropic",
               "entries": 21,
-              "added_entries": 21,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-anthropic.srs",
-              "sha256": "0d46edd90f2eed3e33734fbb2b4ec873f6e7829b484f55368e3f9141263254b7"
+              "added_entries": 21
             }
           ],
           "source_mode": "first",
@@ -2707,15 +2665,15 @@
         },
         "geosite-ai-baidu": {
           "status": "complete",
-          "rules": 3,
+          "rules": 4,
           "ruleset": "ruleset/geosite-ai-baidu.list",
           "domainset": "domainset/geosite-ai-baidu.txt",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-baidu",
-              "entries": 3,
-              "added_entries": 3,
+              "entries": 4,
+              "added_entries": 4,
               "members": [
                 "baidu-ai"
               ]
@@ -2726,15 +2684,15 @@
         },
         "geosite-ai-bytedance": {
           "status": "complete",
-          "rules": 35,
+          "rules": 36,
           "ruleset": "ruleset/geosite-ai-bytedance.list",
           "domainset": "domainset/geosite-ai-bytedance.txt",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-bytedance",
-              "entries": 35,
-              "added_entries": 35,
+              "entries": 36,
+              "added_entries": 36,
               "members": [
                 "bytedance-ai",
                 "bytedance-ai-cn"
@@ -2746,29 +2704,38 @@
         },
         "geosite-ai-cn": {
           "status": "complete",
-          "rules": 101,
+          "rules": 127,
           "ruleset": "ruleset/geosite-ai-cn.list",
           "domainset": "domainset/geosite-ai-cn.txt",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-cn",
-              "entries": 101,
-              "added_entries": 101,
+              "entries": 127,
+              "added_entries": 127,
               "members": [
                 "alibaba-ai",
+                "baichuan-ai",
                 "baidu-ai",
                 "bytedance-ai-cn",
+                "codebuddy",
                 "deepseek",
                 "huawei-maas",
                 "iflytek",
+                "kling-ai",
+                "liblib",
                 "longcat",
+                "metaso",
+                "miaoda",
                 "minimax",
                 "modelscope",
                 "moonshot-ai",
                 "ppio",
+                "rwkv",
+                "sensenova",
                 "siliconflow",
                 "stepfun",
+                "tabbit",
                 "tencent-ai",
                 "volcengine-ai",
                 "xiaomi-ai",
@@ -2894,15 +2861,15 @@
         },
         "geosite-ai-minimax": {
           "status": "complete",
-          "rules": 4,
+          "rules": 6,
           "ruleset": "ruleset/geosite-ai-minimax.list",
           "domainset": "domainset/geosite-ai-minimax.txt",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-minimax",
-              "entries": 4,
-              "added_entries": 4,
+              "entries": 6,
+              "added_entries": 6,
               "members": [
                 "minimax"
               ]
@@ -2951,7 +2918,7 @@
         },
         "geosite-ai-openai": {
           "status": "complete",
-          "rules": 50,
+          "rules": 52,
           "ruleset": "ruleset/geosite-ai-openai.list",
           "script": "scripts/srs-regex-245c8575054aa1d4.js",
           "script_name": "srs-regex-245c8575054aa1d4",
@@ -2963,8 +2930,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-openai",
-              "entries": 50,
-              "added_entries": 50,
+              "entries": 52,
+              "added_entries": 52,
               "members": [
                 "openai"
               ]
@@ -3069,16 +3036,15 @@
         },
         "geosite-apple": {
           "status": "complete",
-          "rules": 1667,
+          "rules": 1673,
           "ruleset": "ruleset/geosite-apple.list",
+          "domainset": "domainset/geosite-apple.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "apple",
-              "entries": 1667,
-              "added_entries": 1667,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-apple.srs",
-              "sha256": "db8d8b83d9720cca46bd594f54a7715cb8ecd20ba9c8c4975ba81fe385000e83"
+              "entries": 1673,
+              "added_entries": 1673
             }
           ],
           "source_mode": "first",
@@ -3091,12 +3057,10 @@
           "domainset": "domainset/geosite-apple@cn.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "apple@cn",
               "entries": 304,
-              "added_entries": 304,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-apple%40cn.srs",
-              "sha256": "02b99587e3ecf6788d4a34342430ef78e96296574cc110c5ccc526957f7311ed"
+              "added_entries": 304
             }
           ],
           "source_mode": "first",
@@ -3104,68 +3068,30 @@
         },
         "geosite-cn": {
           "status": "complete",
-          "rules": 9725,
+          "rules": 110177,
           "ruleset": "ruleset/geosite-cn.list",
-          "script": "scripts/srs-regex-37d00eb58f97e30b.js",
-          "script_name": "srs-regex-37d00eb58f97e30b",
-          "requires_module": "regex-support.sgmodule",
-          "regex_patterns": [
-            "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
-            "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
-            "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
-            "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
-          ],
+          "domainset": "domainset/geosite-cn.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "cn",
-              "entries": 9725,
-              "added_entries": 9725,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs",
-              "sha256": "3b3e2dc000c1e4a958cc7baeacee7d4118f71e2c5eb1d99670408b644f3d8c01"
+              "entries": 110177,
+              "added_entries": 110177
             }
           ],
           "source_mode": "first",
           "source_selection": "default"
         },
-        "direct-extra": {
-          "status": "complete",
-          "rules": 127167,
-          "ruleset": "ruleset/direct-extra.list",
-          "domainset": "domainset/direct-extra.txt",
-          "contributions": [
-            {
-              "id": "cn-additional-mrs",
-              "category": "direct-extra",
-              "entries": 44611,
-              "added_entries": 44611,
-              "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.mrs",
-              "sha256": "09cfe85a69be61c9d49214784f93a299372ebc2603235e73a512d6e2d7a3f0cf"
-            },
-            {
-              "id": "wwqgtxx-direct-mrs",
-              "category": "direct-extra",
-              "entries": 108201,
-              "added_entries": 97399,
-              "url": "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/direct.mrs",
-              "sha256": "bb25699f4179011574db32eff5b58449ad49cdbaa18176f68dd57771a672ed88"
-            }
-          ],
-          "source_mode": "merge",
-          "source_selection": "default"
-        },
         "geosite-disney": {
           "status": "complete",
-          "rules": 224,
+          "rules": 226,
           "ruleset": "ruleset/geosite-disney.list",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "disney",
-              "entries": 223,
-              "added_entries": 223,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-disney.srs",
-              "sha256": "b01c1c77d0c38dd5cbb14ed4c58c16ac53fa5db28519d6f24790cdbe127b2bf7"
+              "entries": 225,
+              "added_entries": 225
             }
           ],
           "source_mode": "first",
@@ -3207,7 +3133,7 @@
         },
         "geosite-geolocation-!cn": {
           "status": "complete",
-          "rules": 24476,
+          "rules": 27414,
           "ruleset": "ruleset/geosite-geolocation-!cn.list",
           "script": "scripts/srs-regex-e8071294e76010b8.js",
           "script_name": "srs-regex-e8071294e76010b8",
@@ -3224,12 +3150,10 @@
           ],
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "geolocation-!cn",
-              "entries": 24067,
-              "added_entries": 24067,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-%21cn.srs",
-              "sha256": "96576bd83f6204b400e61d0dd9fb95be602e3818935e66acd59fbd5c51e5c3a4"
+              "entries": 27005,
+              "added_entries": 27005
             }
           ],
           "source_mode": "first",
@@ -3237,25 +3161,14 @@
         },
         "geosite-geolocation-cn": {
           "status": "complete",
-          "rules": 9724,
+          "rules": 5589,
           "ruleset": "ruleset/geosite-geolocation-cn.list",
-          "script": "scripts/srs-regex-7bdbc02ad7a4e3a2.js",
-          "script_name": "srs-regex-7bdbc02ad7a4e3a2",
-          "requires_module": "regex-support.sgmodule",
-          "regex_patterns": [
-            "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
-            "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
-            "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
-            "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
-          ],
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "geolocation-cn",
-              "entries": 9724,
-              "added_entries": 9724,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-              "sha256": "9e8e9717aa033deebdd6ec7d1ac308a583fe8b9fb6cc0c7428f6dc512f107392"
+              "entries": 5586,
+              "added_entries": 5586
             }
           ],
           "source_mode": "first",
@@ -3263,17 +3176,15 @@
         },
         "geosite-github": {
           "status": "complete",
-          "rules": 64,
+          "rules": 66,
           "ruleset": "ruleset/geosite-github.list",
           "domainset": "domainset/geosite-github.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "github",
-              "entries": 64,
-              "added_entries": 64,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs",
-              "sha256": "ed1f4ab72e375af86630d9797bcc533ac0026435da8649a888fd2eaf54d58886"
+              "entries": 66,
+              "added_entries": 66
             }
           ],
           "source_mode": "first",
@@ -3281,7 +3192,7 @@
         },
         "geosite-google": {
           "status": "complete",
-          "rules": 943,
+          "rules": 1089,
           "ruleset": "ruleset/geosite-google.list",
           "script": "scripts/srs-regex-c655c4ba98a68fbf.js",
           "script_name": "srs-regex-c655c4ba98a68fbf",
@@ -3292,12 +3203,10 @@
           ],
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "google",
-              "entries": 944,
-              "added_entries": 944,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs",
-              "sha256": "f768416f8b07568a0f92ed004732f3ebec335240b75833839758a770f070bc7e"
+              "entries": 1090,
+              "added_entries": 1090
             }
           ],
           "source_mode": "first",
@@ -3307,14 +3216,13 @@
           "status": "complete",
           "rules": 65,
           "ruleset": "ruleset/geosite-hbo.list",
+          "domainset": "domainset/geosite-hbo.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "hbo",
               "entries": 65,
-              "added_entries": 65,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-hbo.srs",
-              "sha256": "911a0c50a77f58acd98ee4752afa27899e88887d151c1cfe1542feddb0729b7c"
+              "added_entries": 65
             }
           ],
           "source_mode": "first",
@@ -3322,16 +3230,14 @@
         },
         "geosite-microsoft": {
           "status": "complete",
-          "rules": 713,
+          "rules": 761,
           "ruleset": "ruleset/geosite-microsoft.list",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "microsoft",
-              "entries": 713,
-              "added_entries": 713,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-microsoft.srs",
-              "sha256": "cae8a59a63d23e021df880b38041653a009c35ac2ad7be94e41f3921b3bb4eed"
+              "entries": 761,
+              "added_entries": 761
             }
           ],
           "source_mode": "first",
@@ -3344,12 +3250,10 @@
           "domainset": "domainset/geosite-microsoft@cn.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "microsoft@cn",
               "entries": 189,
-              "added_entries": 189,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-microsoft%40cn.srs",
-              "sha256": "1146540413a651e5f894ed0c10ea8f5e964103bf2341d7f0812a3a872c94928d"
+              "added_entries": 189
             }
           ],
           "source_mode": "first",
@@ -3361,12 +3265,10 @@
           "ruleset": "ruleset/geosite-netflix.list",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "netflix",
               "entries": 28,
-              "added_entries": 28,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-netflix.srs",
-              "sha256": "2ee5056e380a6cd35cbfc8a5142147db3e0b20acc4393ed49a8d1a29e076f652"
+              "added_entries": 28
             }
           ],
           "source_mode": "first",
@@ -3379,12 +3281,10 @@
           "domainset": "domainset/geosite-paypal.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "paypal",
               "entries": 245,
-              "added_entries": 245,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-paypal.srs",
-              "sha256": "ccac37ea4efe9de6f90bb1cc78003c49665283d65c548144880a7aaf97fc01e4"
+              "added_entries": 245
             }
           ],
           "source_mode": "first",
@@ -3397,12 +3297,10 @@
           "domainset": "domainset/geosite-paypal@cn.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "paypal@cn",
               "entries": 12,
-              "added_entries": 12,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-paypal%40cn.srs",
-              "sha256": "143aec5ccf5c8ac25b386759d8aca1b1d7f0c85f9c35d7b71695da00d72eaff0"
+              "added_entries": 12
             }
           ],
           "source_mode": "first",
@@ -3415,12 +3313,10 @@
           "domainset": "domainset/geosite-reddit.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "reddit",
               "entries": 12,
-              "added_entries": 12,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-reddit.srs",
-              "sha256": "b80f4adbdb8f131c9ff94b107bfbef2ca9fe3c9b5256b597973a4bde0624a72c"
+              "added_entries": 12
             }
           ],
           "source_mode": "first",
@@ -3433,12 +3329,10 @@
           "domainset": "domainset/geosite-steam.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "steam",
               "entries": 61,
-              "added_entries": 61,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-steam.srs",
-              "sha256": "33d52b5765f38beb3018aa17ff1e224bffe498890037e06c159421b56a41ec7d"
+              "added_entries": 61
             }
           ],
           "source_mode": "first",
@@ -3446,17 +3340,15 @@
         },
         "geosite-steam@cn": {
           "status": "complete",
-          "rules": 17,
+          "rules": 19,
           "ruleset": "ruleset/geosite-steam@cn.list",
           "domainset": "domainset/geosite-steam@cn.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "steam@cn",
-              "entries": 17,
-              "added_entries": 17,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-steam%40cn.srs",
-              "sha256": "f41f2725ded1be9388b188b930e572a303417de4e66ebb275a67e89e979b6110"
+              "entries": 19,
+              "added_entries": 19
             }
           ],
           "source_mode": "first",
@@ -3469,12 +3361,10 @@
           "domainset": "domainset/geosite-telegram.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "telegram",
               "entries": 21,
-              "added_entries": 21,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-telegram.srs",
-              "sha256": "df9790ad68a8e9f9f586ce3658e0b68c1f06486af110f777988ff438d72f8001"
+              "added_entries": 21
             }
           ],
           "source_mode": "first",
@@ -3484,14 +3374,13 @@
           "status": "complete",
           "rules": 179,
           "ruleset": "ruleset/geosite-youtube.list",
+          "domainset": "domainset/geosite-youtube.txt",
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "youtube",
               "entries": 179,
-              "added_entries": 179,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-youtube.srs",
-              "sha256": "39795888360308fe9d05bcaf55294ee36a62761b7c0eb86c0e837a59b3f439d3"
+              "added_entries": 179
             }
           ],
           "source_mode": "first",
@@ -3509,12 +3398,10 @@
           ],
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "category-ai-!cn",
               "entries": 251,
-              "added_entries": 251,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ai-%21cn.srs",
-              "sha256": "a46acce22b94be6a906c6ac3fa674151b8fa7e87b2cbf9b969cbe883a093e7a3"
+              "added_entries": 251
             }
           ],
           "source_mode": "first",
@@ -3532,7 +3419,7 @@
       "categories": {
         "geosite-ai-alibaba": {
           "status": "complete",
-          "rules": 16,
+          "rules": 18,
           "files": [
             "anywhere/geosite-ai-alibaba.arrs"
           ],
@@ -3542,7 +3429,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 16,
+          "source_rules": 18,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -3567,8 +3454,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-alibaba",
-              "entries": 16,
-              "added_entries": 16,
+              "entries": 18,
+              "added_entries": 18,
               "members": [
                 "alibaba-ai"
               ]
@@ -3579,7 +3466,7 @@
         },
         "geosite-ai-all": {
           "status": "complete",
-          "rules": 470,
+          "rules": 495,
           "files": [
             "anywhere/geosite-ai-all.arrs"
           ],
@@ -3589,7 +3476,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 528,
+          "source_rules": 551,
           "skipped_rules": 26,
           "skipped": {
             "counts": {
@@ -3649,7 +3536,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 32,
+          "redundant_rules_removed": 30,
           "transformations": {
             "exact_domain_to_suffix": [
               "agent.xfyun.cn",
@@ -3673,7 +3560,6 @@
               "api.cloudflare.com",
               "api.hunyuan.cloud.tencent.com",
               "api.inferera.com",
-              "api.minimaxi.com",
               "api.modelarts-maas.com",
               "api.msn.com",
               "api.statsig.com",
@@ -3711,6 +3597,7 @@
               "developer.meta.com",
               "edgeservices.bing.com",
               "ernie.baidu.com",
+              "filecdn.minimax.chat",
               "forwarder.workos.com",
               "frontend-apps-multi-region.workos.com",
               "gateway.bingviz.microsoft.net",
@@ -3723,6 +3610,8 @@
               "images.workoscdn.com",
               "integrate.api.nvidia.com",
               "js.stripe.com",
+              "liblibai-online.liblib.cloud",
+              "liblibai-web-static.liblib.cloud",
               "llama.developer.meta.com",
               "location.microsoft.com",
               "maas-api.cn-huabei-1.xf-yun.com",
@@ -3766,6 +3655,7 @@
               "tokenplan.youdao.com",
               "webchannel-alkalimakersuite-pa.clients.google.com",
               "webchannel-alkalimakersuite-pa.clients6.google.com",
+              "wenxin.baidu.com",
               "workos.imgix.net",
               "xingchen-api.xf-yun.com",
               "xinghuo.xfyun.cn",
@@ -3774,7 +3664,7 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "ai-all",
               "entries": 251,
               "added_entries": 251,
@@ -3792,19 +3682,10 @@
               ]
             },
             {
-              "id": "metacubex",
-              "category": "ai-all",
-              "entries": 251,
-              "added_entries": 0,
-              "members": [
-                "category-ai-!cn"
-              ]
-            },
-            {
               "id": "vpsdance-ai",
               "category": "ai-all",
-              "entries": 472,
-              "added_entries": 277,
+              "entries": 508,
+              "added_entries": 300,
               "members": [
                 "302-ai",
                 "adobe-firefly",
@@ -3812,7 +3693,10 @@
                 "alibaba-ai",
                 "amazon-q",
                 "anthropic",
+                "anythingllm",
+                "artificial-analysis",
                 "augment-code",
+                "baichuan-ai",
                 "baidu-ai",
                 "black-forest-labs",
                 "bolt",
@@ -3825,10 +3709,12 @@
                 "cline",
                 "clipdrop",
                 "cloudflare-ai",
+                "codebuddy",
                 "coderabbit",
                 "cohere",
                 "comfyui",
                 "command-code",
+                "context7",
                 "continue",
                 "copilot",
                 "crewai",
@@ -3861,8 +3747,10 @@
                 "jetbrains-ai",
                 "kilo",
                 "kiro",
+                "kling-ai",
                 "langchain",
                 "leonardo-ai",
+                "liblib",
                 "lmarena",
                 "lmstudio",
                 "longcat",
@@ -3871,6 +3759,8 @@
                 "luma-ai",
                 "manus",
                 "meta-ai",
+                "metaso",
+                "miaoda",
                 "midjourney",
                 "minimax",
                 "mistral-ai",
@@ -3884,6 +3774,7 @@
                 "openclaw",
                 "opencode",
                 "openrouter",
+                "openspec",
                 "otter-ai",
                 "perplexity",
                 "phind",
@@ -3895,12 +3786,15 @@
                 "replicate",
                 "replit",
                 "runway",
+                "rwkv",
+                "sensenova",
                 "siliconflow",
                 "sourcegraph",
                 "stability-ai",
                 "stepfun",
                 "suno",
                 "synthesia",
+                "tabbit",
                 "tabnine",
                 "tencent-ai",
                 "together-ai",
@@ -4030,12 +3924,10 @@
           },
           "contributions": [
             {
-              "id": "sagernet-anthropic",
+              "id": "metacubex",
               "category": "anthropic",
               "entries": 21,
-              "added_entries": 21,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-anthropic.srs",
-              "sha256": "0d46edd90f2eed3e33734fbb2b4ec873f6e7829b484f55368e3f9141263254b7"
+              "added_entries": 21
             },
             {
               "id": "vpsdance-ai",
@@ -4052,7 +3944,7 @@
         },
         "geosite-ai-baidu": {
           "status": "complete",
-          "rules": 3,
+          "rules": 4,
           "files": [
             "anywhere/geosite-ai-baidu.arrs"
           ],
@@ -4062,7 +3954,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 3,
+          "source_rules": 4,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -4075,6 +3967,7 @@
             "exact_domain_to_suffix": [
               "ernie.baidu.com",
               "qianfan.baidubce.com",
+              "wenxin.baidu.com",
               "yiyan.baidu.com"
             ]
           },
@@ -4082,8 +3975,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-baidu",
-              "entries": 3,
-              "added_entries": 3,
+              "entries": 4,
+              "added_entries": 4,
               "members": [
                 "baidu-ai"
               ]
@@ -4094,7 +3987,7 @@
         },
         "geosite-ai-bytedance": {
           "status": "complete",
-          "rules": 34,
+          "rules": 35,
           "files": [
             "anywhere/geosite-ai-bytedance.arrs"
           ],
@@ -4104,7 +3997,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 35,
+          "source_rules": 36,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -4120,8 +4013,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-bytedance",
-              "entries": 35,
-              "added_entries": 35,
+              "entries": 36,
+              "added_entries": 36,
               "members": [
                 "bytedance-ai",
                 "bytedance-ai-cn"
@@ -4133,7 +4026,7 @@
         },
         "geosite-ai-cn": {
           "status": "complete",
-          "rules": 101,
+          "rules": 127,
           "files": [
             "anywhere/geosite-ai-cn.arrs"
           ],
@@ -4143,7 +4036,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 101,
+          "source_rules": 127,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -4159,9 +4052,6 @@
               "aicloud-fe.ydstatic.com",
               "api-inference.modelscope.ai",
               "api.hunyuan.cloud.tencent.com",
-              "api.kimi.ai",
-              "api.minimax.io",
-              "api.minimaxi.com",
               "api.modelarts-maas.com",
               "ark.cn-beijing.volces.com",
               "bailian.console.aliyun.com",
@@ -4169,7 +4059,10 @@
               "dashscope-intl.aliyuncs.com",
               "dashscope.aliyuncs.com",
               "ernie.baidu.com",
+              "filecdn.minimax.chat",
               "hunyuan.tencentcloudapi.com",
+              "liblibai-online.liblib.cloud",
+              "liblibai-web-static.liblib.cloud",
               "maas-api.cn-huabei-1.xf-yun.com",
               "maas-coding-api.cn-huabei-1.xf-yun.com",
               "maas-token-api-lac.xf-yun.com",
@@ -4191,6 +4084,7 @@
               "tokenhub-intl.tencentmaas.com",
               "tokenhub.tencentmaas.com",
               "tokenplan.youdao.com",
+              "wenxin.baidu.com",
               "xingchen-api.xf-yun.com",
               "xinghuo.xfyun.cn",
               "yiyan.baidu.com"
@@ -4200,22 +4094,31 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-cn",
-              "entries": 101,
-              "added_entries": 101,
+              "entries": 127,
+              "added_entries": 127,
               "members": [
                 "alibaba-ai",
+                "baichuan-ai",
                 "baidu-ai",
                 "bytedance-ai-cn",
+                "codebuddy",
                 "deepseek",
                 "huawei-maas",
                 "iflytek",
+                "kling-ai",
+                "liblib",
                 "longcat",
+                "metaso",
+                "miaoda",
                 "minimax",
                 "modelscope",
                 "moonshot-ai",
                 "ppio",
+                "rwkv",
+                "sensenova",
                 "siliconflow",
                 "stepfun",
+                "tabbit",
                 "tencent-ai",
                 "volcengine-ai",
                 "xiaomi-ai",
@@ -4535,7 +4438,7 @@
         },
         "geosite-ai-minimax": {
           "status": "complete",
-          "rules": 4,
+          "rules": 6,
           "files": [
             "anywhere/geosite-ai-minimax.arrs"
           ],
@@ -4545,7 +4448,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 4,
+          "source_rules": 6,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -4556,16 +4459,15 @@
           "redundant_rules_removed": 0,
           "transformations": {
             "exact_domain_to_suffix": [
-              "api.minimax.io",
-              "api.minimaxi.com"
+              "filecdn.minimax.chat"
             ]
           },
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-minimax",
-              "entries": 4,
-              "added_entries": 4,
+              "entries": 6,
+              "added_entries": 6,
               "members": [
                 "minimax"
               ]
@@ -4634,9 +4536,7 @@
           "coverage": "complete",
           "redundant_rules_removed": 0,
           "transformations": {
-            "exact_domain_to_suffix": [
-              "api.kimi.ai"
-            ]
+            "exact_domain_to_suffix": []
           },
           "contributions": [
             {
@@ -4654,7 +4554,7 @@
         },
         "geosite-ai-openai": {
           "status": "complete",
-          "rules": 30,
+          "rules": 32,
           "files": [
             "anywhere/geosite-ai-openai.arrs"
           ],
@@ -4664,7 +4564,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 50,
+          "source_rules": 52,
           "skipped_rules": 8,
           "skipped": {
             "counts": {
@@ -4724,8 +4624,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-openai",
-              "entries": 50,
-              "added_entries": 50,
+              "entries": 52,
+              "added_entries": 52,
               "members": [
                 "openai"
               ]
@@ -4958,7 +4858,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 1674,
+          "source_rules": 1673,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -4966,7 +4866,7 @@
             "examples": {}
           },
           "coverage": "complete",
-          "redundant_rules_removed": 248,
+          "redundant_rules_removed": 247,
           "transformations": {
             "exact_domain_to_suffix": [
               "appleworldwidedeveloper.hb-api.omtrdc.net",
@@ -4984,24 +4884,16 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "apple",
-              "entries": 1667,
-              "added_entries": 1667,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-apple.srs",
-              "sha256": "db8d8b83d9720cca46bd594f54a7715cb8ecd20ba9c8c4975ba81fe385000e83"
+              "entries": 1673,
+              "added_entries": 1673
             },
             {
               "id": "loyalsoldier",
               "category": "apple",
               "entries": 1668,
-              "added_entries": 2
-            },
-            {
-              "id": "metacubex",
-              "category": "apple",
-              "entries": 1673,
-              "added_entries": 5
+              "added_entries": 0
             }
           ],
           "source_mode": "merge",
@@ -5276,21 +5168,13 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "apple@cn",
               "entries": 304,
-              "added_entries": 304,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-apple%40cn.srs",
-              "sha256": "02b99587e3ecf6788d4a34342430ef78e96296574cc110c5ccc526957f7311ed"
+              "added_entries": 304
             },
             {
               "id": "loyalsoldier",
-              "category": "apple@cn",
-              "entries": 304,
-              "added_entries": 0
-            },
-            {
-              "id": "metacubex",
               "category": "apple@cn",
               "entries": 304,
               "added_entries": 0
@@ -5301,7 +5185,7 @@
         },
         "geosite-cn": {
           "status": "complete",
-          "rules": 112961,
+          "rules": 112620,
           "files": [
             "anywhere/geosite-cn_01.arrs",
             "anywhere/geosite-cn_02.arrs"
@@ -5312,420 +5196,51 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 116100,
-          "skipped_rules": 8,
+          "source_rules": 112679,
+          "skipped_rules": 3,
           "skipped": {
             "counts": {
-              "domain_regex": 8
+              "domain_regex": 3
             },
             "values": {
               "domain_regex": [
                 ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
                 ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
-                "^.+-mihayo\\.akamaized\\.net$",
-                "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
-                "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
-                "^nis.+\\.10010\\.com$",
-                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
-                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+                "^.+-mihayo\\.akamaized\\.net$"
               ]
             },
             "examples": {
               "domain_regex": [
                 ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
                 ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
-                "^.+-mihayo\\.akamaized\\.net$",
-                "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
-                "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
+                "^.+-mihayo\\.akamaized\\.net$"
               ]
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 3131,
+          "redundant_rules_removed": 56,
           "transformations": {
             "exact_domain_to_suffix": [
-              "2mdn-cn.net",
-              "2mdn.net",
-              "activate.activation-v2.kaspersky.com",
-              "activation-v2.kaspersky.com",
-              "adcdownload.apple.com",
-              "adcdownload.apple.com.akadns.net",
-              "admob-cn.com",
-              "adservice.google.com",
-              "alibaba.cdn.steampipe.steamcontent.com",
-              "amp-api-edge-lb-cn.itunes-apple.com.akadns.net",
-              "amp-api-edge-lb.itunes-apple.com.akadns.net",
-              "amp-api-edge.apps.apple.com",
-              "amp-api-edge.media.apple.com",
-              "amp-api-edge.music.apple.com",
-              "amp-api-search-edge.apps.apple.com",
-              "amp-api-updates.apps.apple.com",
-              "amp-api.apps.apple.com",
-              "amp-api.media.apple.com",
-              "amp-api.music.apple.com",
-              "amp-api.podcasts.apple.com",
-              "aod-ssl.itunes.apple.com",
-              "aod.itunes.apple.com",
-              "api-edge.apps.apple.com",
               "api.blipsandchitz.me",
-              "app-analytics-services.com",
-              "app-measurement-cn.com",
-              "app-measurement.com",
-              "app-site-association.cdn-apple.com",
-              "appldnld.apple.com",
-              "appleid.cdn-apple.com",
-              "apps5.oingo.com",
-              "apptrailers.itunes.apple.com",
-              "avail.googleflights.net",
-              "bag-cdn.itunes-apple.com.akadns.net",
-              "bag.itunes.apple.com",
-              "beacons.gcp.gvt2.com",
-              "beacons.gvt2.com",
-              "beacons2.gvt2.com",
-              "beacons3.gvt2.com",
-              "bookkeeper.itunes.apple.com",
-              "c.admob.com",
-              "c.android.clients.google.com",
-              "c.pki.goog",
-              "cache-management-prod.google.com",
-              "cache.pack.google.com",
-              "cdn-cn.apple-mapkit.com",
-              "cdn-cn1.apple-mapkit.com",
-              "cdn-cn2.apple-mapkit.com",
-              "cdn-cn3.apple-mapkit.com",
-              "cdn-cn4.apple-mapkit.com",
-              "cdn.ampproject.org",
-              "cdn.apple-mapkit.com",
-              "cdn.globalsigncdn.com.cdn.cloudflare.net",
-              "cdn1.apple-mapkit.com",
-              "cdn2.apple-mapkit.com",
-              "cdn3.apple-mapkit.com",
-              "cdn4.apple-mapkit.com",
-              "cds.apple.com",
-              "cds.apple.com.akadns.net",
-              "cdsassets.apple.com",
-              "certs-lb.apple.com.akadns.net",
-              "certs.apple.com",
-              "checkin.gstatic.com",
-              "cl1-cdn.origin-apple.com.akadns.net",
-              "cl1.apple.com",
-              "cl2-cdn.origin-apple.com.akadns.net",
-              "cl2-cn.apple.com",
-              "cl2.apple.com",
-              "cl2.apple.com.edgekey.net.globalredir.akadns.net",
-              "cl3-cdn.origin-apple.com.akadns.net",
-              "cl3.apple.com",
-              "cl4-cdn.origin-apple.com.akadns.net",
-              "cl4-cn.apple.com",
-              "cl4.apple.com",
-              "cl5-cdn.origin-apple.com.akadns.net",
-              "cl5.apple.com",
-              "clickserve.cc-dt.com",
-              "clickserve.dartsearch.net",
-              "clickserver.googleads.com",
-              "client-api.itunes.apple.com",
-              "clientflow.apple.com",
-              "clientflow.apple.com.akadns.net",
-              "clientservices.googleapis.com",
-              "cma.itunes.apple.com",
-              "cn-smp-paymentservices.apple.com",
-              "cn.download.nvidia.com",
-              "cn.widevine.com",
-              "cn.windowssearch.com",
-              "communities.apple.com",
-              "configuration.apple.com",
-              "configuration.apple.com.akadns.net",
-              "configuration.ls.apple.com",
-              "connectivitycheck.gstatic.com",
-              "crashlyticsreports-pa.googleapis.com",
-              "crl-lb.apple.com.akadns.net",
-              "crl.apple.com",
-              "crl.pki.goog",
-              "crls.pki.goog",
-              "csi.gstatic.com",
-              "cstat.apple.com",
-              "cstat.cdn-apple.com",
-              "dartsearch-cn.net",
-              "dd-cdn.origin-apple.com.akadns.net",
-              "dejavu.apple.com",
-              "developer.microsoft.com",
-              "devimages-cdn.apple.com",
-              "devstreaming-cdn.apple.com",
-              "dg-meta.video.google.com",
-              "discussionschinese.apple.com",
-              "dl.google.com",
-              "dl.l.google.com",
-              "doubleclick-cn.net",
-              "doubleclick.net",
-              "download.developer.apple.com",
-              "download.microsoft.com",
-              "download.mlcc.google.com",
-              "download.tensorflow.google.com",
-              "downloaddispatch.itunes.apple.com",
               "end-api.shallow.ink",
               "end.shallow.ink",
-              "entitlements-edge.itunes.apple.com",
-              "experiments.apple.com",
-              "fides-pol.apple.com",
-              "firebase-settings.crashlytics.com",
-              "fontfiles.googleapis.com",
-              "fonts.googleapis.com",
-              "fonts.gstatic.com",
-              "fpinit.itunes.apple.com",
-              "g0.gstatic.com",
-              "g1.gstatic.com",
-              "g2.gstatic.com",
-              "g3.gstatic.com",
-              "gonglchuangl.net",
-              "gongyichuangyi.net",
-              "google-analytics-cn.com",
-              "google-analytics.com",
-              "googleadservices-cn.com",
-              "googleadservices.com",
-              "googleanalytics.com",
-              "googleapis-cn.com",
-              "googleapps-cn.com",
-              "googleflights-cn.net",
-              "googleoptimize-cn.com",
-              "googleoptimize.com",
-              "googlesyndication-cn.com",
-              "googlesyndication.com",
-              "googletagmanager-cn.com",
-              "googletagmanager.com",
-              "googletagservices-cn.com",
-              "googletagservices.com",
-              "googletraveladservices-cn.com",
-              "googletraveladservices.com",
-              "googlevads-cn.com",
-              "gs-loc-cn.apple.com",
-              "gs-loc.apple.com",
-              "gsp10-ssl-cn.ls.apple.com",
-              "gsp11-cn.ls.apple.com",
-              "gsp12-cn.ls.apple.com",
-              "gsp13-cn.ls.apple.com",
-              "gsp4-cn.ls.apple.com",
-              "gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net",
-              "gsp5-cn.ls.apple.com",
-              "gsp85-cn-ssl.ls.apple.com",
-              "gspe11-2-cn-ssl.ls.apple.com",
-              "gspe12-cn-ssl.ls.apple.com",
-              "gspe19-2-cn-ssl.ls-apple.com.akadns.net",
-              "gspe19-2-cn-ssl.ls.apple.com",
-              "gspe19-cn-ssl.ls.apple.com",
-              "gspe19-cn.ls-apple.com.akadns.net",
-              "gspe19-cn.ls.apple.com",
-              "gspe21-ssl.ls.apple.com",
-              "gspe35-ssl.ls.apple.com",
-              "gspe79-cn-ssl.ls.apple.com",
-              "gspe85-cn-ssl.ls.apple.com",
-              "gstatic-cn.com",
-              "gstaticadssl.l.google.com",
-              "gtm.oasisfeng.com",
-              "guzzoni.apple.com",
-              "guzzoni.smoot.apple.com",
-              "i.pki.goog",
-              "images-cn-8.ssl-images-amazon.com",
-              "images-cn.ssl-images-amazon.com",
-              "images.apple.com.edgekey.net.globalredir.akadns.net",
-              "imasdk.googleapis.com",
-              "inappcheck-cn.itunes-apple.com.akadns.net",
-              "inappcheck-lb.itunes-apple.com.akadns.net",
-              "inappcheck.itunes.apple.com",
-              "init-kt.apple.com",
-              "init-p01md-lb.push-apple.com.akadns.net",
-              "init-p01md.apple.com",
-              "init-p01st-lb.push-apple.com.akadns.net",
-              "init-p01st.push.apple.com",
-              "init-s01st-lb.push-apple.com.akadns.net",
-              "init-s01st.push.apple.com",
-              "init.ess.apple.com",
-              "init.gc-lb.apple.com.akadns.net",
-              "init.gc.apple.com",
-              "init.itunes.apple.com",
-              "iosapps.itunes.apple.com",
-              "ip.kutool.com",
-              "ipcdn.apple.com",
-              "iphone-ld.apple.com",
-              "iphone-ld.origin-apple.com.akadns.net",
-              "is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net",
-              "itunes-apple.com.akadns.net",
-              "itunes.apple.com",
-              "itunesconnect.apple.com",
               "izattime.qcomgeo2.com",
-              "js-cdn.music.apple.com",
-              "km.support.apple.com",
-              "ksn-cinfo.geoksn.kaspersky.com",
-              "ksn-crypto-wifiplus.geoksn.kaspersky.com",
-              "ksn-dc1-cert.geoksn.kaspersky.com",
-              "ksn-dc1-file.geoksn.kaspersky.com",
-              "ksn-dc1.geoksn.kaspersky.com",
-              "ksn-file.geoksn.kaspersky.com",
-              "ksn-info.geoksn.kaspersky.com",
-              "ksn-kas.geoksn.kaspersky.com",
-              "ksn-mdr.geoksn.kaspersky.com",
-              "ksn-tcert.geoksn.kaspersky.com",
-              "ksn-url.geoksn.kaspersky.com",
-              "ksn-verdict.geoksn.kaspersky.com",
-              "maps.apple.com",
-              "mensura.cdn-apple.com",
-              "mesu-cdn.apple.com.akadns.net",
-              "mesu-china.apple.com.akadns.net",
-              "mesu.apple.com",
-              "misc-assets.itunes.apple.com",
-              "ml.cdn-apple.com",
-              "music.apple.com",
-              "musicstatus.itunes.apple.com",
-              "musicstatus.music.apple.com",
-              "mvod.itunes.apple.com",
-              "myapp.itunes.apple.com",
-              "mzstorekit.itunes.apple.com",
-              "np-edge.itunes.apple.com",
-              "o.pki.goog",
-              "ocsp.apple.com",
-              "ocsp.pki.goog",
-              "ocsp2.apple.com",
-              "oscdn.apple.com",
-              "oscdn.origin-apple.com.akadns.net",
-              "osxapps.itunes.apple.com",
-              "pagead-googlehosted.l.google.com",
-              "pancake.apple.com",
-              "pba0.apple.com",
-              "pd-nk.itunes.apple.com",
-              "pd.itunes.apple.com",
-              "performanceparameters.googleapis.com",
-              "pki-goog.l.google.com",
-              "play-edge.itunes.apple.com",
-              "play.itunes.apple.com",
-              "play.music.apple.com",
-              "podcasts.apple.com",
-              "podcasts.itunes.apple.com",
-              "probe.siri.apple.com",
-              "prod-controlbe.floonet.goog",
-              "prod-databe.floonet.goog",
-              "prod-support.apple-support.akadns.net",
-              "prod.databe.floonet.goog",
-              "publicassets.cdn-apple.com",
-              "qpx.googleflights.net",
-              "radio.itunes.apple.com",
-              "recaptcha-cn.net",
-              "recaptcha.net",
-              "redirector.bdn.dev",
-              "redirector.c.chat.google.com",
-              "redirector.c.mail.google.com",
-              "redirector.c.pack.google.com",
-              "redirector.c.play.google.com",
-              "redirector.c.youtubeeducation.com",
-              "redirector.gcpcdn.gvt1.com",
-              "redirector.gvt1.com",
-              "redirector.offline-maps.gvt1.com",
-              "redirector.snap.gvt1.com",
-              "redirector.xn--ngstr-lra8j.com",
-              "refresh-bkg.activation-v2.kaspersky.com",
-              "safebrowsing-cache.google.com",
-              "safebrowsing.googleapis.com",
-              "sandbox.itunes.apple.com",
-              "se-edge.itunes.apple.com",
-              "se2.itunes.apple.com",
-              "search.itunes.apple.com",
-              "seed-sequoia.siri.apple.com",
-              "seed-swallow.siri.apple.com",
-              "seed.siri.apple.com",
-              "sequoia.apple.com",
-              "service.urchin.com",
-              "sf-api-token-service.itunes.apple.com",
-              "sh-pod1-smp-device.apple.com",
-              "sh-pod2-smp-device.apple.com",
-              "sh-pod3-smp-device.apple.com",
-              "shazam-insights.cdn-apple.com",
-              "shell.cdn.office.net",
-              "smp-device-content.apple.com",
-              "sp.itunes.apple.com",
-              "speedysub.music.apple.com",
-              "ssl-google-analytics.l.google.com",
-              "ssl.gstatic.com",
-              "staging-controlbe.floonet.goog",
-              "staging-databe.floonet.goog",
-              "staging.databe.floonet.goog",
-              "static.gc.apple.com",
-              "statics.teams.cdn.office.net",
-              "stocks-sparkline-lb.apple.com.akadns.net",
-              "stocks-sparkline.apple.com",
-              "store.apple.com",
-              "store.apple.com.edgekey.net",
-              "store.apple.com.edgekey.net.globalredir.akadns.net",
-              "store.storeimages.apple.com.akadns.net",
-              "store.storeimages.cdn-apple.com",
-              "storeedgefd.dsx.mp.microsoft.com",
-              "streamingaudio.itunes.apple.com",
-              "su.itunes.apple.com",
-              "support-china.apple-support.akadns.net",
-              "support.apple.com",
-              "swallow.apple.com",
-              "swcatalog-cdn.apple.com.akadns.net",
-              "swcatalog.apple.com",
-              "swcdn.apple.com",
-              "swdist.apple.com",
-              "swdist.apple.com.akadns.net",
-              "swscan-cdn.apple.com.akadns.net",
-              "swscan.apple.com",
-              "sylvan.apple.com",
-              "sync.itunes.apple.com",
-              "tac.googleapis.com",
-              "tf-feedback.itunes.apple.com",
               "time.xtracloud.net",
-              "tj-pod1-smp-device.apple.com",
-              "tj-pod2-smp-device.apple.com",
-              "tj-pod3-smp-device.apple.com",
-              "tools.google.com",
-              "universal-activity-service.itunes.apple.com",
-              "update.crashlytics.com",
-              "update.googleapis.com",
-              "updates-http.cdn-apple.com",
-              "updates-http.cdn-apple.com.akadns.net",
-              "updates.cdn-apple.com",
-              "upp.itunes.apple.com",
-              "valid.apple.com",
-              "valid.origin-apple.com.akadns.net",
-              "wear.googleapis.com",
-              "weather-data.apple.com",
-              "weather-data.apple.com.akadns.net",
-              "weather-map.apple.com",
-              "weather-map2.apple.com",
-              "weatherkit.apple.com",
-              "www-google-analytics.l.google.com",
-              "www-googletagmanager.l.google.com",
-              "www.apple.com",
-              "www.apple.com.edgekey.net.globalredir.akadns.net",
-              "www.destinationurl.com",
-              "www.gstatic.com",
-              "www.pxcc.com",
-              "www.recaptcha-cn.net",
-              "www.recaptcha.net",
-              "www.support.apple.com",
-              "xp.apple.com",
               "xtratime.qcomgeo2.com"
             ]
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "cn",
-              "entries": 9725,
-              "added_entries": 9725,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-cn.srs",
-              "sha256": "3b3e2dc000c1e4a958cc7baeacee7d4118f71e2c5eb1d99670408b644f3d8c01"
+              "entries": 110177,
+              "added_entries": 110177
             },
             {
               "id": "loyalsoldier",
               "category": "cn",
               "entries": 108167,
-              "added_entries": 101894
-            },
-            {
-              "id": "metacubex",
-              "category": "cn",
-              "entries": 110177,
-              "added_entries": 4481
+              "added_entries": 2502
             }
           ],
           "source_mode": "merge",
@@ -5772,24 +5287,16 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "disney",
-              "entries": 223,
-              "added_entries": 223,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-disney.srs",
-              "sha256": "b01c1c77d0c38dd5cbb14ed4c58c16ac53fa5db28519d6f24790cdbe127b2bf7"
+              "entries": 225,
+              "added_entries": 225
             },
             {
               "id": "loyalsoldier",
               "category": "disney",
               "entries": 223,
               "added_entries": 0
-            },
-            {
-              "id": "metacubex",
-              "category": "disney",
-              "entries": 225,
-              "added_entries": 2
             }
           ],
           "source_mode": "merge",
@@ -5881,7 +5388,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 27251,
+          "source_rules": 27054,
           "skipped_rules": 151,
           "skipped": {
             "counts": {
@@ -6053,7 +5560,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 349,
+          "redundant_rules_removed": 152,
           "transformations": {
             "exact_domain_to_suffix": [
               "1password.drift.click",
@@ -6162,24 +5669,16 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "geolocation-!cn",
-              "entries": 24067,
-              "added_entries": 24067,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-%21cn.srs",
-              "sha256": "96576bd83f6204b400e61d0dd9fb95be602e3818935e66acd59fbd5c51e5c3a4"
+              "entries": 27005,
+              "added_entries": 27005
             },
             {
               "id": "loyalsoldier",
               "category": "geolocation-!cn",
               "entries": 26899,
-              "added_entries": 3181
-            },
-            {
-              "id": "metacubex",
-              "category": "geolocation-!cn",
-              "entries": 27005,
-              "added_entries": 3
+              "added_entries": 49
             }
           ],
           "source_mode": "merge",
@@ -6187,7 +5686,7 @@
         },
         "geosite-geolocation-cn": {
           "status": "complete",
-          "rules": 9118,
+          "rules": 8146,
           "files": [
             "anywhere/geosite-geolocation-cn.arrs"
           ],
@@ -6197,598 +5696,59 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 9744,
-          "skipped_rules": 8,
+          "source_rules": 8639,
+          "skipped_rules": 3,
           "skipped": {
             "counts": {
-              "domain_regex": 8
+              "domain_regex": 3
             },
             "values": {
               "domain_regex": [
                 ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
                 ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
-                "^.+-mihayo\\.akamaized\\.net$",
-                "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
-                "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
-                "^nis.+\\.10010\\.com$",
-                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
-                "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
+                "^.+-mihayo\\.akamaized\\.net$"
               ]
             },
             "examples": {
               "domain_regex": [
                 ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
                 ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
-                "^.+-mihayo\\.akamaized\\.net$",
-                "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
-                "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$"
+                "^.+-mihayo\\.akamaized\\.net$"
               ]
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 618,
+          "redundant_rules_removed": 490,
           "transformations": {
             "exact_domain_to_suffix": [
-              "2mdn-cn.net",
-              "2mdn.net",
-              "a1.mzstatic.com",
-              "a2.mzstatic.com",
-              "a3.mzstatic.com",
-              "a4.mzstatic.com",
-              "a5.mzstatic.com",
               "account-cn.alibabacloud.com",
-              "activate.activation-v2.kaspersky.com",
-              "activation-v2.geo.kaspersky.com",
-              "activation-v2.kaspersky.com",
-              "adcdownload.apple.com",
-              "adcdownload.apple.com.akadns.net",
-              "admob-cn.com",
-              "adservice.google.com",
-              "alibaba.cdn.steampipe.steamcontent.com",
-              "amp-api-edge-lb-cn.itunes-apple.com.akadns.net",
-              "amp-api-edge-lb.itunes-apple.com.akadns.net",
-              "amp-api-edge.apps.apple.com",
-              "amp-api-edge.media.apple.com",
-              "amp-api-edge.music.apple.com",
-              "amp-api-search-edge.apps.apple.com",
-              "amp-api-updates.apps.apple.com",
-              "amp-api.apps.apple.com",
-              "amp-api.media.apple.com",
-              "amp-api.music.apple.com",
-              "amp-api.podcasts.apple.com",
-              "aod-ssl.itunes.apple.com",
-              "aod.itunes.apple.com",
-              "api-edge.apps.apple.com",
               "api.alibabacloud.com",
               "api.blipsandchitz.me",
-              "app-analytics-services.com",
-              "app-measurement-cn.com",
-              "app-measurement.com",
-              "app-site-association.cdn-apple.com",
               "app.moegirl.org.cn",
-              "appldnld.apple.com",
-              "appldnld.g.aaplimg.com",
-              "appleid.cdn-apple.com",
-              "apps.mzstatic.com",
-              "apps5.oingo.com",
-              "apptrailers.itunes.apple.com",
-              "avail.googleflights.net",
-              "azuremigrate.download.prss.microsoft.com",
-              "azuremigratetest.download.prss.microsoft.com",
-              "azurestackhub.download.prss.microsoft.com",
-              "azurestackhubuat.download.prss.microsoft.com",
-              "b.c2r.ts.cdn.office.net",
-              "bag-cdn.itunes-apple.com.akadns.net",
-              "bag.itunes.apple.com",
-              "beacons.gcp.gvt2.com",
-              "beacons.gvt2.com",
-              "beacons2.gvt2.com",
-              "beacons3.gvt2.com",
-              "bj1.api.bing.com",
-              "bookkeeper.itunes.apple.com",
-              "c.admob.com",
-              "c.android.clients.google.com",
-              "c.pki.goog",
-              "cache-management-prod.google.com",
-              "cache.pack.google.com",
-              "cbdstest.download.prss.microsoft.com",
-              "cdn-cn.apple-mapkit.com",
-              "cdn-cn1.apple-mapkit.com",
-              "cdn-cn2.apple-mapkit.com",
-              "cdn-cn3.apple-mapkit.com",
-              "cdn-cn4.apple-mapkit.com",
-              "cdn.ampproject.org",
-              "cdn.apple-mapkit.com",
-              "cdn.globalsigncdn.com.cdn.cloudflare.net",
-              "cdn1.apple-mapkit.com",
-              "cdn2.apple-mapkit.com",
-              "cdn3.apple-mapkit.com",
-              "cdn4.apple-mapkit.com",
-              "cds-cdn.v.aaplimg.com",
-              "cds.apple.com",
-              "cds.apple.com.akadns.net",
-              "cdsassets.apple.com",
-              "certs-lb.apple.com.akadns.net",
-              "certs.apple.com",
-              "checkin.gstatic.com",
-              "cl1-cdn.origin-apple.com.akadns.net",
-              "cl1.apple.com",
-              "cl2-cdn.origin-apple.com.akadns.net",
-              "cl2-cn.apple.com",
-              "cl2.apple.com",
-              "cl2.apple.com.edgekey.net.globalredir.akadns.net",
-              "cl3-cdn.origin-apple.com.akadns.net",
-              "cl3.apple.com",
-              "cl4-cdn.origin-apple.com.akadns.net",
-              "cl4-cn.apple.com",
-              "cl4.apple.com",
-              "cl5-cdn.origin-apple.com.akadns.net",
-              "cl5.apple.com",
-              "clickserve.cc-dt.com",
-              "clickserve.dartsearch.net",
-              "clickserver.googleads.com",
-              "client-api.itunes.apple.com",
-              "clientflow.apple.com",
-              "clientflow.apple.com.akadns.net",
-              "clientservices.googleapis.com",
-              "cma.itunes.apple.com",
-              "cn-smp-paymentservices.apple.com",
               "cn.alibabacloud.com",
-              "cn.download.nvidia.com",
-              "cn.widevine.com",
-              "cn.windowssearch.com",
-              "collaborate.download.prss.microsoft.com",
-              "collaborateppe.download.prss.microsoft.com",
-              "communities.apple.com",
-              "configuration.apple.com",
-              "configuration.apple.com.akadns.net",
-              "configuration.ls.apple.com",
-              "connectivitycheck.gstatic.com",
-              "crashlyticsreports-pa.googleapis.com",
-              "crl-lb.apple.com.akadns.net",
-              "crl.apple.com",
-              "crl.globalsign.net",
-              "crl.kaspersky.com",
-              "crl.pki.goog",
-              "crls.pki.goog",
-              "csi.gstatic.com",
-              "cstat.apple.com",
-              "cstat.cdn-apple.com",
               "ctdsb.clouddiffuse.xyz",
-              "ctldl.windowsupdate.com",
-              "dartsearch-cn.net",
-              "dc1-cert.ksn.kaspersky-labs.com",
-              "dc1-file.ksn.kaspersky-labs.com",
-              "dc1-pp.ksn.kaspersky-labs.com",
-              "dc1-st.ksn.kaspersky-labs.com",
-              "dc1.ksn.kaspersky-labs.com",
-              "dd-cdn.origin-apple.com.akadns.net",
-              "dejavu.apple.com",
-              "developer.microsoft.com",
-              "devimages-cdn.apple.com",
-              "devstreaming-cdn.apple.com",
-              "dg-meta.video.google.com",
-              "discussionschinese.apple.com",
-              "dl.google.com",
-              "dl.l.google.com",
-              "dnl-00.geo.kaspersky.com",
-              "dnl-01.geo.kaspersky.com",
-              "dnl-02.geo.kaspersky.com",
-              "dnl-03.geo.kaspersky.com",
-              "dnl-04.geo.kaspersky.com",
-              "dnl-05.geo.kaspersky.com",
-              "dnl-06.geo.kaspersky.com",
-              "dnl-07.geo.kaspersky.com",
-              "dnl-08.geo.kaspersky.com",
-              "dnl-09.geo.kaspersky.com",
-              "dnl-10.geo.kaspersky.com",
-              "dnl-11.geo.kaspersky.com",
-              "dnl-12.geo.kaspersky.com",
-              "dnl-13.geo.kaspersky.com",
-              "dnl-14.geo.kaspersky.com",
-              "dnl-15.geo.kaspersky.com",
-              "dnl-16.geo.kaspersky.com",
-              "dnl-17.geo.kaspersky.com",
-              "dnl-18.geo.kaspersky.com",
-              "dnl-19.geo.kaspersky.com",
-              "doubleclick-cn.net",
-              "doubleclick.net",
-              "download.developer.apple.com",
-              "download.microsoft.com",
-              "download.mlcc.google.com",
-              "download.tensorflow.google.com",
-              "download.visualstudio.microsoft.com",
-              "downloaddispatch.itunes.apple.com",
-              "dreamspark.download.prss.microsoft.com",
-              "dreamsparkuat.download.prss.microsoft.com",
-              "drivers.amd.com",
-              "edge.geo.kaspersky.com",
               "end-api.shallow.ink",
               "end.shallow.ink",
-              "entitlements-edge.itunes.apple.com",
-              "experiments.apple.com",
-              "f.c2r.ts.cdn.office.net",
-              "fides-pol.apple.com",
-              "firebase-settings.crashlytics.com",
-              "fontfiles.googleapis.com",
-              "fonts.googleapis.com",
-              "fonts.gstatic.com",
-              "fpinit.itunes.apple.com",
-              "g0.gstatic.com",
-              "g1.gstatic.com",
-              "g2.gstatic.com",
-              "g3.gstatic.com",
-              "gog.qtlglb.com",
-              "gonglchuangl.net",
-              "gongyichuangyi.net",
-              "google-analytics-cn.com",
-              "google-analytics.com",
-              "googleadservices-cn.com",
-              "googleadservices.com",
-              "googleanalytics.com",
-              "googleapis-cn.com",
-              "googleapps-cn.com",
-              "googleflights-cn.net",
-              "googleoptimize-cn.com",
-              "googleoptimize.com",
-              "googlesyndication-cn.com",
-              "googlesyndication.com",
-              "googletagmanager-cn.com",
-              "googletagmanager.com",
-              "googletagservices-cn.com",
-              "googletagservices.com",
-              "googletraveladservices-cn.com",
-              "googletraveladservices.com",
-              "googlevads-cn.com",
-              "gs-loc-cn.apple.com",
-              "gs-loc.apple.com",
-              "gsp10-ssl-cn.ls.apple.com",
-              "gsp11-cn.ls.apple.com",
-              "gsp12-cn.ls.apple.com",
-              "gsp13-cn.ls.apple.com",
-              "gsp4-cn.ls.apple.com",
-              "gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net",
-              "gsp5-cn.ls.apple.com",
-              "gsp85-cn-ssl.ls.apple.com",
-              "gspe11-2-cn-ssl.ls.apple.com",
-              "gspe12-cn-ssl.ls.apple.com",
-              "gspe19-2-cn-ssl.ls-apple.com.akadns.net",
-              "gspe19-2-cn-ssl.ls.apple.com",
-              "gspe19-cn-ssl.ls.apple.com",
-              "gspe19-cn.ls-apple.com.akadns.net",
-              "gspe19-cn.ls.apple.com",
-              "gspe21-ssl.ls.apple.com",
-              "gspe35-ssl.ls.apple.com",
-              "gspe79-cn-ssl.ls.apple.com",
-              "gspe85-cn-ssl.ls.apple.com",
-              "gstatic-cn.com",
-              "gstaticadssl.l.google.com",
-              "gtm.oasisfeng.com",
-              "guzzoni-apple-com.v.aaplimg.com",
-              "guzzoni.apple.com",
-              "guzzoni.smoot.apple.com",
-              "i.pki.goog",
-              "id6.me",
-              "images-cn-8.ssl-images-amazon.com",
-              "images-cn.ssl-images-amazon.com",
-              "images.apple.com.edgekey.net.globalredir.akadns.net",
-              "imasdk.googleapis.com",
-              "inappcheck-cn.itunes-apple.com.akadns.net",
-              "inappcheck-lb.itunes-apple.com.akadns.net",
-              "inappcheck.itunes.apple.com",
-              "init-kt.apple.com",
-              "init-p01md-lb.push-apple.com.akadns.net",
-              "init-p01md.apple.com",
-              "init-p01st-lb.push-apple.com.akadns.net",
-              "init-p01st.push.apple.com",
-              "init-s01st-lb.push-apple.com.akadns.net",
-              "init-s01st.push.apple.com",
-              "init.ess.apple.com",
-              "init.gc-lb.apple.com.akadns.net",
-              "init.gc.apple.com",
-              "init.itunes.apple.com",
-              "iosapps.itunes.apple.com",
-              "iosapps.itunes.g.aaplimg.com",
-              "ip.3322.net",
-              "ip.gymcalc.cn",
-              "ip.kutool.com",
-              "ip.plyz.net",
-              "ipcdn.apple.com",
-              "iphone-ld.apple.com",
-              "iphone-ld.origin-apple.com.akadns.net",
-              "ipv6test.wcode.net",
-              "is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net",
-              "is1-ssl.mzstatic.com",
-              "is1.mzstatic.com",
-              "is2-ssl.mzstatic.com",
-              "is2.mzstatic.com",
-              "is3-ssl.mzstatic.com",
-              "is3.mzstatic.com",
-              "is4-ssl.mzstatic.com",
-              "is4.mzstatic.com",
-              "is5-ssl.mzstatic.com",
-              "is5.mzstatic.com",
-              "itacademy.download.prss.microsoft.com",
-              "itacademyuat.download.prss.microsoft.com",
-              "itunes-apple.com.akadns.net",
-              "itunes.apple.com",
-              "itunesconnect.apple.com",
               "izattime.qcomgeo2.com",
-              "js-cdn.music.apple.com",
-              "km.support.apple.com",
-              "ksn-cinfo-geo.kaspersky-labs.com",
-              "ksn-cinfo.geoksn.kaspersky.com",
-              "ksn-crypto-info-geo.kaspersky-labs.com",
-              "ksn-crypto-kas-geo.kaspersky-labs.com",
-              "ksn-crypto-tcert-geo.kaspersky-labs.com",
-              "ksn-crypto-url-geo.kaspersky-labs.com",
-              "ksn-crypto-verdict-geo.kaspersky-labs.com",
-              "ksn-crypto-wifiplus-geo.kaspersky-labs.com",
-              "ksn-crypto-wifiplus.geoksn.kaspersky.com",
-              "ksn-dc1-cert.geoksn.kaspersky.com",
-              "ksn-dc1-file.geoksn.kaspersky.com",
-              "ksn-dc1.geoksn.kaspersky.com",
-              "ksn-file-geo.kaspersky-labs.com",
-              "ksn-file.geoksn.kaspersky.com",
-              "ksn-info-geo.kaspersky-labs.com",
-              "ksn-info.geoksn.kaspersky.com",
-              "ksn-kas.geoksn.kaspersky.com",
-              "ksn-mdr.geoksn.kaspersky.com",
-              "ksn-tcert-geo.kaspersky-labs.com",
-              "ksn-tcert.geoksn.kaspersky.com",
-              "ksn-url-geo.kaspersky-labs.com",
-              "ksn-url.geoksn.kaspersky.com",
-              "ksn-verdict-geo.kaspersky-labs.com",
-              "ksn-verdict.geoksn.kaspersky.com",
-              "lex.download.prss.microsoft.com",
-              "lexuat.download.prss.microsoft.com",
-              "lv.queniujq.cn",
-              "maps.apple.com",
-              "mbs.download.prss.microsoft.com",
-              "mdr.ksn.kaspersky-labs.com",
-              "mensura.cdn-apple.com",
-              "mesu-cdn.apple.com.akadns.net",
-              "mesu-china.apple.com.akadns.net",
-              "mesu.apple.com",
-              "misc-assets.itunes.apple.com",
-              "ml.cdn-apple.com",
-              "mpnbenefits.download.prss.microsoft.com",
-              "mpnbenefitsrtl.download.prss.microsoft.com",
-              "mpnbenefitsrtluat.download.prss.microsoft.com",
-              "msdn.download.prss.microsoft.com",
-              "msdprod-ad.download.prss.microsoft.com",
-              "msproduct.download.prss.microsoft.com",
-              "music.apple.com",
-              "musicstatus.itunes.apple.com",
-              "musicstatus.music.apple.com",
-              "mvod.itunes.apple.com",
-              "myapp.itunes.apple.com",
-              "myvs.download.prss.microsoft.com",
-              "mzstorekit.itunes.apple.com",
-              "np-edge.itunes.apple.com",
-              "o.pki.goog",
-              "ocsp.apple.com",
-              "ocsp.pki.goog",
-              "ocsp2.apple.com",
-              "oemsoc.download.prss.microsoft.com",
-              "oemsocuat.download.prss.microsoft.com",
-              "officecdn.microsoft.com",
-              "officemkt.download.prss.microsoft.com",
-              "officemktuat.download.prss.microsoft.com",
-              "opencloud.wostore.cn",
-              "oscdn.apple.com",
-              "oscdn.origin-apple.com.akadns.net",
-              "osrelease.download.prss.microsoft.com",
-              "osxapps.itunes.apple.com",
-              "osxapps.itunes.g.aaplimg.com",
-              "p00.upd.kaspersky.com",
-              "p01.upd.kaspersky.com",
-              "p02.upd.kaspersky.com",
-              "p03.upd.kaspersky.com",
-              "p04.upd.kaspersky.com",
-              "p05.upd.kaspersky.com",
-              "p06.upd.kaspersky.com",
-              "p07.upd.kaspersky.com",
-              "p08.upd.kaspersky.com",
-              "p09.upd.kaspersky.com",
-              "p10.upd.kaspersky.com",
-              "p11.upd.kaspersky.com",
-              "p12.upd.kaspersky.com",
-              "p13.upd.kaspersky.com",
-              "p14.upd.kaspersky.com",
-              "p15.upd.kaspersky.com",
-              "p16.upd.kaspersky.com",
-              "p17.upd.kaspersky.com",
-              "p18.upd.kaspersky.com",
-              "p19.upd.kaspersky.com",
-              "pagead-googlehosted.l.google.com",
-              "pancake.apple.com",
-              "pba0.apple.com",
-              "pd-nk.itunes.apple.com",
-              "pd.itunes.apple.com",
-              "performanceparameters.googleapis.com",
-              "pki-goog.l.google.com",
-              "play-edge.itunes.apple.com",
-              "play.itunes.apple.com",
-              "play.music.apple.com",
-              "podcasts.apple.com",
-              "podcasts.itunes.apple.com",
-              "probe.siri.apple.com",
-              "prod-controlbe.floonet.goog",
-              "prod-databe.floonet.goog",
-              "prod-support.apple-support.akadns.net",
-              "prod.databe.floonet.goog",
-              "publicassets.cdn-apple.com",
-              "qiao-cn.com",
-              "qpx.googleflights.net",
-              "radio.itunes.apple.com",
-              "recaptcha-cn.net",
-              "recaptcha.net",
-              "redirector.bdn.dev",
-              "redirector.c.chat.google.com",
-              "redirector.c.mail.google.com",
-              "redirector.c.pack.google.com",
-              "redirector.c.play.google.com",
-              "redirector.c.youtubeeducation.com",
-              "redirector.gcpcdn.gvt1.com",
-              "redirector.gvt1.com",
-              "redirector.offline-maps.gvt1.com",
-              "redirector.snap.gvt1.com",
-              "redirector.xn--ngstr-lra8j.com",
-              "refresh-bkg.activation-v2.kaspersky.com",
-              "rsm.download.prss.microsoft.com",
-              "s.mzstatic.com",
-              "s00.upd.kaspersky.com",
-              "s01.upd.kaspersky.com",
-              "s02.upd.kaspersky.com",
-              "s03.upd.kaspersky.com",
-              "s04.upd.kaspersky.com",
-              "s05.upd.kaspersky.com",
-              "s06.upd.kaspersky.com",
-              "s07.upd.kaspersky.com",
-              "s08.upd.kaspersky.com",
-              "s09.upd.kaspersky.com",
-              "s1.mzstatic.com",
-              "s10.upd.kaspersky.com",
-              "s11.upd.kaspersky.com",
-              "s12.upd.kaspersky.com",
-              "s13.upd.kaspersky.com",
-              "s14.upd.kaspersky.com",
-              "s15.upd.kaspersky.com",
-              "s16.upd.kaspersky.com",
-              "s17.upd.kaspersky.com",
-              "s18.upd.kaspersky.com",
-              "s19.upd.kaspersky.com",
-              "s2.mzstatic.com",
-              "s3.mzstatic.com",
-              "s4.mzstatic.com",
-              "s5.mzstatic.com",
-              "safebrowsing-cache.google.com",
-              "safebrowsing.googleapis.com",
-              "sandbox.itunes.apple.com",
-              "sdx.microsoft.com",
-              "se-edge.itunes.apple.com",
-              "se2.itunes.apple.com",
-              "search.itunes.apple.com",
-              "seed-sequoia.siri.apple.com",
-              "seed-swallow.siri.apple.com",
-              "seed.siri.apple.com",
-              "sequoia.apple.com",
-              "service.urchin.com",
-              "sf-api-token-service.itunes.apple.com",
-              "sh-pod1-smp-device.apple.com",
-              "sh-pod2-smp-device.apple.com",
-              "sh-pod3-smp-device.apple.com",
-              "shazam-insights.cdn-apple.com",
-              "shell.cdn.office.net",
-              "smp-device-content.apple.com",
-              "software.download.prss.microsoft.com",
-              "sp.itunes.apple.com",
-              "speedysub.music.apple.com",
-              "ssl-google-analytics.l.google.com",
-              "ssl.gstatic.com",
-              "st-bak.viv.wanwang.space",
-              "staging-controlbe.floonet.goog",
-              "staging-databe.floonet.goog",
-              "staging.databe.floonet.goog",
-              "static.gc.apple.com",
-              "statics.teams.cdn.office.net",
               "status.alibabacloud.com",
-              "stocks-sparkline-lb.apple.com.akadns.net",
-              "stocks-sparkline.apple.com",
               "storage.moegirl.org.cn",
-              "store.apple.com",
-              "store.apple.com.edgekey.net",
-              "store.apple.com.edgekey.net.globalredir.akadns.net",
-              "store.storeimages.apple.com.akadns.net",
-              "store.storeimages.cdn-apple.com",
-              "storecorefulfillment.download.prss.microsoft.com",
-              "storeedge.microsoft.com",
-              "storeedgefd.dsx.mp.microsoft.com",
-              "streamingaudio.itunes.apple.com",
-              "su.itunes.apple.com",
-              "support-china.apple-support.akadns.net",
-              "support.apple.com",
-              "surface.download.prss.microsoft.com",
-              "surface.downloads.prss.microsoft.com",
-              "swallow-apple-com.v.aaplimg.com",
-              "swallow.apple.com",
-              "swcatalog-cdn.apple.com.akadns.net",
-              "swcatalog.apple.com",
-              "swcdn.apple.com",
-              "swcdn.g.aaplimg.com",
-              "swdist.apple.com",
-              "swdist.apple.com.akadns.net",
-              "swscan-cdn.apple.com.akadns.net",
-              "swscan.apple.com",
-              "sylvan.apple.com",
-              "sync.itunes.apple.com",
-              "tac.googleapis.com",
-              "tf-feedback.itunes.apple.com",
+              "time.izatcloud.net",
               "time.xtracloud.net",
-              "tj-pod1-smp-device.apple.com",
-              "tj-pod2-smp-device.apple.com",
-              "tj-pod3-smp-device.apple.com",
-              "tools.google.com",
-              "ubisoftconnect.eo-edgefunctions7.com",
-              "universal-activity-service.itunes.apple.com",
-              "update.crashlytics.com",
-              "update.googleapis.com",
-              "updates-http.cdn-apple.com",
-              "updates-http.cdn-apple.com.akadns.net",
-              "updates.cdn-apple.com",
-              "uplaypc-s-ubisoft.cdn.ubionline.com.cn",
-              "upp.itunes.apple.com",
-              "v6test.ipgg.cn",
-              "valid.apple.com",
-              "valid.origin-apple.com.akadns.net",
-              "vlportal.download.prss.microsoft.com",
-              "volic.download.prss.microsoft.com",
-              "vscode.download.prss.microsoft.com",
-              "vz.download.prss.microsoft.com",
-              "wear.googleapis.com",
-              "weather-data.apple.com",
-              "weather-data.apple.com.akadns.net",
-              "weather-map.apple.com",
-              "weather-map2.apple.com",
-              "weatherkit.apple.com",
-              "windbg.download.prss.microsoft.com",
-              "www-google-analytics.l.google.com",
-              "www-googletagmanager.l.google.com",
-              "www.apple.com",
-              "www.apple.com.edgekey.net.globalredir.akadns.net",
-              "www.destinationurl.com",
-              "www.entrust.cn",
-              "www.gstatic.com",
-              "www.pxcc.com",
-              "www.recaptcha-cn.net",
-              "www.recaptcha.net",
-              "www.support.apple.com",
-              "xp.apple.com",
-              "xtratime.qcomgeo2.com",
-              "xz.pphimalayanrt.com"
+              "xtratime.qcomgeo2.com"
             ]
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "geolocation-cn",
-              "entries": 9724,
-              "added_entries": 9724,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-geolocation-cn.srs",
-              "sha256": "9e8e9717aa033deebdd6ec7d1ac308a583fe8b9fb6cc0c7428f6dc512f107392"
+              "entries": 5586,
+              "added_entries": 5586
             },
             {
               "id": "loyalsoldier",
               "category": "geolocation-cn",
               "entries": 8600,
-              "added_entries": 17
-            },
-            {
-              "id": "metacubex",
-              "category": "geolocation-cn",
-              "entries": 5586,
-              "added_entries": 3
+              "added_entries": 3053
             }
           ],
           "source_mode": "merge",
@@ -6850,24 +5810,16 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "github",
-              "entries": 64,
-              "added_entries": 64,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-github.srs",
-              "sha256": "ed1f4ab72e375af86630d9797bcc533ac0026435da8649a888fd2eaf54d58886"
+              "entries": 66,
+              "added_entries": 66
             },
             {
               "id": "loyalsoldier",
               "category": "github",
               "entries": 64,
               "added_entries": 0
-            },
-            {
-              "id": "metacubex",
-              "category": "github",
-              "entries": 66,
-              "added_entries": 2
             }
           ],
           "source_mode": "merge",
@@ -6885,7 +5837,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 1104,
+          "source_rules": 1090,
           "skipped_rules": 2,
           "skipped": {
             "counts": {
@@ -6905,7 +5857,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 253,
+          "redundant_rules_removed": 239,
           "transformations": {
             "exact_domain_to_suffix": [
               "apps5.oingo.com",
@@ -6931,24 +5883,16 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "google",
-              "entries": 944,
-              "added_entries": 944,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-google.srs",
-              "sha256": "f768416f8b07568a0f92ed004732f3ebec335240b75833839758a770f070bc7e"
+              "entries": 1090,
+              "added_entries": 1090
             },
             {
               "id": "loyalsoldier",
               "category": "google",
               "entries": 970,
-              "added_entries": 40
-            },
-            {
-              "id": "metacubex",
-              "category": "google",
-              "entries": 1090,
-              "added_entries": 120
+              "added_entries": 0
             }
           ],
           "source_mode": "merge",
@@ -6966,7 +5910,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 66,
+          "source_rules": 65,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -6974,27 +5918,19 @@
             "examples": {}
           },
           "coverage": "complete",
-          "redundant_rules_removed": 1,
+          "redundant_rules_removed": 0,
           "transformations": {
             "exact_domain_to_suffix": []
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "hbo",
               "entries": 65,
-              "added_entries": 65,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-hbo.srs",
-              "sha256": "911a0c50a77f58acd98ee4752afa27899e88887d151c1cfe1542feddb0729b7c"
+              "added_entries": 65
             },
             {
               "id": "loyalsoldier",
-              "category": "hbo",
-              "entries": 65,
-              "added_entries": 1
-            },
-            {
-              "id": "metacubex",
               "category": "hbo",
               "entries": 65,
               "added_entries": 0
@@ -7015,7 +5951,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 775,
+          "source_rules": 767,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -7023,7 +5959,7 @@
             "examples": {}
           },
           "coverage": "complete",
-          "redundant_rules_removed": 138,
+          "redundant_rules_removed": 130,
           "transformations": {
             "exact_domain_to_suffix": [
               "aurora-customization-usw2.lithium.com",
@@ -7047,24 +5983,16 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "microsoft",
-              "entries": 713,
-              "added_entries": 713,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-microsoft.srs",
-              "sha256": "cae8a59a63d23e021df880b38041653a009c35ac2ad7be94e41f3921b3bb4eed"
+              "entries": 761,
+              "added_entries": 761
             },
             {
               "id": "loyalsoldier",
               "category": "microsoft",
               "entries": 713,
-              "added_entries": 8
-            },
-            {
-              "id": "metacubex",
-              "category": "microsoft",
-              "entries": 761,
-              "added_entries": 54
+              "added_entries": 6
             }
           ],
           "source_mode": "merge",
@@ -7147,21 +6075,13 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "microsoft@cn",
               "entries": 189,
-              "added_entries": 189,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-microsoft%40cn.srs",
-              "sha256": "1146540413a651e5f894ed0c10ea8f5e964103bf2341d7f0812a3a872c94928d"
+              "added_entries": 189
             },
             {
               "id": "loyalsoldier",
-              "category": "microsoft@cn",
-              "entries": 189,
-              "added_entries": 0
-            },
-            {
-              "id": "metacubex",
               "category": "microsoft@cn",
               "entries": 189,
               "added_entries": 0
@@ -7212,21 +6132,13 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "netflix",
               "entries": 28,
-              "added_entries": 28,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-netflix.srs",
-              "sha256": "2ee5056e380a6cd35cbfc8a5142147db3e0b20acc4393ed49a8d1a29e076f652"
+              "added_entries": 28
             },
             {
               "id": "loyalsoldier",
-              "category": "netflix",
-              "entries": 28,
-              "added_entries": 0
-            },
-            {
-              "id": "metacubex",
               "category": "netflix",
               "entries": 28,
               "added_entries": 0
@@ -7263,21 +6175,13 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "paypal",
               "entries": 245,
-              "added_entries": 245,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-paypal.srs",
-              "sha256": "ccac37ea4efe9de6f90bb1cc78003c49665283d65c548144880a7aaf97fc01e4"
+              "added_entries": 245
             },
             {
               "id": "loyalsoldier",
-              "category": "paypal",
-              "entries": 245,
-              "added_entries": 0
-            },
-            {
-              "id": "metacubex",
               "category": "paypal",
               "entries": 245,
               "added_entries": 0
@@ -7312,21 +6216,13 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "paypal@cn",
               "entries": 12,
-              "added_entries": 12,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-paypal%40cn.srs",
-              "sha256": "143aec5ccf5c8ac25b386759d8aca1b1d7f0c85f9c35d7b71695da00d72eaff0"
+              "added_entries": 12
             },
             {
               "id": "loyalsoldier",
-              "category": "paypal@cn",
-              "entries": 12,
-              "added_entries": 0
-            },
-            {
-              "id": "metacubex",
               "category": "paypal@cn",
               "entries": 12,
               "added_entries": 0
@@ -7361,21 +6257,13 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "reddit",
               "entries": 12,
-              "added_entries": 12,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-reddit.srs",
-              "sha256": "b80f4adbdb8f131c9ff94b107bfbef2ca9fe3c9b5256b597973a4bde0624a72c"
+              "added_entries": 12
             },
             {
               "id": "loyalsoldier",
-              "category": "reddit",
-              "entries": 12,
-              "added_entries": 0
-            },
-            {
-              "id": "metacubex",
               "category": "reddit",
               "entries": 12,
               "added_entries": 0
@@ -7429,21 +6317,13 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "steam",
               "entries": 61,
-              "added_entries": 61,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-steam.srs",
-              "sha256": "33d52b5765f38beb3018aa17ff1e224bffe498890037e06c159421b56a41ec7d"
+              "added_entries": 61
             },
             {
               "id": "loyalsoldier",
-              "category": "steam",
-              "entries": 61,
-              "added_entries": 0
-            },
-            {
-              "id": "metacubex",
               "category": "steam",
               "entries": 61,
               "added_entries": 0
@@ -7482,24 +6362,16 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "steam@cn",
-              "entries": 17,
-              "added_entries": 17,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-steam%40cn.srs",
-              "sha256": "f41f2725ded1be9388b188b930e572a303417de4e66ebb275a67e89e979b6110"
+              "entries": 19,
+              "added_entries": 19
             },
             {
               "id": "loyalsoldier",
               "category": "steam@cn",
               "entries": 17,
               "added_entries": 0
-            },
-            {
-              "id": "metacubex",
-              "category": "steam@cn",
-              "entries": 19,
-              "added_entries": 2
             }
           ],
           "source_mode": "merge",
@@ -7531,21 +6403,13 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "telegram",
               "entries": 21,
-              "added_entries": 21,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-telegram.srs",
-              "sha256": "df9790ad68a8e9f9f586ce3658e0b68c1f06486af110f777988ff438d72f8001"
+              "added_entries": 21
             },
             {
               "id": "loyalsoldier",
-              "category": "telegram",
-              "entries": 21,
-              "added_entries": 0
-            },
-            {
-              "id": "metacubex",
               "category": "telegram",
               "entries": 21,
               "added_entries": 0
@@ -7566,7 +6430,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 180,
+          "source_rules": 179,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -7574,7 +6438,7 @@
             "examples": {}
           },
           "coverage": "complete",
-          "redundant_rules_removed": 2,
+          "redundant_rules_removed": 1,
           "transformations": {
             "exact_domain_to_suffix": [
               "yt3.googleusercontent.com"
@@ -7582,21 +6446,13 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "youtube",
               "entries": 179,
-              "added_entries": 179,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-youtube.srs",
-              "sha256": "39795888360308fe9d05bcaf55294ee36a62761b7c0eb86c0e837a59b3f439d3"
+              "added_entries": 179
             },
             {
               "id": "loyalsoldier",
-              "category": "youtube",
-              "entries": 179,
-              "added_entries": 1
-            },
-            {
-              "id": "metacubex",
               "category": "youtube",
               "entries": 179,
               "added_entries": 0
@@ -7607,7 +6463,7 @@
         },
         "geosite-ai-!cn": {
           "status": "complete",
-          "rules": 375,
+          "rules": 377,
           "files": [
             "anywhere/geosite-ai-!cn.arrs"
           ],
@@ -7617,7 +6473,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 430,
+          "source_rules": 432,
           "skipped_rules": 26,
           "skipped": {
             "counts": {
@@ -7764,12 +6620,10 @@
           },
           "contributions": [
             {
-              "id": "sagernet",
+              "id": "metacubex",
               "category": "category-ai-!cn",
               "entries": 251,
-              "added_entries": 251,
-              "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ai-%21cn.srs",
-              "sha256": "a46acce22b94be6a906c6ac3fa674151b8fa7e87b2cbf9b969cbe883a093e7a3"
+              "added_entries": 251
             },
             {
               "id": "loyalsoldier",
@@ -7778,22 +6632,18 @@
               "added_entries": 0
             },
             {
-              "id": "metacubex",
-              "category": "category-ai-!cn",
-              "entries": 251,
-              "added_entries": 0
-            },
-            {
               "id": "vpsdance-ai",
               "category": "category-ai-!cn",
-              "entries": 371,
-              "added_entries": 179,
+              "entries": 381,
+              "added_entries": 181,
               "members": [
                 "302-ai",
                 "adobe-firefly",
                 "aihubmix",
                 "amazon-q",
                 "anthropic",
+                "anythingllm",
+                "artificial-analysis",
                 "augment-code",
                 "black-forest-labs",
                 "bolt",
@@ -7809,6 +6659,7 @@
                 "cohere",
                 "comfyui",
                 "command-code",
+                "context7",
                 "continue",
                 "copilot",
                 "crewai",
@@ -7857,6 +6708,7 @@
                 "openclaw",
                 "opencode",
                 "openrouter",
+                "openspec",
                 "otter-ai",
                 "perplexity",
                 "phind",
