@@ -7,9 +7,12 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, agent.xfyun.cn
 2, ai.youdao.com
 2, aicloud-fe.ydstatic.com
+2, api-inference.modelscope.ai
 2, api.hunyuan.cloud.tencent.com
+2, api.kimi.ai
 2, api.minimax.io
 2, api.minimaxi.com
+2, api.modelarts-maas.com
 2, ark.cn-beijing.volces.com
 2, bailian.console.aliyun.com
 2, bigmodel.cn
@@ -24,6 +27,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, cozefn.cn
 2, cozeide.cn
 2, cozesdk.com
+2, dashscope-intl.aliyuncs.com
 2, dashscope.aliyuncs.com
 2, deepseek.com
 2, deepseeksvc.com
@@ -34,6 +38,9 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, hunyuan.tencent.com
 2, hunyuan.tencentcloudapi.com
 2, kimi.com
+2, longcat.ai
+2, longcat.chat
+2, longcat.com
 2, maas-api.cn-huabei-1.xf-yun.com
 2, maas-coding-api.cn-huabei-1.xf-yun.com
 2, maas-token-api-lac.xf-yun.com
@@ -46,6 +53,8 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, mchost.guru
 2, mcprev.cn
 2, miaibox.com
+2, mimo.mi.com
+2, mimo.xiaomi.com
 2, modelscope.cn
 2, modelscope.com
 2, moonshot.ai
@@ -72,6 +81,12 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, stepfun.ai
 2, stepfun.com
 2, tcwqqdy.guru
+2, token-plan.ap-southeast-1.maas.aliyuncs.com
+2, token-plan.cn-beijing.maas.aliyuncs.com
+2, token-plan.maas.qianwenaiapi.com
+2, token-plan.maas.qwencloudapi.com
+2, tokenhub-intl.tencentmaas.com
+2, tokenhub.tencentmaas.com
 2, tokenplan.youdao.com
 2, tongyi.aliyun.com
 2, tongyi.com
