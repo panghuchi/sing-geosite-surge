@@ -16,7 +16,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      MIHOMO_VERSION: '1.19.35'
       SING_BOX_VERSION: '1.14.4'
     steps:
       - uses: actions/checkout@v4
@@ -54,16 +53,6 @@ jobs:
           gh release download "v${SING_BOX_VERSION}" --repo SagerNet/sing-box --pattern "sing-box-${SING_BOX_VERSION}-linux-amd64.tar.gz" --dir .tools
           tar -xzf ".tools/sing-box-${SING_BOX_VERSION}-linux-amd64.tar.gz" -C .tools
           echo "$GITHUB_WORKSPACE/.tools/sing-box-${SING_BOX_VERSION}-linux-amd64" >> "$GITHUB_PATH"
-      - name: Install Mihomo MRS decoder
-        if: steps.scope.outputs.enabled == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          asset="mihomo-linux-amd64-v${MIHOMO_VERSION}.gz"
-          gh release download "v${MIHOMO_VERSION}" --repo MetaCubeX/mihomo --pattern "$asset" --dir .tools
-          gzip -dc ".tools/$asset" > .tools/mihomo
-          chmod +x .tools/mihomo
-          echo "$GITHUB_WORKSPACE/.tools" >> "$GITHUB_PATH"
       - name: Convert selected categories
         if: steps.scope.outputs.enabled == 'true'
         run: python scripts/convert.py --output dist --config config.json
@@ -80,7 +69,7 @@ jobs:
             git worktree add --detach ../surge-publish HEAD
             git -C ../surge-publish switch --orphan rules
           fi
-          python scripts/publish.py --source dist --target ../surge-publish
+          python scripts/publish.py --source dist --target ../surge-publish --retire-surge direct-extra
           git -C ../surge-publish config user.name 'github-actions[bot]'
           git -C ../surge-publish config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git -C ../surge-publish add --all

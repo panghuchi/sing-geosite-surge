@@ -24,15 +24,30 @@
   "strict": true,
   "sources": [
     {
-      "id": "sagernet",
-      "format": "sing-box-srs",
-      "url_template": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-{category}.srs"
-    },
-    {
-      "id": "sagernet-anthropic",
-      "format": "sing-box-srs",
-      "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-anthropic.srs",
+      "id": "metacubex",
+      "format": "v2ray-geosite",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
       "targets": {
+        "geolocation-!cn": "geolocation-!cn",
+        "category-ai-!cn": "category-ai-!cn",
+        "geolocation-cn": "geolocation-cn",
+        "reddit": "reddit",
+        "microsoft": "microsoft",
+        "apple": "apple",
+        "microsoft@cn": "microsoft@cn",
+        "apple@cn": "apple@cn",
+        "telegram": "telegram",
+        "netflix": "netflix",
+        "hbo": "hbo",
+        "disney": "disney",
+        "cn": "cn",
+        "paypal": "paypal",
+        "paypal@cn": "paypal@cn",
+        "google": "google",
+        "youtube": "youtube",
+        "github": "github",
+        "steam": "steam",
+        "steam@cn": "steam@cn",
         "ai-anthropic": "anthropic"
       }
     },
@@ -40,11 +55,6 @@
       "id": "loyalsoldier",
       "format": "v2ray-geosite",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat"
-    },
-    {
-      "id": "metacubex",
-      "format": "v2ray-geosite",
-      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat"
     },
     {
       "id": "geoip-telegram",
@@ -71,28 +81,6 @@
       "members_glob": "data/providers/*.yaml",
       "notice_paths": [
         "LICENSE"
-      ]
-    },
-    {
-      "id": "cn-additional-mrs",
-      "format": "mihomo-domain-mrs",
-      "url": "https://static-file-global.353355.xyz/rules/cn-additional-list.mrs",
-      "targets": {
-        "direct-extra": "direct-extra"
-      },
-      "outputs": [
-        "surge"
-      ]
-    },
-    {
-      "id": "wwqgtxx-direct-mrs",
-      "format": "mihomo-domain-mrs",
-      "url": "https://raw.githubusercontent.com/wwqgtxx/clash-rules/release/direct.mrs",
-      "targets": {
-        "direct-extra": "direct-extra"
-      },
-      "outputs": [
-        "surge"
       ]
     }
   ],
@@ -412,12 +400,8 @@
           "vpsdance-ai"
         ]
       },
-      "source_modes": {
-        "direct-extra": "merge"
-      },
-      "compact_domain_targets": [
-        "direct-extra"
-      ]
+      "source_modes": {},
+      "compact_domain_targets": []
     },
     "anywhere": {
       "mode": "domain-suffix",
@@ -652,7 +636,5 @@
       "anywhere-gfw/NOTICE.txt": "assets/icons/ANYWHERE-GFW-NOTICE.txt"
     }
   },
-  "output_paths": {
-    "direct-extra": "direct-extra"
-  }
+  "output_paths": {}
 }

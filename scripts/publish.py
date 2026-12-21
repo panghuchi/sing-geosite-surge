@@ -6,11 +6,14 @@ from pathlib import Path
 import shutil
 
 
-def prepare(source, target):
+def prepare(source, target, retire_surge=()):
     source, target = Path(source).resolve(), Path(target).resolve()
     if not (target / '.git').exists() or source == target or source in target.parents or target in source.parents:
         raise ValueError('target must be a separate Git worktree')
     current = json.loads((source / 'manifest.json').read_text())
+    retired = set(retire_surge)
+    if retired & current['categories'].keys():
+        raise ValueError('retired Surge categories must be absent from the new build')
     old_path = target / 'manifest.json'
     if old_path.exists():
         previous = json.loads(old_path.read_text())
@@ -23,7 +26,7 @@ def prepare(source, target):
                 if old_file.read_bytes() == new_file.read_bytes():
                     replacements[old_name] = name
         regressions = [name for name, entry in previous['categories'].items()
-                       if entry['status'] == 'complete' and name not in replacements and
+                       if entry['status'] == 'complete' and name not in replacements and name not in retired and
                        current['categories'].get(name, {}).get('status') != 'complete']
         if regressions:
             raise ValueError('previously published categories became unsupported or disappeared; keeping old publication: ' + ', '.join(regressions))
@@ -57,5 +60,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source', required=True)
     parser.add_argument('--target', required=True)
+    parser.add_argument('--retire-surge', action='append', default=[], metavar='CATEGORY',
+                        help='Explicitly permit removal of a retired Surge category')
     args = parser.parse_args()
-    prepare(args.source, args.target)
+    prepare(args.source, args.target, args.retire_surge)
