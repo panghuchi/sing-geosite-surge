@@ -24,6 +24,73 @@
   "strict": true,
   "sources": [
     {
+      "id": "metacubex-srs",
+      "format": "sing-box-srs",
+      "targets": {
+        "geolocation-!cn": "geolocation-!cn",
+        "category-ai-!cn": "category-ai-!cn",
+        "geolocation-cn": "geolocation-cn",
+        "reddit": "reddit",
+        "microsoft": "microsoft",
+        "apple": "apple",
+        "microsoft@cn": "microsoft@cn",
+        "apple@cn": "apple@cn",
+        "telegram": "telegram",
+        "netflix": "netflix",
+        "hbo": "hbo",
+        "disney": "disney",
+        "cn": "cn",
+        "paypal": "paypal",
+        "paypal@cn": "paypal@cn",
+        "google": "google",
+        "youtube": "youtube",
+        "github": "github",
+        "steam": "steam",
+        "steam@cn": "steam@cn",
+        "ai-anthropic": "anthropic",
+        "ai-gemini": "google-gemini",
+        "ai-grok": "xai",
+        "ai-cn": "category-ai-cn",
+        "ai-openai": "openai",
+        "ai-meta": "meta-ai",
+        "ai-cursor": "cursor",
+        "ai-deepseek": "deepseek",
+        "ai-xiaomi": "xiaomi-ai",
+        "ai-perplexity": "perplexity",
+        "ai-windsurf": "windsurf",
+        "ai-bytedance": "bytedance-ai-!cn",
+        "ai-doubao": "doubao",
+        "ai-ru": "category-ai-ru",
+        "ai-google": "google-gemini"
+      },
+      "url_template": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/{category}.srs",
+      "outputs": [
+        "surge"
+      ]
+    },
+    {
+      "id": "geoip-telegram-srs",
+      "format": "sing-box-srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.srs",
+      "targets": {
+        "geoip-telegram": "telegram"
+      },
+      "outputs": [
+        "surge"
+      ]
+    },
+    {
+      "id": "geoip-cn-srs",
+      "format": "sing-box-srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/cn.srs",
+      "targets": {
+        "geoip-cn": "cn"
+      },
+      "outputs": [
+        "surge"
+      ]
+    },
+    {
       "id": "metacubex",
       "format": "v2ray-geosite",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
@@ -51,12 +118,18 @@
         "ai-anthropic": "anthropic",
         "ai-gemini": "google-gemini",
         "ai-grok": "xai"
-      }
+      },
+      "outputs": [
+        "anywhere"
+      ]
     },
     {
       "id": "loyalsoldier",
       "format": "v2ray-geosite",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat"
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
+      "outputs": [
+        "anywhere"
+      ]
     },
     {
       "id": "geoip-telegram",
@@ -64,7 +137,10 @@
       "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/telegram.srs",
       "targets": {
         "geoip-telegram": "telegram"
-      }
+      },
+      "outputs": [
+        "anywhere"
+      ]
     },
     {
       "id": "geoip-cn",
@@ -72,7 +148,10 @@
       "url": "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs",
       "targets": {
         "geoip-cn": "cn"
-      }
+      },
+      "outputs": [
+        "anywhere"
+      ]
     },
     {
       "id": "vpsdance-ai",
@@ -83,6 +162,9 @@
       "members_glob": "data/providers/*.yaml",
       "notice_paths": [
         "LICENSE"
+      ],
+      "outputs": [
+        "anywhere"
       ]
     }
   ],
@@ -97,6 +179,14 @@
           "source": "*",
           "categories": [
             "category-ai-!cn"
+          ]
+        },
+        {
+          "source": "metacubex-srs",
+          "categories": [
+            "category-ai-!cn",
+            "ai-cn",
+            "ai-ru"
           ]
         }
       ]
@@ -186,6 +276,13 @@
               "bytedance-ai-cn"
             ]
           }
+        },
+        {
+          "source": "metacubex-srs",
+          "categories": [
+            "ai-bytedance",
+            "ai-doubao"
+          ]
         }
       ]
     },
@@ -394,14 +491,6 @@
       "mode": "native",
       "on_incompatible": "error",
       "source_mode": "first",
-      "source_overrides": {
-        "geosite-ai-all": [
-          "vpsdance-ai"
-        ],
-        "geosite-ai-cn": [
-          "vpsdance-ai"
-        ]
-      },
       "source_modes": {},
       "compact_domain_targets": []
     },
@@ -413,6 +502,7 @@
       "source_mode": "merge"
     }
   },
+  "output_paths": {},
   "presentation": {
     "defaults": {
       "icon_light": "assets/icons/globe-dark.png",
@@ -645,6 +735,5 @@
       "anywhere-china/NOTICE.txt": "assets/icons/ANYWHERE-CHINA-NOTICE.txt",
       "anywhere-gfw/NOTICE.txt": "assets/icons/ANYWHERE-GFW-NOTICE.txt"
     }
-  },
-  "output_paths": {}
+  }
 }

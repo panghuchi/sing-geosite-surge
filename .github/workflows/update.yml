@@ -69,7 +69,19 @@ jobs:
             git worktree add --detach ../surge-publish HEAD
             git -C ../surge-publish switch --orphan rules
           fi
-          python scripts/publish.py --source dist --target ../surge-publish --retire-surge direct-extra
+          # MetaCubeX does not provide an equivalent dedicated SRS for these Surge categories.
+          python scripts/publish.py --source dist --target ../surge-publish \
+            --retire-surge direct-extra \
+            --retire-surge geosite-ai-alibaba \
+            --retire-surge geosite-ai-amazon \
+            --retire-surge geosite-ai-baidu \
+            --retire-surge geosite-ai-microsoft \
+            --retire-surge geosite-ai-midjourney \
+            --retire-surge geosite-ai-minimax \
+            --retire-surge geosite-ai-mistral \
+            --retire-surge geosite-ai-moonshot \
+            --retire-surge geosite-ai-tencent \
+            --retire-surge geosite-ai-zhipu
           git -C ../surge-publish config user.name 'github-actions[bot]'
           git -C ../surge-publish config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git -C ../surge-publish add --all
