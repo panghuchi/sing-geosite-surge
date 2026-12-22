@@ -1,10 +1,10 @@
 # Conversion report
 
-Source fingerprint: 7a634b2ae002b5bdafb508a84b6e50b604038eb61292008484d76ff7f3e94f67
+Source fingerprint: 5064da7dac5c879a3a61296e3dcdf160a8c6d2fca24ff15ce6d2cfc9ffb1b19a
 
 ## surge
 
-Generated: 46; with skipped conditions: 0; incompatible (not published): 0.
+Generated: 38; with skipped conditions: 0; incompatible (not published): 0.
 
 Source mode: first (first available source only).
 
@@ -12,52 +12,44 @@ SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Su
 
 | Category | Files | Status | Sources |
 | --- | --- | --- | --- |
-| geosite-ai-alibaba | [ruleset/geosite-ai-alibaba.list](ruleset/geosite-ai-alibaba.list), [domainset/geosite-ai-alibaba.txt](domainset/geosite-ai-alibaba.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-all | [ruleset/geosite-ai-all.list](ruleset/geosite-ai-all.list) | complete (SCRIPT) | vpsdance-ai (override) |
-| geosite-ai-amazon | [ruleset/geosite-ai-amazon.list](ruleset/geosite-ai-amazon.list), [domainset/geosite-ai-amazon.txt](domainset/geosite-ai-amazon.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-anthropic | [ruleset/geosite-ai-anthropic.list](ruleset/geosite-ai-anthropic.list), [domainset/geosite-ai-anthropic.txt](domainset/geosite-ai-anthropic.txt) | complete | metacubex (default) |
-| geosite-ai-baidu | [ruleset/geosite-ai-baidu.list](ruleset/geosite-ai-baidu.list), [domainset/geosite-ai-baidu.txt](domainset/geosite-ai-baidu.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-bytedance | [ruleset/geosite-ai-bytedance.list](ruleset/geosite-ai-bytedance.list), [domainset/geosite-ai-bytedance.txt](domainset/geosite-ai-bytedance.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-cn | [ruleset/geosite-ai-cn.list](ruleset/geosite-ai-cn.list), [domainset/geosite-ai-cn.txt](domainset/geosite-ai-cn.txt) | complete | vpsdance-ai (override) |
-| geosite-ai-cursor | [ruleset/geosite-ai-cursor.list](ruleset/geosite-ai-cursor.list) | complete | vpsdance-ai (default) |
-| geosite-ai-deepseek | [ruleset/geosite-ai-deepseek.list](ruleset/geosite-ai-deepseek.list), [domainset/geosite-ai-deepseek.txt](domainset/geosite-ai-deepseek.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-gemini | [ruleset/geosite-ai-gemini.list](ruleset/geosite-ai-gemini.list), [domainset/geosite-ai-gemini.txt](domainset/geosite-ai-gemini.txt) | complete | metacubex (default) |
-| geosite-ai-google | [ruleset/geosite-ai-google.list](ruleset/geosite-ai-google.list) | complete | vpsdance-ai (default) |
-| geosite-ai-grok | [ruleset/geosite-ai-grok.list](ruleset/geosite-ai-grok.list), [domainset/geosite-ai-grok.txt](domainset/geosite-ai-grok.txt) | complete | metacubex (default) |
-| geosite-ai-meta | [ruleset/geosite-ai-meta.list](ruleset/geosite-ai-meta.list), [domainset/geosite-ai-meta.txt](domainset/geosite-ai-meta.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-microsoft | [ruleset/geosite-ai-microsoft.list](ruleset/geosite-ai-microsoft.list), [domainset/geosite-ai-microsoft.txt](domainset/geosite-ai-microsoft.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-midjourney | [ruleset/geosite-ai-midjourney.list](ruleset/geosite-ai-midjourney.list), [domainset/geosite-ai-midjourney.txt](domainset/geosite-ai-midjourney.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-minimax | [ruleset/geosite-ai-minimax.list](ruleset/geosite-ai-minimax.list), [domainset/geosite-ai-minimax.txt](domainset/geosite-ai-minimax.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-mistral | [ruleset/geosite-ai-mistral.list](ruleset/geosite-ai-mistral.list), [domainset/geosite-ai-mistral.txt](domainset/geosite-ai-mistral.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-moonshot | [ruleset/geosite-ai-moonshot.list](ruleset/geosite-ai-moonshot.list), [domainset/geosite-ai-moonshot.txt](domainset/geosite-ai-moonshot.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-openai | [ruleset/geosite-ai-openai.list](ruleset/geosite-ai-openai.list) | complete (SCRIPT) | vpsdance-ai (default) |
-| geosite-ai-perplexity | [ruleset/geosite-ai-perplexity.list](ruleset/geosite-ai-perplexity.list), [domainset/geosite-ai-perplexity.txt](domainset/geosite-ai-perplexity.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-tencent | [ruleset/geosite-ai-tencent.list](ruleset/geosite-ai-tencent.list), [domainset/geosite-ai-tencent.txt](domainset/geosite-ai-tencent.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-windsurf | [ruleset/geosite-ai-windsurf.list](ruleset/geosite-ai-windsurf.list) | complete | vpsdance-ai (default) |
-| geosite-ai-xiaomi | [ruleset/geosite-ai-xiaomi.list](ruleset/geosite-ai-xiaomi.list), [domainset/geosite-ai-xiaomi.txt](domainset/geosite-ai-xiaomi.txt) | complete | vpsdance-ai (default) |
-| geosite-ai-zhipu | [ruleset/geosite-ai-zhipu.list](ruleset/geosite-ai-zhipu.list), [domainset/geosite-ai-zhipu.txt](domainset/geosite-ai-zhipu.txt) | complete | vpsdance-ai (default) |
-| geosite-apple | [ruleset/geosite-apple.list](ruleset/geosite-apple.list), [domainset/geosite-apple.txt](domainset/geosite-apple.txt) | complete | metacubex (default) |
-| geosite-apple@cn | [ruleset/geosite-apple@cn.list](ruleset/geosite-apple@cn.list), [domainset/geosite-apple@cn.txt](domainset/geosite-apple@cn.txt) | complete | metacubex (default) |
-| geosite-cn | [ruleset/geosite-cn.list](ruleset/geosite-cn.list), [domainset/geosite-cn.txt](domainset/geosite-cn.txt) | complete | metacubex (default) |
-| geosite-disney | [ruleset/geosite-disney.list](ruleset/geosite-disney.list) | complete | metacubex (default) |
-| geoip-cn | [ruleset/geoip-cn.list](ruleset/geoip-cn.list) | complete | geoip-cn (default) |
-| geoip-telegram | [ruleset/geoip-telegram.list](ruleset/geoip-telegram.list) | complete | geoip-telegram (default) |
-| geosite-geolocation-!cn | [ruleset/geosite-geolocation-!cn.list](ruleset/geosite-geolocation-!cn.list) | complete (SCRIPT) | metacubex (default) |
-| geosite-geolocation-cn | [ruleset/geosite-geolocation-cn.list](ruleset/geosite-geolocation-cn.list) | complete | metacubex (default) |
-| geosite-github | [ruleset/geosite-github.list](ruleset/geosite-github.list), [domainset/geosite-github.txt](domainset/geosite-github.txt) | complete | metacubex (default) |
-| geosite-google | [ruleset/geosite-google.list](ruleset/geosite-google.list) | complete (SCRIPT) | metacubex (default) |
-| geosite-hbo | [ruleset/geosite-hbo.list](ruleset/geosite-hbo.list), [domainset/geosite-hbo.txt](domainset/geosite-hbo.txt) | complete | metacubex (default) |
-| geosite-microsoft | [ruleset/geosite-microsoft.list](ruleset/geosite-microsoft.list) | complete | metacubex (default) |
-| geosite-microsoft@cn | [ruleset/geosite-microsoft@cn.list](ruleset/geosite-microsoft@cn.list), [domainset/geosite-microsoft@cn.txt](domainset/geosite-microsoft@cn.txt) | complete | metacubex (default) |
-| geosite-netflix | [ruleset/geosite-netflix.list](ruleset/geosite-netflix.list) | complete | metacubex (default) |
-| geosite-paypal | [ruleset/geosite-paypal.list](ruleset/geosite-paypal.list), [domainset/geosite-paypal.txt](domainset/geosite-paypal.txt) | complete | metacubex (default) |
-| geosite-paypal@cn | [ruleset/geosite-paypal@cn.list](ruleset/geosite-paypal@cn.list), [domainset/geosite-paypal@cn.txt](domainset/geosite-paypal@cn.txt) | complete | metacubex (default) |
-| geosite-reddit | [ruleset/geosite-reddit.list](ruleset/geosite-reddit.list), [domainset/geosite-reddit.txt](domainset/geosite-reddit.txt) | complete | metacubex (default) |
-| geosite-steam | [ruleset/geosite-steam.list](ruleset/geosite-steam.list), [domainset/geosite-steam.txt](domainset/geosite-steam.txt) | complete | metacubex (default) |
-| geosite-steam@cn | [ruleset/geosite-steam@cn.list](ruleset/geosite-steam@cn.list), [domainset/geosite-steam@cn.txt](domainset/geosite-steam@cn.txt) | complete | metacubex (default) |
-| geosite-telegram | [ruleset/geosite-telegram.list](ruleset/geosite-telegram.list), [domainset/geosite-telegram.txt](domainset/geosite-telegram.txt) | complete | metacubex (default) |
-| geosite-youtube | [ruleset/geosite-youtube.list](ruleset/geosite-youtube.list), [domainset/geosite-youtube.txt](domainset/geosite-youtube.txt) | complete | metacubex (default) |
-| geosite-ai-!cn | [ruleset/geosite-ai-!cn.list](ruleset/geosite-ai-!cn.list) | complete (SCRIPT) | metacubex (default) |
+| geosite-ai-all | [ruleset/geosite-ai-all.list](ruleset/geosite-ai-all.list) | complete (SCRIPT) | metacubex-srs (default) |
+| geosite-ai-anthropic | [ruleset/geosite-ai-anthropic.list](ruleset/geosite-ai-anthropic.list), [domainset/geosite-ai-anthropic.txt](domainset/geosite-ai-anthropic.txt) | complete | metacubex-srs (default) |
+| geosite-ai-bytedance | [ruleset/geosite-ai-bytedance.list](ruleset/geosite-ai-bytedance.list), [domainset/geosite-ai-bytedance.txt](domainset/geosite-ai-bytedance.txt) | complete | metacubex-srs (default) |
+| geosite-ai-cn | [ruleset/geosite-ai-cn.list](ruleset/geosite-ai-cn.list), [domainset/geosite-ai-cn.txt](domainset/geosite-ai-cn.txt) | complete | metacubex-srs (default) |
+| geosite-ai-cursor | [ruleset/geosite-ai-cursor.list](ruleset/geosite-ai-cursor.list), [domainset/geosite-ai-cursor.txt](domainset/geosite-ai-cursor.txt) | complete | metacubex-srs (default) |
+| geosite-ai-deepseek | [ruleset/geosite-ai-deepseek.list](ruleset/geosite-ai-deepseek.list), [domainset/geosite-ai-deepseek.txt](domainset/geosite-ai-deepseek.txt) | complete | metacubex-srs (default) |
+| geosite-ai-doubao | [ruleset/geosite-ai-doubao.list](ruleset/geosite-ai-doubao.list), [domainset/geosite-ai-doubao.txt](domainset/geosite-ai-doubao.txt) | complete | metacubex-srs (default) |
+| geosite-ai-gemini | [ruleset/geosite-ai-gemini.list](ruleset/geosite-ai-gemini.list), [domainset/geosite-ai-gemini.txt](domainset/geosite-ai-gemini.txt) | complete | metacubex-srs (default) |
+| geosite-ai-google | [ruleset/geosite-ai-google.list](ruleset/geosite-ai-google.list), [domainset/geosite-ai-google.txt](domainset/geosite-ai-google.txt) | complete | metacubex-srs (default) |
+| geosite-ai-grok | [ruleset/geosite-ai-grok.list](ruleset/geosite-ai-grok.list), [domainset/geosite-ai-grok.txt](domainset/geosite-ai-grok.txt) | complete | metacubex-srs (default) |
+| geosite-ai-meta | [ruleset/geosite-ai-meta.list](ruleset/geosite-ai-meta.list), [domainset/geosite-ai-meta.txt](domainset/geosite-ai-meta.txt) | complete | metacubex-srs (default) |
+| geosite-ai-openai | [ruleset/geosite-ai-openai.list](ruleset/geosite-ai-openai.list) | complete (SCRIPT) | metacubex-srs (default) |
+| geosite-ai-perplexity | [ruleset/geosite-ai-perplexity.list](ruleset/geosite-ai-perplexity.list), [domainset/geosite-ai-perplexity.txt](domainset/geosite-ai-perplexity.txt) | complete | metacubex-srs (default) |
+| geosite-ai-ru | [ruleset/geosite-ai-ru.list](ruleset/geosite-ai-ru.list), [domainset/geosite-ai-ru.txt](domainset/geosite-ai-ru.txt) | complete | metacubex-srs (default) |
+| geosite-ai-windsurf | [ruleset/geosite-ai-windsurf.list](ruleset/geosite-ai-windsurf.list), [domainset/geosite-ai-windsurf.txt](domainset/geosite-ai-windsurf.txt) | complete | metacubex-srs (default) |
+| geosite-ai-xiaomi | [ruleset/geosite-ai-xiaomi.list](ruleset/geosite-ai-xiaomi.list), [domainset/geosite-ai-xiaomi.txt](domainset/geosite-ai-xiaomi.txt) | complete | metacubex-srs (default) |
+| geosite-apple | [ruleset/geosite-apple.list](ruleset/geosite-apple.list), [domainset/geosite-apple.txt](domainset/geosite-apple.txt) | complete | metacubex-srs (default) |
+| geosite-apple@cn | [ruleset/geosite-apple@cn.list](ruleset/geosite-apple@cn.list), [domainset/geosite-apple@cn.txt](domainset/geosite-apple@cn.txt) | complete | metacubex-srs (default) |
+| geosite-cn | [ruleset/geosite-cn.list](ruleset/geosite-cn.list), [domainset/geosite-cn.txt](domainset/geosite-cn.txt) | complete | metacubex-srs (default) |
+| geosite-disney | [ruleset/geosite-disney.list](ruleset/geosite-disney.list) | complete | metacubex-srs (default) |
+| geoip-cn | [ruleset/geoip-cn.list](ruleset/geoip-cn.list) | complete | geoip-cn-srs (default) |
+| geoip-telegram | [ruleset/geoip-telegram.list](ruleset/geoip-telegram.list) | complete | geoip-telegram-srs (default) |
+| geosite-geolocation-!cn | [ruleset/geosite-geolocation-!cn.list](ruleset/geosite-geolocation-!cn.list) | complete (SCRIPT) | metacubex-srs (default) |
+| geosite-geolocation-cn | [ruleset/geosite-geolocation-cn.list](ruleset/geosite-geolocation-cn.list) | complete | metacubex-srs (default) |
+| geosite-github | [ruleset/geosite-github.list](ruleset/geosite-github.list), [domainset/geosite-github.txt](domainset/geosite-github.txt) | complete | metacubex-srs (default) |
+| geosite-google | [ruleset/geosite-google.list](ruleset/geosite-google.list) | complete (SCRIPT) | metacubex-srs (default) |
+| geosite-hbo | [ruleset/geosite-hbo.list](ruleset/geosite-hbo.list), [domainset/geosite-hbo.txt](domainset/geosite-hbo.txt) | complete | metacubex-srs (default) |
+| geosite-microsoft | [ruleset/geosite-microsoft.list](ruleset/geosite-microsoft.list) | complete | metacubex-srs (default) |
+| geosite-microsoft@cn | [ruleset/geosite-microsoft@cn.list](ruleset/geosite-microsoft@cn.list), [domainset/geosite-microsoft@cn.txt](domainset/geosite-microsoft@cn.txt) | complete | metacubex-srs (default) |
+| geosite-netflix | [ruleset/geosite-netflix.list](ruleset/geosite-netflix.list) | complete | metacubex-srs (default) |
+| geosite-paypal | [ruleset/geosite-paypal.list](ruleset/geosite-paypal.list), [domainset/geosite-paypal.txt](domainset/geosite-paypal.txt) | complete | metacubex-srs (default) |
+| geosite-paypal@cn | [ruleset/geosite-paypal@cn.list](ruleset/geosite-paypal@cn.list), [domainset/geosite-paypal@cn.txt](domainset/geosite-paypal@cn.txt) | complete | metacubex-srs (default) |
+| geosite-reddit | [ruleset/geosite-reddit.list](ruleset/geosite-reddit.list), [domainset/geosite-reddit.txt](domainset/geosite-reddit.txt) | complete | metacubex-srs (default) |
+| geosite-steam | [ruleset/geosite-steam.list](ruleset/geosite-steam.list), [domainset/geosite-steam.txt](domainset/geosite-steam.txt) | complete | metacubex-srs (default) |
+| geosite-steam@cn | [ruleset/geosite-steam@cn.list](ruleset/geosite-steam@cn.list), [domainset/geosite-steam@cn.txt](domainset/geosite-steam@cn.txt) | complete | metacubex-srs (default) |
+| geosite-telegram | [ruleset/geosite-telegram.list](ruleset/geosite-telegram.list), [domainset/geosite-telegram.txt](domainset/geosite-telegram.txt) | complete | metacubex-srs (default) |
+| geosite-youtube | [ruleset/geosite-youtube.list](ruleset/geosite-youtube.list), [domainset/geosite-youtube.txt](domainset/geosite-youtube.txt) | complete | metacubex-srs (default) |
+| geosite-ai-!cn | [ruleset/geosite-ai-!cn.list](ruleset/geosite-ai-!cn.list) | complete (SCRIPT) | metacubex-srs (default) |
 
 ## anywhere
 
@@ -1897,49 +1889,41 @@ Counts are canonical rule atoms, not newly covered hostnames.
 
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
-| geosite-ai-alibaba | vpsdance-ai | 37 | 37 |
-| geosite-ai-all | vpsdance-ai | 763 | 763 |
-| geosite-ai-amazon | vpsdance-ai | 16 | 16 |
-| geosite-ai-anthropic | metacubex | 21 | 21 |
-| geosite-ai-baidu | vpsdance-ai | 4 | 4 |
-| geosite-ai-bytedance | vpsdance-ai | 36 | 36 |
-| geosite-ai-cn | vpsdance-ai | 260 | 260 |
-| geosite-ai-cursor | vpsdance-ai | 8 | 8 |
-| geosite-ai-deepseek | vpsdance-ai | 2 | 2 |
-| geosite-ai-gemini | metacubex | 58 | 58 |
-| geosite-ai-google | vpsdance-ai | 62 | 62 |
-| geosite-ai-grok | metacubex | 5 | 5 |
-| geosite-ai-meta | vpsdance-ai | 13 | 13 |
-| geosite-ai-microsoft | vpsdance-ai | 29 | 29 |
-| geosite-ai-midjourney | vpsdance-ai | 1 | 1 |
-| geosite-ai-minimax | vpsdance-ai | 7 | 7 |
-| geosite-ai-mistral | vpsdance-ai | 1 | 1 |
-| geosite-ai-moonshot | vpsdance-ai | 4 | 4 |
-| geosite-ai-openai | vpsdance-ai | 58 | 58 |
-| geosite-ai-perplexity | vpsdance-ai | 5 | 5 |
-| geosite-ai-tencent | vpsdance-ai | 7 | 7 |
-| geosite-ai-windsurf | vpsdance-ai | 7 | 7 |
-| geosite-ai-xiaomi | vpsdance-ai | 5 | 5 |
-| geosite-ai-zhipu | vpsdance-ai | 5 | 5 |
-| geosite-apple | metacubex | 1673 | 1673 |
-| geosite-apple@cn | metacubex | 304 | 304 |
-| geosite-cn | metacubex | 110177 | 110177 |
-| geosite-disney | metacubex | 225 | 225 |
-| geoip-cn | geoip-cn | 8168 | 8168 |
-| geoip-telegram | geoip-telegram | 12 | 12 |
-| geosite-geolocation-!cn | metacubex | 27006 | 27006 |
-| geosite-geolocation-cn | metacubex | 5586 | 5586 |
-| geosite-github | metacubex | 66 | 66 |
-| geosite-google | metacubex | 1090 | 1090 |
-| geosite-hbo | metacubex | 65 | 65 |
-| geosite-microsoft | metacubex | 761 | 761 |
-| geosite-microsoft@cn | metacubex | 189 | 189 |
-| geosite-netflix | metacubex | 28 | 28 |
-| geosite-paypal | metacubex | 245 | 245 |
-| geosite-paypal@cn | metacubex | 12 | 12 |
-| geosite-reddit | metacubex | 12 | 12 |
-| geosite-steam | metacubex | 61 | 61 |
-| geosite-steam@cn | metacubex | 19 | 19 |
-| geosite-telegram | metacubex | 21 | 21 |
-| geosite-youtube | metacubex | 179 | 179 |
-| geosite-ai-!cn | metacubex | 251 | 251 |
+| geosite-ai-all | metacubex-srs | 405 | 405 |
+| geosite-ai-anthropic | metacubex-srs | 21 | 21 |
+| geosite-ai-bytedance | metacubex-srs | 40 | 40 |
+| geosite-ai-cn | metacubex-srs | 140 | 140 |
+| geosite-ai-cursor | metacubex-srs | 5 | 5 |
+| geosite-ai-deepseek | metacubex-srs | 2 | 2 |
+| geosite-ai-doubao | metacubex-srs | 33 | 33 |
+| geosite-ai-gemini | metacubex-srs | 58 | 58 |
+| geosite-ai-google | metacubex-srs | 58 | 58 |
+| geosite-ai-grok | metacubex-srs | 5 | 5 |
+| geosite-ai-meta | metacubex-srs | 8 | 8 |
+| geosite-ai-openai | metacubex-srs | 30 | 30 |
+| geosite-ai-perplexity | metacubex-srs | 5 | 5 |
+| geosite-ai-ru | metacubex-srs | 14 | 14 |
+| geosite-ai-windsurf | metacubex-srs | 4 | 4 |
+| geosite-ai-xiaomi | metacubex-srs | 5 | 5 |
+| geosite-apple | metacubex-srs | 1672 | 1672 |
+| geosite-apple@cn | metacubex-srs | 304 | 304 |
+| geosite-cn | metacubex-srs | 110177 | 110177 |
+| geosite-disney | metacubex-srs | 225 | 225 |
+| geoip-cn | geoip-cn-srs | 5427 | 5427 |
+| geoip-telegram | geoip-telegram-srs | 12 | 12 |
+| geosite-geolocation-!cn | metacubex-srs | 27006 | 27006 |
+| geosite-geolocation-cn | metacubex-srs | 5586 | 5586 |
+| geosite-github | metacubex-srs | 66 | 66 |
+| geosite-google | metacubex-srs | 1064 | 1064 |
+| geosite-hbo | metacubex-srs | 65 | 65 |
+| geosite-microsoft | metacubex-srs | 761 | 761 |
+| geosite-microsoft@cn | metacubex-srs | 189 | 189 |
+| geosite-netflix | metacubex-srs | 28 | 28 |
+| geosite-paypal | metacubex-srs | 245 | 245 |
+| geosite-paypal@cn | metacubex-srs | 12 | 12 |
+| geosite-reddit | metacubex-srs | 12 | 12 |
+| geosite-steam | metacubex-srs | 61 | 61 |
+| geosite-steam@cn | metacubex-srs | 19 | 19 |
+| geosite-telegram | metacubex-srs | 21 | 21 |
+| geosite-youtube | metacubex-srs | 179 | 179 |
+| geosite-ai-!cn | metacubex-srs | 251 | 251 |

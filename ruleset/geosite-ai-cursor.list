@@ -3,6 +3,3 @@ DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,cursorapi.com
 DOMAIN-SUFFIX,cursorvm.com
-PROCESS-NAME,Cursor
-PROCESS-NAME,Cursor.exe
-PROCESS-NAME,cursor

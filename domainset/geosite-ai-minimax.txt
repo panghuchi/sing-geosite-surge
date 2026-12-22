@@ -1,7 +1,0 @@
-.hailuoai.com
-.minimax.cn
-.minimax.io
-.minimaxi.com
-.xingyeai.com
-cdn.hailuo.ai
-filecdn.minimax.chat

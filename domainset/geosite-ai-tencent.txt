@@ -1,7 +1,0 @@
-.hunyuan.tencent.com
-.yuanbao.tencent.com
-.yuanqi.tencent.com
-api.hunyuan.cloud.tencent.com
-hunyuan.tencentcloudapi.com
-tokenhub-intl.tencentmaas.com
-tokenhub.tencentmaas.com
