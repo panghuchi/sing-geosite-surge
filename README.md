@@ -60,6 +60,8 @@ AI 输出三个总集和配置选中的厂商集，不按用途重复分类：
 
 文件名取决于目标分类，增加来源不会为同一分类创建另一套订阅链接，也不会自动补进采用 `first` 模式的 Surge 文件。内容未变的文件不会产生 Git 内容差异，旧提交时间不代表未检查更新。
 
+常用 AI 服务可单独分流：Gemini 用 `geosite-ai-gemini`（MetaCubeX `google-gemini`），Grok 用 `geosite-ai-grok`（MetaCubeX `xai`）。ChatGPT、Meta Muse 和 Cursor 分别沿用 `geosite-ai-openai`、`geosite-ai-meta` 和 `geosite-ai-cursor`，这三份由 VPSDance 的对应厂商分类生成。
+
 ## 设计与来源
 
 ```text

@@ -48,7 +48,9 @@
         "github": "github",
         "steam": "steam",
         "steam@cn": "steam@cn",
-        "ai-anthropic": "anthropic"
+        "ai-anthropic": "anthropic",
+        "ai-gemini": "google-gemini",
+        "ai-grok": "xai"
       }
     },
     {
@@ -626,6 +628,14 @@
       },
       "geosite-ai-windsurf": {
         "name": "Windsurf"
+      },
+      "geosite-ai-gemini": {
+        "name": "Gemini",
+        "icon_light": "assets/icons/google-gemini.png",
+        "icon_dark": "assets/icons/google-gemini.png"
+      },
+      "geosite-ai-grok": {
+        "name": "Grok"
       }
     },
     "notices": {
