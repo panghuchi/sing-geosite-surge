@@ -10,6 +10,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAABmJLR0QA/wD/AP+gvaeT
 1, 2604:f20::/32
 2, ai.com
 2, api.statsig.com
+2, browser-intake-datadoghq.com
 2, cdn.workos.com
 2, challenges.cloudflare.com
 2, chat.com
@@ -25,6 +26,10 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAABmJLR0QA/wD/AP+gvaeT
 2, intercom.io
 2, intercomcdn.com
 2, js.stripe.com
+2, o207216.ingest.sentry.io
+2, o207216.ingest.us.sentry.io
+2, o33249.ingest.sentry.io
+2, o33249.ingest.us.sentry.io
 2, oaistatic.com
 2, oaistatsig.com
 2, oaiusercontent.com

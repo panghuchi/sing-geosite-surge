@@ -3,4 +3,5 @@
 .minimax.io
 .minimaxi.com
 .xingyeai.com
+cdn.hailuo.ai
 filecdn.minimax.chat

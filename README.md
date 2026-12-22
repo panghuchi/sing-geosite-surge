@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: d346b84cd7f208654fe873be08e3ad1c3638371f744f524773d44ba9ef6d6517
+Source fingerprint: c6010f3ebb5a9310a9665fe405ee96445ba10eb01c74c96b97cca1f0bd6fb412
 
 ## surge
 
@@ -114,22 +114,35 @@ Exact domains are mapped to suffixes (including subdomains). Unsupported conditi
 
 ### geosite-ai-alibaba — domain expansion
 
-8 exact domains mapped to suffixes:
+21 exact domains mapped to suffixes:
 
 ```text
 bailian.console.aliyun.com
+cn-hongkong.dashscope.aliyuncs.com
+dashscope-a717.oss-accelerate.aliyuncs.com
 dashscope-intl.aliyuncs.com
+dashscope-result-bj.oss-accelerate.aliyuncs.com
+dashscope-result-bj.oss-cn-beijing.aliyuncs.com
+dashscope-result-cd.oss-cn-chengdu.aliyuncs.com
+dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com
+dashscope-result-hy.oss-cn-heyuan.aliyuncs.com
+dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com
+dashscope-result-sh.oss-accelerate.aliyuncs.com
+dashscope-result-sh.oss-cn-shanghai.aliyuncs.com
+dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com
+dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com
+dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com
+dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com
+dashscope-us.aliyuncs.com
 dashscope.aliyuncs.com
 qodercn-jb.oss-cn-hangzhou.aliyuncs.com
-token-plan.ap-southeast-1.maas.aliyuncs.com
-token-plan.cn-beijing.maas.aliyuncs.com
 token-plan.maas.qianwenaiapi.com
 token-plan.maas.qwencloudapi.com
 ```
 
 ### geosite-ai-all — domain expansion
 
-121 exact domains mapped to suffixes:
+260 exact domains mapped to suffixes:
 
 ```text
 agent.xfyun.cn
@@ -139,6 +152,9 @@ ai.youdao.com
 aicloud-fe.ydstatic.com
 aicode.clients.google.com
 aicode.clients6.google.com
+aigc.s3.amazonaws.com
+aip.baidubce.com
+aisandbox-pa-webchannel.clients6.google.com
 alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
@@ -149,6 +165,7 @@ anthropic.com.cdn.cloudflare.net
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
 antigravity.static.usercontent.goog
+api-dx.xf-yun.com
 api-inference.modelscope.ai
 api.cloudflare.com
 api.hunyuan.cloud.tencent.com
@@ -159,24 +176,45 @@ api.statsig.com
 appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
+ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+ark-acg-cn-beijing.tos-cn-beijing.volces.com
+ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+ark-content-generation-cn-beijing.tos-cn-beijing.volces.com
+ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
+ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
+ark.ap-southeast.bytepluses.com
 ark.cn-beijing.volces.com
+asia-northeast1-texttospeech.googleapis.com
+asia-southeast1-texttospeech.googleapis.com
 assets.msn.com
+avatar-hci.xfyousheng.com
+avatarcdn.xfyousheng.com
 aws-language-servers.us-east-1.amazonaws.com
 aws-toolkit-language-servers.amazonaws.com
 bailian.console.aliyun.com
 bing-shopping.microsoft-falcon.io
+biz.peiyinapp.com
 build.nvidia.com
+cbm01.cn-huabei-1.xf-yun.com
 cdn.growthbook.io
+cdn.hailuo.ai
 cdn.usefathom.com
+cdn.wanx.aliyuncs.com
+cdn.wanxai.com
 cdn.workos.com
 challenges.cloudflare.com
 client-api.arkoselabs.com
 client-telemetry.us-east-1.amazonaws.com
 cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
+cn-hongkong.dashscope.aliyuncs.com
+cn-huabei-1.xf-yun.com
 codewhisperer.us-east-1.amazonaws.com
 cognito-identity.us-east-1.amazonaws.com
+commerce-api-sg.capcut.com
 console.xfyun.cn
+content-texttospeech.googleapis.com
+content-texttospeech.mtls.googleapis.com
 copilot-proxy.githubusercontent.com
 copilot-reports.github.com
 copilot-telemetry-service.githubusercontent.com
@@ -184,15 +222,35 @@ copilot-telemetry.githubusercontent.com
 copilot-workspace.githubnext.com
 copilotprodattachments.blob.core.windows.net
 daily-cloudcode-pa.googleapis.com
+dashscope-a717.oss-accelerate.aliyuncs.com
 dashscope-intl.aliyuncs.com
+dashscope-result-bj.oss-accelerate.aliyuncs.com
+dashscope-result-bj.oss-cn-beijing.aliyuncs.com
+dashscope-result-cd.oss-cn-chengdu.aliyuncs.com
+dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com
+dashscope-result-hy.oss-cn-heyuan.aliyuncs.com
+dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com
+dashscope-result-sh.oss-accelerate.aliyuncs.com
+dashscope-result-sh.oss-cn-shanghai.aliyuncs.com
+dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com
+dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com
+dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com
+dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com
+dashscope-us.aliyuncs.com
 dashscope.aliyuncs.com
 default.exp-tas.com
 developer.meta.com
+dnznrvs05pmza.cloudfront.net
 edgeservices.bing.com
+edit-api-sg.capcut.com
 ernie.baidu.com
+eu-texttospeech.googleapis.com
+europe-west2-texttospeech.googleapis.com
 filecdn.minimax.chat
 forwarder.workos.com
 frontend-apps-multi-region.workos.com
+frontier-sg.capcut.com
+frontier.jianying.com
 gateway.bingviz.microsoft.net
 gateway.bingviz.microsoftapp.net
 geminiweb-pa.clients.google.com
@@ -200,9 +258,14 @@ geminiweb-pa.clients6.google.com
 hunyuan.tencentcloudapi.com
 idetoolkits-hostedfiles.amazonaws.com
 idetoolkits.amazonwebservices.com
+iflytts.oss-cn-qingdao.aliyuncs.com
+images.higgs.ai
 images.workoscdn.com
+img-1336283408.cos.accelerate.myqcloud.com
 integrate.api.nvidia.com
 js.stripe.com
+kieai.redpandaai.co
+lf3-lv-buz.vlabstatic.com
 liblibai-online.liblib.cloud
 liblibai-web-static.liblib.cloud
 llama.developer.meta.com
@@ -212,11 +275,34 @@ maas-coding-api.cn-huabei-1.xf-yun.com
 maas-token-api-lac.xf-yun.com
 maas-token-api.cn-huabei-1.xf-yun.com
 maas.xfyun.cn
+nls-gateway-cn-beijing.aliyuncs.com
+nls-gateway-cn-shanghai.aliyuncs.com
+nls-gateway-cn-shenzhen.aliyuncs.com
+nls-meta.cn-shanghai.aliyuncs.com
+northamerica-northeast1-texttospeech.googleapis.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
 odc.officeapps.live.com
 openapi.youdao.com
+openspeech.bytedance.com
+openstorage.xfyousheng.com
+opentrain.xfyousheng.com
 origin-tracker.githubusercontent.com
+p11-artist-safe-sign.byteimg.com
+p11-dreamina-safe-sign.byteimg.com
+p11-seeyou-cn.byteimg.com
+p16-dreamina-sign-sg.ibyteimg.com
+p16-seeyou-sg.ibyteimg.com
+p19-dreamina-sign-sg.ibyteimg.com
+p26-artist-safe-sign.byteimg.com
+p26-dreamina-safe-sign.byteimg.com
+p26-dreamina-sign.byteimg.com
+p3-artist-safe-sign.byteimg.com
+p3-dreamina-safe-sign.byteimg.com
+p3-dreamina-sign.byteimg.com
+p9-dreamina-sign.byteimg.com
+peiyin.xunfei.cn
+peiyinshenqi-1254161078.file.myqcloud.com
 ppl-ai-file-upload.s3.amazonaws.com
 pplx-res.cloudinary.com
 production-copilot-host-austriaeast.webpubsub.azure.com
@@ -231,21 +317,87 @@ qanything.ai
 qanything.youdao.com
 qianfan.baidubce.com
 qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+runway-static-assets.s3.amazonaws.com
+seko-resource.sensetime.com
 servd-anthropic-website.b-cdn.net
 setup.workos.com
+sf16-web-login-neutral.capcutstatic.com
+sf16-web-tos-buz.capcutstatic.com
 spark-api-open.xf-yun.com
 spark-api.xf-yun.com
 spark-openapi-n.cn-huabei-1.xf-yun.com
+speech.azure.cn
+speech.azure.us
+speech.microsoft.com
 sso.xfyun.cn
+static-oiioii-sg.hogiai.cn
+static-openstorage.xfyousheng.com
+static.aiquickdraw.com
 storage.googleapis.com
 sydney.bing.com
-token-plan.ap-southeast-1.maas.aliyuncs.com
-token-plan.cn-beijing.maas.aliyuncs.com
+tc-nj-backend-ms-pub-cdn.mobvoi.com
+tempfile.aiquickdraw.com
+tempfile.redpandaai.co
+texttospeech.googleapis.com
+texttospeech.mtls.googleapis.com
 token-plan.maas.qianwenaiapi.com
 token-plan.maas.qwencloudapi.com
 tokenhub-intl.tencentmaas.com
 tokenhub.tencentmaas.com
 tokenplan.youdao.com
+tsn.baidu.com
+tts-api.xfyun.cn
+tts.ap-bangkok.tencentcloudapi.com
+tts.ap-beijing.tencentcloudapi.com
+tts.ap-chengdu.tencentcloudapi.com
+tts.ap-chongqing.tencentcloudapi.com
+tts.ap-guangzhou.tencentcloudapi.com
+tts.ap-hongkong.tencentcloudapi.com
+tts.ap-jakarta.tencentcloudapi.com
+tts.ap-nanjing.tencentcloudapi.com
+tts.ap-seoul.tencentcloudapi.com
+tts.ap-shanghai-fsi.tencentcloudapi.com
+tts.ap-shanghai.tencentcloudapi.com
+tts.ap-shenzhen-fsi.tencentcloudapi.com
+tts.ap-singapore.tencentcloudapi.com
+tts.ap-tokyo.tencentcloudapi.com
+tts.cloud.tencent.com
+tts.eu-frankfurt.tencentcloudapi.com
+tts.intl.tencentcloudapi.com
+tts.na-ashburn.tencentcloudapi.com
+tts.na-siliconvalley.tencentcloudapi.com
+tts.sa-saopaulo.tencentcloudapi.com
+tts.tencentcloudapi.com
+txcdn.peiyinapp.com
+us-central1-speechifymobile.cloudfunctions.net
+us-central1-texttospeech.googleapis.com
+us-texttospeech.googleapis.com
+v16-cc.capcut.com
+v3-artist.vlabvod.com
+v6-artist.vlabvod.com
+voice.cn-beijing.volces.com
+vrs.ap-bangkok.tencentcloudapi.com
+vrs.ap-beijing.tencentcloudapi.com
+vrs.ap-chengdu.tencentcloudapi.com
+vrs.ap-chongqing.tencentcloudapi.com
+vrs.ap-guangzhou.tencentcloudapi.com
+vrs.ap-hongkong.tencentcloudapi.com
+vrs.ap-jakarta.tencentcloudapi.com
+vrs.ap-nanjing.tencentcloudapi.com
+vrs.ap-seoul.tencentcloudapi.com
+vrs.ap-shanghai-fsi.tencentcloudapi.com
+vrs.ap-shanghai.tencentcloudapi.com
+vrs.ap-shenzhen-fsi.tencentcloudapi.com
+vrs.ap-singapore.tencentcloudapi.com
+vrs.ap-tokyo.tencentcloudapi.com
+vrs.eu-frankfurt.tencentcloudapi.com
+vrs.na-ashburn.tencentcloudapi.com
+vrs.na-siliconvalley.tencentcloudapi.com
+vrs.sa-saopaulo.tencentcloudapi.com
+vrs.tencentcloudapi.com
+wanx.biz.aliyun.com
+wanxiang.aliyun.com
+web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 wenxin.baidu.com
@@ -362,23 +514,53 @@ yiyan.baidu.com
 
 ### geosite-ai-cn — domain expansion
 
-41 exact domains mapped to suffixes:
+141 exact domains mapped to suffixes:
 
 ```text
 agent.xfyun.cn
 ai.youdao.com
 aicloud-fe.ydstatic.com
+aip.baidubce.com
+api-dx.xf-yun.com
 api-inference.modelscope.ai
 api.hunyuan.cloud.tencent.com
 api.modelarts-maas.com
+ark-acg-cn-beijing.tos-cn-beijing.volces.com
+ark-content-generation-cn-beijing.tos-cn-beijing.volces.com
+ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
 ark.cn-beijing.volces.com
+avatar-hci.xfyousheng.com
+avatarcdn.xfyousheng.com
 bailian.console.aliyun.com
+biz.peiyinapp.com
+cbm01.cn-huabei-1.xf-yun.com
+cdn.hailuo.ai
+cdn.wanx.aliyuncs.com
+cn-hongkong.dashscope.aliyuncs.com
+cn-huabei-1.xf-yun.com
 console.xfyun.cn
+dashscope-a717.oss-accelerate.aliyuncs.com
 dashscope-intl.aliyuncs.com
+dashscope-result-bj.oss-accelerate.aliyuncs.com
+dashscope-result-bj.oss-cn-beijing.aliyuncs.com
+dashscope-result-cd.oss-cn-chengdu.aliyuncs.com
+dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com
+dashscope-result-hy.oss-cn-heyuan.aliyuncs.com
+dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com
+dashscope-result-sh.oss-accelerate.aliyuncs.com
+dashscope-result-sh.oss-cn-shanghai.aliyuncs.com
+dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com
+dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com
+dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com
+dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com
+dashscope-us.aliyuncs.com
 dashscope.aliyuncs.com
 ernie.baidu.com
 filecdn.minimax.chat
+frontier.jianying.com
 hunyuan.tencentcloudapi.com
+iflytts.oss-cn-qingdao.aliyuncs.com
+lf3-lv-buz.vlabstatic.com
 liblibai-online.liblib.cloud
 liblibai-web-static.liblib.cloud
 maas-api.cn-huabei-1.xf-yun.com
@@ -386,22 +568,92 @@ maas-coding-api.cn-huabei-1.xf-yun.com
 maas-token-api-lac.xf-yun.com
 maas-token-api.cn-huabei-1.xf-yun.com
 maas.xfyun.cn
+nls-gateway-cn-beijing.aliyuncs.com
+nls-gateway-cn-shanghai.aliyuncs.com
+nls-gateway-cn-shenzhen.aliyuncs.com
+nls-meta.cn-shanghai.aliyuncs.com
 openapi.youdao.com
+openspeech.bytedance.com
+openstorage.xfyousheng.com
+opentrain.xfyousheng.com
+p11-artist-safe-sign.byteimg.com
+p11-dreamina-safe-sign.byteimg.com
+p11-seeyou-cn.byteimg.com
+p26-artist-safe-sign.byteimg.com
+p26-dreamina-safe-sign.byteimg.com
+p26-dreamina-sign.byteimg.com
+p3-artist-safe-sign.byteimg.com
+p3-dreamina-safe-sign.byteimg.com
+p3-dreamina-sign.byteimg.com
+p9-dreamina-sign.byteimg.com
+peiyin.xunfei.cn
+peiyinshenqi-1254161078.file.myqcloud.com
 qanything.ai
 qanything.youdao.com
 qianfan.baidubce.com
 qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+seko-resource.sensetime.com
 spark-api-open.xf-yun.com
 spark-api.xf-yun.com
 spark-openapi-n.cn-huabei-1.xf-yun.com
+speech.azure.cn
 sso.xfyun.cn
-token-plan.ap-southeast-1.maas.aliyuncs.com
-token-plan.cn-beijing.maas.aliyuncs.com
+static-openstorage.xfyousheng.com
+tc-nj-backend-ms-pub-cdn.mobvoi.com
 token-plan.maas.qianwenaiapi.com
 token-plan.maas.qwencloudapi.com
 tokenhub-intl.tencentmaas.com
 tokenhub.tencentmaas.com
 tokenplan.youdao.com
+tsn.baidu.com
+tts-api.xfyun.cn
+tts.ap-bangkok.tencentcloudapi.com
+tts.ap-beijing.tencentcloudapi.com
+tts.ap-chengdu.tencentcloudapi.com
+tts.ap-chongqing.tencentcloudapi.com
+tts.ap-guangzhou.tencentcloudapi.com
+tts.ap-hongkong.tencentcloudapi.com
+tts.ap-jakarta.tencentcloudapi.com
+tts.ap-nanjing.tencentcloudapi.com
+tts.ap-seoul.tencentcloudapi.com
+tts.ap-shanghai-fsi.tencentcloudapi.com
+tts.ap-shanghai.tencentcloudapi.com
+tts.ap-shenzhen-fsi.tencentcloudapi.com
+tts.ap-singapore.tencentcloudapi.com
+tts.ap-tokyo.tencentcloudapi.com
+tts.cloud.tencent.com
+tts.eu-frankfurt.tencentcloudapi.com
+tts.intl.tencentcloudapi.com
+tts.na-ashburn.tencentcloudapi.com
+tts.na-siliconvalley.tencentcloudapi.com
+tts.sa-saopaulo.tencentcloudapi.com
+tts.tencentcloudapi.com
+txcdn.peiyinapp.com
+v3-artist.vlabvod.com
+v6-artist.vlabvod.com
+voice.cn-beijing.volces.com
+vrs.ap-bangkok.tencentcloudapi.com
+vrs.ap-beijing.tencentcloudapi.com
+vrs.ap-chengdu.tencentcloudapi.com
+vrs.ap-chongqing.tencentcloudapi.com
+vrs.ap-guangzhou.tencentcloudapi.com
+vrs.ap-hongkong.tencentcloudapi.com
+vrs.ap-jakarta.tencentcloudapi.com
+vrs.ap-nanjing.tencentcloudapi.com
+vrs.ap-seoul.tencentcloudapi.com
+vrs.ap-shanghai-fsi.tencentcloudapi.com
+vrs.ap-shanghai.tencentcloudapi.com
+vrs.ap-shenzhen-fsi.tencentcloudapi.com
+vrs.ap-singapore.tencentcloudapi.com
+vrs.ap-tokyo.tencentcloudapi.com
+vrs.eu-frankfurt.tencentcloudapi.com
+vrs.na-ashburn.tencentcloudapi.com
+vrs.na-siliconvalley.tencentcloudapi.com
+vrs.sa-saopaulo.tencentcloudapi.com
+vrs.tencentcloudapi.com
+wanx.biz.aliyun.com
+wanxiang.aliyun.com
+web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com
 wenxin.baidu.com
 xingchen-api.xf-yun.com
 xinghuo.xfyun.cn
@@ -422,11 +674,12 @@ cursor
 
 ### geosite-ai-google — domain expansion
 
-21 exact domains mapped to suffixes:
+22 exact domains mapped to suffixes:
 
 ```text
 aicode.clients.google.com
 aicode.clients6.google.com
+aisandbox-pa-webchannel.clients6.google.com
 alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
@@ -472,7 +725,7 @@ llama.developer.meta.com
 
 ### geosite-ai-microsoft — domain expansion
 
-23 exact domains mapped to suffixes:
+25 exact domains mapped to suffixes:
 
 ```text
 api.msn.com
@@ -481,6 +734,8 @@ bing-shopping.microsoft-falcon.io
 challenges.cloudflare.com
 copilot-proxy.githubusercontent.com
 copilot-reports.github.com
+copilot-telemetry-service.githubusercontent.com
+copilot-telemetry.githubusercontent.com
 copilot-workspace.githubnext.com
 copilotprodattachments.blob.core.windows.net
 default.exp-tas.com
@@ -502,18 +757,20 @@ sydney.bing.com
 
 ### geosite-ai-minimax — domain expansion
 
-1 exact domains mapped to suffixes:
+2 exact domains mapped to suffixes:
 
 ```text
+cdn.hailuo.ai
 filecdn.minimax.chat
 ```
 
 ### geosite-ai-openai — domain expansion
 
-10 exact domains mapped to suffixes:
+16 exact domains mapped to suffixes:
 
 ```text
 api.statsig.com
+browser-intake-datadoghq.com
 cdn.workos.com
 challenges.cloudflare.com
 client-api.arkoselabs.com
@@ -521,6 +778,11 @@ forwarder.workos.com
 frontend-apps-multi-region.workos.com
 images.workoscdn.com
 js.stripe.com
+o207216.ingest.sentry.io
+o207216.ingest.us.sentry.io
+o33249.ingest.sentry.io
+o33249.ingest.us.sentry.io
+rum.browser-intake-datadoghq.com
 setup.workos.com
 workos.imgix.net
 ```
@@ -1419,13 +1681,15 @@ yt3.googleusercontent.com
 
 ### geosite-ai-!cn — domain expansion
 
-80 exact domains mapped to suffixes:
+119 exact domains mapped to suffixes:
 
 ```text
 ai-gateway.vercel.sh
 ai.developer.meta.com
 aicode.clients.google.com
 aicode.clients6.google.com
+aigc.s3.amazonaws.com
+aisandbox-pa-webchannel.clients6.google.com
 alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
@@ -1443,6 +1707,12 @@ api.statsig.com
 appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
+ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
+ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
+ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
+ark.ap-southeast.bytepluses.com
+asia-northeast1-texttospeech.googleapis.com
+asia-southeast1-texttospeech.googleapis.com
 assets.msn.com
 aws-language-servers.us-east-1.amazonaws.com
 aws-toolkit-language-servers.amazonaws.com
@@ -1450,6 +1720,7 @@ bing-shopping.microsoft-falcon.io
 build.nvidia.com
 cdn.growthbook.io
 cdn.usefathom.com
+cdn.wanxai.com
 cdn.workos.com
 challenges.cloudflare.com
 client-api.arkoselabs.com
@@ -1458,6 +1729,9 @@ cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
 codewhisperer.us-east-1.amazonaws.com
 cognito-identity.us-east-1.amazonaws.com
+commerce-api-sg.capcut.com
+content-texttospeech.googleapis.com
+content-texttospeech.mtls.googleapis.com
 copilot-proxy.githubusercontent.com
 copilot-reports.github.com
 copilot-telemetry-service.githubusercontent.com
@@ -1467,24 +1741,36 @@ copilotprodattachments.blob.core.windows.net
 daily-cloudcode-pa.googleapis.com
 default.exp-tas.com
 developer.meta.com
+dnznrvs05pmza.cloudfront.net
 edgeservices.bing.com
+edit-api-sg.capcut.com
+eu-texttospeech.googleapis.com
+europe-west2-texttospeech.googleapis.com
 forwarder.workos.com
 frontend-apps-multi-region.workos.com
+frontier-sg.capcut.com
 gateway.bingviz.microsoft.net
 gateway.bingviz.microsoftapp.net
 geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
 idetoolkits-hostedfiles.amazonaws.com
 idetoolkits.amazonwebservices.com
+images.higgs.ai
 images.workoscdn.com
+img-1336283408.cos.accelerate.myqcloud.com
 integrate.api.nvidia.com
 js.stripe.com
+kieai.redpandaai.co
 llama.developer.meta.com
 location.microsoft.com
+northamerica-northeast1-texttospeech.googleapis.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
 odc.officeapps.live.com
 origin-tracker.githubusercontent.com
+p16-dreamina-sign-sg.ibyteimg.com
+p16-seeyou-sg.ibyteimg.com
+p19-dreamina-sign-sg.ibyteimg.com
 ppl-ai-file-upload.s3.amazonaws.com
 pplx-res.cloudinary.com
 production-copilot-host-austriaeast.webpubsub.azure.com
@@ -1495,10 +1781,25 @@ production-copilot-host-westus.webpubsub.azure.com
 production-copilot-host-westus3.webpubsub.azure.com
 production-copilot-host.webpubsub.azure.com
 q-developer-integration.us-east-1.api.aws
+runway-static-assets.s3.amazonaws.com
 servd-anthropic-website.b-cdn.net
 setup.workos.com
+sf16-web-login-neutral.capcutstatic.com
+sf16-web-tos-buz.capcutstatic.com
+speech.azure.us
+speech.microsoft.com
+static-oiioii-sg.hogiai.cn
+static.aiquickdraw.com
 storage.googleapis.com
 sydney.bing.com
+tempfile.aiquickdraw.com
+tempfile.redpandaai.co
+texttospeech.googleapis.com
+texttospeech.mtls.googleapis.com
+us-central1-speechifymobile.cloudfunctions.net
+us-central1-texttospeech.googleapis.com
+us-texttospeech.googleapis.com
+v16-cc.capcut.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 workos.imgix.net
@@ -1555,23 +1856,23 @@ Counts are canonical rule atoms, not newly covered hostnames.
 
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
-| geosite-ai-alibaba | vpsdance-ai | 18 | 18 |
-| geosite-ai-all | vpsdance-ai | 508 | 508 |
+| geosite-ai-alibaba | vpsdance-ai | 37 | 37 |
+| geosite-ai-all | vpsdance-ai | 720 | 720 |
 | geosite-ai-amazon | vpsdance-ai | 16 | 16 |
 | geosite-ai-anthropic | metacubex | 21 | 21 |
 | geosite-ai-baidu | vpsdance-ai | 4 | 4 |
 | geosite-ai-bytedance | vpsdance-ai | 36 | 36 |
-| geosite-ai-cn | vpsdance-ai | 127 | 127 |
+| geosite-ai-cn | vpsdance-ai | 243 | 243 |
 | geosite-ai-cursor | vpsdance-ai | 8 | 8 |
 | geosite-ai-deepseek | vpsdance-ai | 2 | 2 |
-| geosite-ai-google | vpsdance-ai | 61 | 61 |
+| geosite-ai-google | vpsdance-ai | 62 | 62 |
 | geosite-ai-meta | vpsdance-ai | 13 | 13 |
-| geosite-ai-microsoft | vpsdance-ai | 27 | 27 |
+| geosite-ai-microsoft | vpsdance-ai | 29 | 29 |
 | geosite-ai-midjourney | vpsdance-ai | 1 | 1 |
-| geosite-ai-minimax | vpsdance-ai | 6 | 6 |
+| geosite-ai-minimax | vpsdance-ai | 7 | 7 |
 | geosite-ai-mistral | vpsdance-ai | 1 | 1 |
 | geosite-ai-moonshot | vpsdance-ai | 4 | 4 |
-| geosite-ai-openai | vpsdance-ai | 52 | 52 |
+| geosite-ai-openai | vpsdance-ai | 58 | 58 |
 | geosite-ai-perplexity | vpsdance-ai | 5 | 5 |
 | geosite-ai-tencent | vpsdance-ai | 7 | 7 |
 | geosite-ai-windsurf | vpsdance-ai | 7 | 7 |
@@ -1583,7 +1884,7 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-disney | metacubex | 225 | 225 |
 | geoip-cn | geoip-cn | 8168 | 8168 |
 | geoip-telegram | geoip-telegram | 12 | 12 |
-| geosite-geolocation-!cn | metacubex | 27005 | 27005 |
+| geosite-geolocation-!cn | metacubex | 27006 | 27006 |
 | geosite-geolocation-cn | metacubex | 5586 | 5586 |
 | geosite-github | metacubex | 66 | 66 |
 | geosite-google | metacubex | 1090 | 1090 |

@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "d346b84cd7f208654fe873be08e3ad1c3638371f744f524773d44ba9ef6d6517",
+  "upstream_revision": "c6010f3ebb5a9310a9665fe405ee96445ba10eb01c74c96b97cca1f0bd6fb412",
   "decoder": "sing-box version 1.14.4",
   "complete": 44,
   "unsupported": 0,
@@ -8,7 +8,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "2b349a80639f4bff8c31b8fe485d8149343c169028beaeded16599f2585fbce4",
+      "sha256": "6734dce0c57972222548ed53ecb2b7bbec0d65041a55ac57e743afe8798031a0",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -20,7 +20,7 @@
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
-      "sha256": "31d02d843e26c8d2cd99ddd914211b1c78bf70ebfac88ff77d27134ac8685602",
+      "sha256": "a5cb3b92ad037a8dd2c7e92e6e73ee108113df53a31ef40dd1fbe4dacb84c376",
       "missing_categories": [],
       "publish": true,
       "members": {
@@ -58,7 +58,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "afda325f2c4bf231cdbb0dbe9cb28ac50fa423cf206fa4a1ddabf3a2c7da19ce",
+      "sha256": "007449955ade84a000b4d515abcdddf17c6a703bf2fb4c726af46d4585f26287",
       "labels": {
         "302-ai": {
           "provider": "302-ai",
@@ -79,6 +79,11 @@
           "provider": "alibaba-ai",
           "scope": "cn",
           "name": "Alibaba AI"
+        },
+        "alibaba-speech": {
+          "provider": "alibaba-speech",
+          "scope": "cn",
+          "name": "Alibaba Cloud Intelligent Speech Interaction"
         },
         "amazon-q": {
           "provider": "amazon-q",
@@ -105,6 +110,16 @@
           "scope": "global",
           "name": "Augment Code"
         },
+        "azure-speech-cn": {
+          "provider": "azure-speech-cn",
+          "scope": "cn",
+          "name": "Azure Speech (China)"
+        },
+        "azure-speech": {
+          "provider": "azure-speech",
+          "scope": "global",
+          "name": "Azure Speech"
+        },
         "baichuan-ai": {
           "provider": "baichuan-ai",
           "scope": "cn",
@@ -114,6 +129,11 @@
           "provider": "baidu-ai",
           "scope": "cn",
           "name": "Baidu AI"
+        },
+        "baidu-speech": {
+          "provider": "baidu-speech",
+          "scope": "cn",
+          "name": "Baidu Speech"
         },
         "black-forest-labs": {
           "provider": "black-forest-labs",
@@ -134,6 +154,16 @@
           "provider": "bytedance-ai",
           "scope": "global",
           "name": "ByteDance AI"
+        },
+        "byteplus-ai": {
+          "provider": "byteplus-ai",
+          "scope": "global",
+          "name": "BytePlus ModelArk"
+        },
+        "cartesia": {
+          "provider": "cartesia",
+          "scope": "global",
+          "name": "Cartesia"
         },
         "cerebras": {
           "provider": "cerebras",
@@ -220,6 +250,11 @@
           "scope": "global",
           "name": "Cursor"
         },
+        "deepgram": {
+          "provider": "deepgram",
+          "scope": "global",
+          "name": "Deepgram"
+        },
         "deepinfra": {
           "provider": "deepinfra",
           "scope": "global",
@@ -250,10 +285,30 @@
           "scope": "global",
           "name": "Dify"
         },
+        "domoai": {
+          "provider": "domoai",
+          "scope": "global",
+          "name": "DomoAI"
+        },
+        "dreamina": {
+          "provider": "dreamina",
+          "scope": "global",
+          "name": "Dreamina"
+        },
+        "dubverse": {
+          "provider": "dubverse",
+          "scope": "global",
+          "name": "Dubverse"
+        },
         "duck-ai": {
           "provider": "duck-ai",
           "scope": "global",
           "name": "DuckDuckGo AI"
+        },
+        "dupdub": {
+          "provider": "dupdub",
+          "scope": "global",
+          "name": "DupDub"
         },
         "eigent": {
           "provider": "eigent",
@@ -270,10 +325,25 @@
           "scope": "global",
           "name": "Factory"
         },
+        "fal": {
+          "provider": "fal",
+          "scope": "global",
+          "name": "fal.ai"
+        },
         "fireworks-ai": {
           "provider": "fireworks-ai",
           "scope": "global",
           "name": "Fireworks AI"
+        },
+        "fish-audio": {
+          "provider": "fish-audio",
+          "scope": "global",
+          "name": "Fish Audio"
+        },
+        "flova": {
+          "provider": "flova",
+          "scope": "global",
+          "name": "Flova"
         },
         "gamma": {
           "provider": "gamma",
@@ -290,6 +360,16 @@
           "scope": "global",
           "name": "Google AI"
         },
+        "google-flow": {
+          "provider": "google-flow",
+          "scope": "global",
+          "name": "Google Flow"
+        },
+        "google-tts": {
+          "provider": "google-tts",
+          "scope": "global",
+          "name": "Google Cloud Text-to-Speech"
+        },
         "grammarly": {
           "provider": "grammarly",
           "scope": "global",
@@ -305,6 +385,11 @@
           "scope": "global",
           "name": "H2O.ai"
         },
+        "hailuo-ai": {
+          "provider": "hailuo-ai",
+          "scope": "global",
+          "name": "Hailuo AI"
+        },
         "hermes-agent": {
           "provider": "hermes-agent",
           "scope": "global",
@@ -314,6 +399,11 @@
           "provider": "heygen",
           "scope": "global",
           "name": "HeyGen"
+        },
+        "higgsfield": {
+          "provider": "higgsfield",
+          "scope": "global",
+          "name": "Higgsfield"
         },
         "huawei-maas": {
           "provider": "huawei-maas",
@@ -330,6 +420,11 @@
           "scope": "global",
           "name": "Ideogram"
         },
+        "iflytek-voice": {
+          "provider": "iflytek-voice",
+          "scope": "cn",
+          "name": "iFLYTEK Voice"
+        },
         "iflytek": {
           "provider": "iflytek",
           "scope": "cn",
@@ -340,6 +435,11 @@
           "scope": "global",
           "name": "Inflection / Pi"
         },
+        "invideo": {
+          "provider": "invideo",
+          "scope": "global",
+          "name": "InVideo"
+        },
         "jasper": {
           "provider": "jasper",
           "scope": "global",
@@ -349,6 +449,16 @@
           "provider": "jetbrains-ai",
           "scope": "global",
           "name": "JetBrains AI"
+        },
+        "jimeng": {
+          "provider": "jimeng",
+          "scope": "cn",
+          "name": "Jimeng AI"
+        },
+        "kie-ai": {
+          "provider": "kie-ai",
+          "scope": "global",
+          "name": "Kie.ai"
         },
         "kilo": {
           "provider": "kilo",
@@ -364,6 +474,11 @@
           "provider": "kling-ai",
           "scope": "cn",
           "name": "Kling AI"
+        },
+        "krea": {
+          "provider": "krea",
+          "scope": "global",
+          "name": "Krea"
         },
         "langchain": {
           "provider": "langchain",
@@ -404,6 +519,11 @@
           "provider": "lovart",
           "scope": "global",
           "name": "Lovart"
+        },
+        "ltx-studio": {
+          "provider": "ltx-studio",
+          "scope": "global",
+          "name": "LTX Studio"
         },
         "luma-ai": {
           "provider": "luma-ai",
@@ -455,6 +575,21 @@
           "scope": "cn",
           "name": "Moonshot AI"
         },
+        "moyin": {
+          "provider": "moyin",
+          "scope": "cn",
+          "name": "Moyin"
+        },
+        "murf": {
+          "provider": "murf",
+          "scope": "global",
+          "name": "Murf AI"
+        },
+        "noiz": {
+          "provider": "noiz",
+          "scope": "global",
+          "name": "Noiz AI"
+        },
         "novita-ai": {
           "provider": "novita-ai",
           "scope": "global",
@@ -464,6 +599,11 @@
           "provider": "nvidia-nim",
           "scope": "global",
           "name": "NVIDIA NIM"
+        },
+        "oiioii": {
+          "provider": "oiioii",
+          "scope": "global",
+          "name": "OiiOii"
         },
         "ollama": {
           "provider": "ollama",
@@ -505,6 +645,16 @@
           "scope": "global",
           "name": "Otter.ai"
         },
+        "peiyine": {
+          "provider": "peiyine",
+          "scope": "cn",
+          "name": "Peiyine"
+        },
+        "peiyinshenqi": {
+          "provider": "peiyinshenqi",
+          "scope": "cn",
+          "name": "Peiyin Shenqi"
+        },
         "perplexity": {
           "provider": "perplexity",
           "scope": "global",
@@ -520,6 +670,11 @@
           "scope": "global",
           "name": "Pika"
         },
+        "pixverse": {
+          "provider": "pixverse",
+          "scope": "global",
+          "name": "PixVerse"
+        },
         "poe": {
           "provider": "poe",
           "scope": "global",
@@ -534,6 +689,11 @@
           "provider": "qoder",
           "scope": "global",
           "name": "Qoder"
+        },
+        "rask": {
+          "provider": "rask",
+          "scope": "global",
+          "name": "Rask AI"
         },
         "recraft": {
           "provider": "recraft",
@@ -560,6 +720,16 @@
           "scope": "cn",
           "name": "RWKV"
         },
+        "seaart": {
+          "provider": "seaart",
+          "scope": "global",
+          "name": "SeaArt AI"
+        },
+        "seko": {
+          "provider": "seko",
+          "scope": "cn",
+          "name": "Seko"
+        },
         "sensenova": {
           "provider": "sensenova",
           "scope": "cn",
@@ -570,10 +740,20 @@
           "scope": "cn",
           "name": "SiliconFlow"
         },
+        "skyreels": {
+          "provider": "skyreels",
+          "scope": "global",
+          "name": "SkyReels"
+        },
         "sourcegraph": {
           "provider": "sourcegraph",
           "scope": "global",
           "name": "Sourcegraph"
+        },
+        "speechify": {
+          "provider": "speechify",
+          "scope": "global",
+          "name": "Speechify"
         },
         "stability-ai": {
           "provider": "stability-ai",
@@ -605,15 +785,40 @@
           "scope": "global",
           "name": "Tabnine"
         },
+        "tapnow-cn": {
+          "provider": "tapnow-cn",
+          "scope": "cn",
+          "name": "TapNow (China)"
+        },
+        "tapnow": {
+          "provider": "tapnow",
+          "scope": "global",
+          "name": "TapNow"
+        },
         "tencent-ai": {
           "provider": "tencent-ai",
           "scope": "cn",
           "name": "Tencent AI"
         },
+        "tencent-speech": {
+          "provider": "tencent-speech",
+          "scope": "cn",
+          "name": "Tencent Cloud Speech"
+        },
         "together-ai": {
           "provider": "together-ai",
           "scope": "global",
           "name": "Together AI"
+        },
+        "topview": {
+          "provider": "topview",
+          "scope": "global",
+          "name": "TopView"
+        },
+        "typecast": {
+          "provider": "typecast",
+          "scope": "global",
+          "name": "Typecast"
         },
         "udio": {
           "provider": "udio",
@@ -630,6 +835,26 @@
           "scope": "global",
           "name": "Vercel AI Gateway"
         },
+        "vidnoz": {
+          "provider": "vidnoz",
+          "scope": "global",
+          "name": "Vidnoz"
+        },
+        "vidu-cn": {
+          "provider": "vidu-cn",
+          "scope": "cn",
+          "name": "Vidu (China)"
+        },
+        "vidu": {
+          "provider": "vidu",
+          "scope": "global",
+          "name": "Vidu"
+        },
+        "viggle": {
+          "provider": "viggle",
+          "scope": "global",
+          "name": "Viggle"
+        },
         "volcengine-ai": {
           "provider": "volcengine-ai",
           "scope": "cn",
@@ -639,6 +864,21 @@
           "provider": "voyage-ai",
           "scope": "global",
           "name": "Voyage AI"
+        },
+        "wan-cn": {
+          "provider": "wan-cn",
+          "scope": "cn",
+          "name": "Wan (China)"
+        },
+        "wan": {
+          "provider": "wan",
+          "scope": "global",
+          "name": "Wan"
+        },
+        "wavespeed": {
+          "provider": "wavespeed",
+          "scope": "global",
+          "name": "WaveSpeedAI"
         },
         "windsurf": {
           "provider": "windsurf",
@@ -696,7 +936,11 @@
         },
         "alibaba-ai": {
           "archive_member": "data/providers/alibaba-ai.yaml",
-          "sha256": "262e0a8b9c2e8cecb8803ee1a1b4f243e65754409a4a0f8f8e3b1dfefeaa6f14"
+          "sha256": "1f2b217eb757dcbe6bb4e84ca476df82adc972b0639545e2f0f20d122660c85f"
+        },
+        "alibaba-speech": {
+          "archive_member": "data/providers/alibaba-speech.yaml",
+          "sha256": "8b56730f3af84ff830f8b23902a1af48901f2354a2e51cb963ad4cd746f012d1"
         },
         "amazon-q": {
           "archive_member": "data/providers/amazon-q.yaml",
@@ -704,7 +948,7 @@
         },
         "anthropic": {
           "archive_member": "data/providers/anthropic.yaml",
-          "sha256": "9fce598bb503358a2b42b469eb472c253c2f088d3421812e1d7459755f1e9a0c"
+          "sha256": "fa8d08f3253d046f39500a2fb107969d1a43ff808bd99bed1b2274273f44e32a"
         },
         "anythingllm": {
           "archive_member": "data/providers/anythingllm.yaml",
@@ -718,6 +962,14 @@
           "archive_member": "data/providers/augment-code.yaml",
           "sha256": "40e9ccd84bd3b6d5043bcf75020c8731d18ecb7d391a5b2e2759742ab1729ff5"
         },
+        "azure-speech-cn": {
+          "archive_member": "data/providers/azure-speech-cn.yaml",
+          "sha256": "221f6b489a9074934ba941a2e87fc7b91c0be7b90029fe2d2551e5b03877b9f0"
+        },
+        "azure-speech": {
+          "archive_member": "data/providers/azure-speech.yaml",
+          "sha256": "f67fdb41a7c8060aed4c18949a08a92ef5663db02482de2bf9afea9eebdc1254"
+        },
         "baichuan-ai": {
           "archive_member": "data/providers/baichuan-ai.yaml",
           "sha256": "b4755de65c70694854bec06100cbea180244b8d8dcbd79b3cf87f341ec43fda6"
@@ -725,6 +977,10 @@
         "baidu-ai": {
           "archive_member": "data/providers/baidu-ai.yaml",
           "sha256": "7f0a71e3fe7cf769e61d4003c293e034bca3cacfd6a216ceac0edd9036c20e83"
+        },
+        "baidu-speech": {
+          "archive_member": "data/providers/baidu-speech.yaml",
+          "sha256": "5a411459c048e81fa3a406416c501e71b10b7e31610247aaa6795b6f7c611a43"
         },
         "black-forest-labs": {
           "archive_member": "data/providers/black-forest-labs.yaml",
@@ -741,6 +997,14 @@
         "bytedance-ai": {
           "archive_member": "data/providers/bytedance-ai.yaml",
           "sha256": "9e7a6083aa3f3871ac8eabcff31a4de927adbc7f1d47360efc1ac74703f40ec4"
+        },
+        "byteplus-ai": {
+          "archive_member": "data/providers/byteplus-ai.yaml",
+          "sha256": "663701c1599356b76edaad0e65e00295001f3f23812117eb0da7f55dfb7a680a"
+        },
+        "cartesia": {
+          "archive_member": "data/providers/cartesia.yaml",
+          "sha256": "c11ed46283abe9c92510cb013753ecd23ac7b4259e00a7544a9fef9804b45aa3"
         },
         "cerebras": {
           "archive_member": "data/providers/cerebras.yaml",
@@ -800,7 +1064,7 @@
         },
         "copilot": {
           "archive_member": "data/providers/copilot.yaml",
-          "sha256": "782ffe04b7550a95097c231a1dd4fb9694f6359df3575d3e45601c2193d3582a"
+          "sha256": "d958e1f5d7b7a2991df63bf778f61a40fe5f3dfb534f9adfde62b3935baff019"
         },
         "crewai": {
           "archive_member": "data/providers/crewai.yaml",
@@ -809,6 +1073,10 @@
         "cursor": {
           "archive_member": "data/providers/cursor.yaml",
           "sha256": "bfeffcea05fe559d224f6272235417d1df8e3bd6f21a1ea1788a4ef1b52eb522"
+        },
+        "deepgram": {
+          "archive_member": "data/providers/deepgram.yaml",
+          "sha256": "75197cee6c414c95cbbfff6ea053966828cca5460243ba672c4832f3dcab159b"
         },
         "deepinfra": {
           "archive_member": "data/providers/deepinfra.yaml",
@@ -834,9 +1102,25 @@
           "archive_member": "data/providers/dify.yaml",
           "sha256": "2a9b70438cc73f4c448e0d4f8ef3a971108a6a54827cb2ffe9379a41081912c9"
         },
+        "domoai": {
+          "archive_member": "data/providers/domoai.yaml",
+          "sha256": "38e3f1f6bbc4ee16a6c7d603820ed89a92726379e9e76fc911a7650ca5a0151c"
+        },
+        "dreamina": {
+          "archive_member": "data/providers/dreamina.yaml",
+          "sha256": "6dea5a63f78ff264e5cf35936bbbb11e58ba30c01b81f73481f1c16a9ee173d3"
+        },
+        "dubverse": {
+          "archive_member": "data/providers/dubverse.yaml",
+          "sha256": "aec4b800a984fe2fa554b7feb806a5f7fa0098b1bbba4f13182b5d32e0b02bac"
+        },
         "duck-ai": {
           "archive_member": "data/providers/duck-ai.yaml",
           "sha256": "9f6c0647b80d512008b585b3ad4ae2e188d7a5ab321bc362b54bbc02567af4c4"
+        },
+        "dupdub": {
+          "archive_member": "data/providers/dupdub.yaml",
+          "sha256": "e4d03df330b1d951110be25e04fc62025b5a2837858848295ebec4dbc5a39232"
         },
         "eigent": {
           "archive_member": "data/providers/eigent.yaml",
@@ -850,9 +1134,21 @@
           "archive_member": "data/providers/factory.yaml",
           "sha256": "9c8694675d8c730d7dd52547ff8d6158cf7d337e6710af751b6963200cb661a2"
         },
+        "fal": {
+          "archive_member": "data/providers/fal.yaml",
+          "sha256": "fbc71d78fc276426201c6ba8d8f96e03529462877940b9462b61659025659ba3"
+        },
         "fireworks-ai": {
           "archive_member": "data/providers/fireworks-ai.yaml",
           "sha256": "86c629a1c69d8cd733cd8db8c5f251a2efa044b554af9471bccd6bb7fae99f83"
+        },
+        "fish-audio": {
+          "archive_member": "data/providers/fish-audio.yaml",
+          "sha256": "9eb0f2144b11c773fbe8fa95a8aa64456de722d97fdd980ab0aaa19da08d7f8d"
+        },
+        "flova": {
+          "archive_member": "data/providers/flova.yaml",
+          "sha256": "86764c9e2c5de56a551dc5bb1d7ac4ad092e2930497168555ff61a0e941b1d5a"
         },
         "gamma": {
           "archive_member": "data/providers/gamma.yaml",
@@ -864,7 +1160,15 @@
         },
         "google-ai": {
           "archive_member": "data/providers/google-ai.yaml",
-          "sha256": "1ceb0ebaa12a792cf94c2e41865d8f38052250b6bc1a53e6962d70fecd8b712e"
+          "sha256": "ed51f153610d77b99a01f6c2b62cee113ae3ffba5d22ca8a4a821edb7773b210"
+        },
+        "google-flow": {
+          "archive_member": "data/providers/google-flow.yaml",
+          "sha256": "914c63114162da92732ec95376fcc882d5fa6a8ecd4b0eca4f2f205a1ef77365"
+        },
+        "google-tts": {
+          "archive_member": "data/providers/google-tts.yaml",
+          "sha256": "343ed7c43deafc53b370da3984443acb400ba41cbf4f52e3465155951dbf21e4"
         },
         "grammarly": {
           "archive_member": "data/providers/grammarly.yaml",
@@ -878,13 +1182,21 @@
           "archive_member": "data/providers/h2o-ai.yaml",
           "sha256": "c3bf6de74dd09850c211c56e7bd9402aa858a29a9e0ca9cb684c367b3868ac57"
         },
+        "hailuo-ai": {
+          "archive_member": "data/providers/hailuo-ai.yaml",
+          "sha256": "015862a23950785a9c477bba97e18490d674fc8c25144e9099ff750c53ec4e15"
+        },
         "hermes-agent": {
           "archive_member": "data/providers/hermes-agent.yaml",
           "sha256": "f10cea6041f3ae9df4bcdccf483e77a745ae4edebd605c51fd231cb767d769bf"
         },
         "heygen": {
           "archive_member": "data/providers/heygen.yaml",
-          "sha256": "4aaafc6adff5a29a1128608ffc69cc1d4056448204e4ce7ce3aac82cba069d63"
+          "sha256": "1178f57352a303978565fcfbc6ec85f1c6167eb3f1c872c42de6247c3eae538f"
+        },
+        "higgsfield": {
+          "archive_member": "data/providers/higgsfield.yaml",
+          "sha256": "ea19d307d7d12bdb3a55f9bdbded3378b3cb5ac96a29e5c253538e31f727dfaa"
         },
         "huawei-maas": {
           "archive_member": "data/providers/huawei-maas.yaml",
@@ -898,6 +1210,10 @@
           "archive_member": "data/providers/ideogram.yaml",
           "sha256": "1b3e9de4b2afb1a8e14374904b6f7c0c781c228b6ae41c9e1993f59b23430cf4"
         },
+        "iflytek-voice": {
+          "archive_member": "data/providers/iflytek-voice.yaml",
+          "sha256": "7e0601eace0f7cf1558ee07702ab9641a2db09bef79ab62371b5db2b68ab04ed"
+        },
         "iflytek": {
           "archive_member": "data/providers/iflytek.yaml",
           "sha256": "4045fd889b89dd8f6a83cd7a1fbb2cd9bb98c5f86fbf02d54bc9a17b38617e0d"
@@ -906,6 +1222,10 @@
           "archive_member": "data/providers/inflection.yaml",
           "sha256": "a3609937e8c0be6efefb9fd79da5acbcc0ac5da78737df708328f473a9d83a0b"
         },
+        "invideo": {
+          "archive_member": "data/providers/invideo.yaml",
+          "sha256": "6b39e2d0f0ca3693aa3899bd3964a8e15feeff064fdca443deedac1e8aeeaf7e"
+        },
         "jasper": {
           "archive_member": "data/providers/jasper.yaml",
           "sha256": "396ec66907db007cc05a4dab227143f2d987d961f356c1f34e32cc88082846cb"
@@ -913,6 +1233,14 @@
         "jetbrains-ai": {
           "archive_member": "data/providers/jetbrains-ai.yaml",
           "sha256": "584965c9b69790d93230e36fc849a3bf92d67a21d53fe066e08621c5b9cad9a5"
+        },
+        "jimeng": {
+          "archive_member": "data/providers/jimeng.yaml",
+          "sha256": "1bf25d7c75e66589f5415051da336dac60de4eeb8ea2200de1f3cfc7840ff96d"
+        },
+        "kie-ai": {
+          "archive_member": "data/providers/kie-ai.yaml",
+          "sha256": "380d26b224516426ef4e4aae8734ef771ced07c081045f57d84cc3f42fc02215"
         },
         "kilo": {
           "archive_member": "data/providers/kilo.yaml",
@@ -925,6 +1253,10 @@
         "kling-ai": {
           "archive_member": "data/providers/kling-ai.yaml",
           "sha256": "4a0b5ad1d01533181d4847fe0a0fbc95e08d54d2f43be0135e8c727c1400742a"
+        },
+        "krea": {
+          "archive_member": "data/providers/krea.yaml",
+          "sha256": "08aff8a4562448cd848289f246ac1f1324ced626d27ff3f84f3ce04125f1dac5"
         },
         "langchain": {
           "archive_member": "data/providers/langchain.yaml",
@@ -958,9 +1290,13 @@
           "archive_member": "data/providers/lovart.yaml",
           "sha256": "507d8a53899b82cf9636fba713d1cf278de4be59e3afa128475bf0e38d7310f2"
         },
+        "ltx-studio": {
+          "archive_member": "data/providers/ltx-studio.yaml",
+          "sha256": "84adc623b9e96f44fbc341aa947501743ad7d5ed1a74720b9d0b0364d07841df"
+        },
         "luma-ai": {
           "archive_member": "data/providers/luma-ai.yaml",
-          "sha256": "4a138f13d6f36bcb4bad7b122c710b0279b80f605e961a77933eb58c043913bb"
+          "sha256": "ce87f487a0d360829df953cc050d57c7b6165d39a7cdd04db62899b802e27c34"
         },
         "manus": {
           "archive_member": "data/providers/manus.yaml",
@@ -984,7 +1320,7 @@
         },
         "minimax": {
           "archive_member": "data/providers/minimax.yaml",
-          "sha256": "f8f861feeb0cfcb9d3ef8b428f6bbb1325ff0c815737a728fb866b23ca074a01"
+          "sha256": "65c6e0435de324f6ad0b7c47507266d8bf110fa7910a0bb21a475def0eb3e414"
         },
         "mistral-ai": {
           "archive_member": "data/providers/mistral-ai.yaml",
@@ -998,6 +1334,18 @@
           "archive_member": "data/providers/moonshot-ai.yaml",
           "sha256": "e31cfa3b19c94dc79abe6feb2c7a6d278a32003fa032dea3b95f5fe41ee61e44"
         },
+        "moyin": {
+          "archive_member": "data/providers/moyin.yaml",
+          "sha256": "f4c6943b1c16310a0e25e1b4ccc4f0c908c3fcb36a14c499a7c62b5b85af71ad"
+        },
+        "murf": {
+          "archive_member": "data/providers/murf.yaml",
+          "sha256": "6ad0ea7d206e550a092e3edce7c2332813e9e5bfce0ec8c6aacf9396fae901f9"
+        },
+        "noiz": {
+          "archive_member": "data/providers/noiz.yaml",
+          "sha256": "70dc7c1b4d2cc05e45c0a466ef734d7a374718a1d9d9c922eb99eafc98871b8d"
+        },
         "novita-ai": {
           "archive_member": "data/providers/novita-ai.yaml",
           "sha256": "c46d9585271ea3557ad34ec34415944e195914866e46eb135f117c3f8a095c37"
@@ -1006,13 +1354,17 @@
           "archive_member": "data/providers/nvidia-nim.yaml",
           "sha256": "f71de15619a8f93fb4f9bcf5b7cf3798ed678e358dd73b4e2be669dd174dddff"
         },
+        "oiioii": {
+          "archive_member": "data/providers/oiioii.yaml",
+          "sha256": "8bb62a3cbf5f3b8902fb992169dc09e59c24a0dcbfaf64878d9019cc5200d901"
+        },
         "ollama": {
           "archive_member": "data/providers/ollama.yaml",
           "sha256": "e22448ed7808e30972fc84cb003f43da8b35766cce374d0ce972389476b97dc3"
         },
         "openai": {
           "archive_member": "data/providers/openai.yaml",
-          "sha256": "391a2aaeb40cf981be2a81c28f1c29e8bc2171082423b45cd06e2cb73b69fee4"
+          "sha256": "62ddd2df46bbc8e67595cee093beb5c06d1b1633d609b75033fc5799e8db1be8"
         },
         "openart": {
           "archive_member": "data/providers/openart.yaml",
@@ -1038,6 +1390,14 @@
           "archive_member": "data/providers/otter-ai.yaml",
           "sha256": "f99b1bc3289c02f1bcde498834f44ef5742d0905c5ad077153ad80ec32280c8a"
         },
+        "peiyine": {
+          "archive_member": "data/providers/peiyine.yaml",
+          "sha256": "a1b23d5eac5915f335031c0fca3015cbc50cafbbdc6cd7980b54dfb43ad95e66"
+        },
+        "peiyinshenqi": {
+          "archive_member": "data/providers/peiyinshenqi.yaml",
+          "sha256": "5286e3b692c30c08c7a755ed5ee21c4da4d2ad8153bd1c438570e238517590b0"
+        },
         "perplexity": {
           "archive_member": "data/providers/perplexity.yaml",
           "sha256": "4906d77b261c8c490bad835c44e434142152db6892f53e0df7a1a5708c283e0c"
@@ -1049,6 +1409,10 @@
         "pika": {
           "archive_member": "data/providers/pika.yaml",
           "sha256": "def71720f0a9b8f61b9c56bfa571e35725959ca80a9ed3712faafabf41ce6e5a"
+        },
+        "pixverse": {
+          "archive_member": "data/providers/pixverse.yaml",
+          "sha256": "b1e113d219e6d1c52157538abd69d38641c72e033dd65c3801a321a739e99128"
         },
         "poe": {
           "archive_member": "data/providers/poe.yaml",
@@ -1062,13 +1426,17 @@
           "archive_member": "data/providers/qoder.yaml",
           "sha256": "7acd974568bd885bb80a366f236edd1a7d44d85494aa16913104614250767b90"
         },
+        "rask": {
+          "archive_member": "data/providers/rask.yaml",
+          "sha256": "f14359604f26f9c17923673e6ffbfc9a4eaa1cf299de585a16ffc8fc617f5573"
+        },
         "recraft": {
           "archive_member": "data/providers/recraft.yaml",
           "sha256": "e2dcb66c5711bab493ed8f3ae876c4c5000a7d3a3ba5567575fa049e60a6a479"
         },
         "replicate": {
           "archive_member": "data/providers/replicate.yaml",
-          "sha256": "25103f6b8090518bbf33586115a2baa2bf601016b81714210258e48f354c4953"
+          "sha256": "1a9cee88f6ad00ec7d820af5230806bd20be8001bf8efdd30847a840e44fe425"
         },
         "replit": {
           "archive_member": "data/providers/replit.yaml",
@@ -1076,11 +1444,19 @@
         },
         "runway": {
           "archive_member": "data/providers/runway.yaml",
-          "sha256": "c191527612ba57ab270fdcb80dc2c4ab2c8baddd3c575f95a90e3f3e76225acc"
+          "sha256": "e946c91bc642c0026f4ff45360b2c469099f4b63368a6dba1806742dc1ba773b"
         },
         "rwkv": {
           "archive_member": "data/providers/rwkv.yaml",
           "sha256": "98cc295e0aefd4b32ded30b678bdc4ba90f69905d28916d7af49a59ca39a91b9"
+        },
+        "seaart": {
+          "archive_member": "data/providers/seaart.yaml",
+          "sha256": "f1a41d20bd1804f0b24c3c3eba43858e7e5813abdafb539437257442dad609a9"
+        },
+        "seko": {
+          "archive_member": "data/providers/seko.yaml",
+          "sha256": "5a95d0894f8d31ffff9dfdf79104fc91672a253ee56e82017e91d8c7a20d7e41"
         },
         "sensenova": {
           "archive_member": "data/providers/sensenova.yaml",
@@ -1090,9 +1466,17 @@
           "archive_member": "data/providers/siliconflow.yaml",
           "sha256": "c01c55a44d8670ec76b6d22c814e52686b5b33c2d6a9e5602f6fafe8f6172bc0"
         },
+        "skyreels": {
+          "archive_member": "data/providers/skyreels.yaml",
+          "sha256": "13c76ebbee8b2f0634a74bf8cf57493ab9a36eb673be54fee0eeef500ae048df"
+        },
         "sourcegraph": {
           "archive_member": "data/providers/sourcegraph.yaml",
           "sha256": "16361f097deabd9043cb4216283f4706234e5500a2838d494e7c667be303a53e"
+        },
+        "speechify": {
+          "archive_member": "data/providers/speechify.yaml",
+          "sha256": "8652f5db883b4d472853abe72ee2c27a1908022ff39b68a896892fdc7700e883"
         },
         "stability-ai": {
           "archive_member": "data/providers/stability-ai.yaml",
@@ -1118,13 +1502,33 @@
           "archive_member": "data/providers/tabnine.yaml",
           "sha256": "6d1621eb29bf93cadd3e6a57a4ba25bc294dc8e69be0fa1cf956f0c91f062e62"
         },
+        "tapnow-cn": {
+          "archive_member": "data/providers/tapnow-cn.yaml",
+          "sha256": "68868bcd0c320b96b1bca44c14886e7b3ece7bd95abc3ca44d2f23eaba800f25"
+        },
+        "tapnow": {
+          "archive_member": "data/providers/tapnow.yaml",
+          "sha256": "f462d77d752ce4421bee640ec8f0d625159729495387129ca5bebb5fbb357e01"
+        },
         "tencent-ai": {
           "archive_member": "data/providers/tencent-ai.yaml",
           "sha256": "8f1bb3a5d7eef563dbf908c04e0d2ad2233dce2c7ef708e6140a01ca6ccdf50e"
         },
+        "tencent-speech": {
+          "archive_member": "data/providers/tencent-speech.yaml",
+          "sha256": "dc66a58c99647326028734a8f6beef377b01a58e162afa2e350e7e6fc755eb3d"
+        },
         "together-ai": {
           "archive_member": "data/providers/together-ai.yaml",
           "sha256": "b90dfa64809d15fd987db4b69c46a65d4bf4dedfad6777ddf257acc06594c661"
+        },
+        "topview": {
+          "archive_member": "data/providers/topview.yaml",
+          "sha256": "6c41a4d75ef1e8e6f3ccfef856d8e8df4db93fe92d143cdbc02e1b049c3e9a69"
+        },
+        "typecast": {
+          "archive_member": "data/providers/typecast.yaml",
+          "sha256": "d39abdd7b6d70f51ae15e7ea20bd7fe582c67aa4e22c9cb248c9e7f71016bfb4"
         },
         "udio": {
           "archive_member": "data/providers/udio.yaml",
@@ -1138,13 +1542,41 @@
           "archive_member": "data/providers/vercel-ai-gateway.yaml",
           "sha256": "05375daf7e63e0923cf4de9c244371c8fcb7ada0d0bcdb7ab45a251dc274b543"
         },
+        "vidnoz": {
+          "archive_member": "data/providers/vidnoz.yaml",
+          "sha256": "8cc6a7ee6d7ebc6bc95125699679b9468a477cd57b4f845dc9751300d9d0db4d"
+        },
+        "vidu-cn": {
+          "archive_member": "data/providers/vidu-cn.yaml",
+          "sha256": "a971d360f75287af48cc4132b6f78f9789fc94339274e1c810adafa2071f8975"
+        },
+        "vidu": {
+          "archive_member": "data/providers/vidu.yaml",
+          "sha256": "47bdddac196643da390fcca5076275daddbb95ca00bcfca34dd997d9772b0f8f"
+        },
+        "viggle": {
+          "archive_member": "data/providers/viggle.yaml",
+          "sha256": "784284591203f4e862e986df9c88e10d2e77f69f584fe4e09b1d2d12ae61bd95"
+        },
         "volcengine-ai": {
           "archive_member": "data/providers/volcengine-ai.yaml",
-          "sha256": "dcc28cc2d5d7cebe7a0ee90da2d970dc5c496d2b87d8f899dd259e2ddeceb04a"
+          "sha256": "5ba30425edf0c54654e2595f8ef4594dfd2276234bb433bb17eddd760dcb416b"
         },
         "voyage-ai": {
           "archive_member": "data/providers/voyage-ai.yaml",
           "sha256": "3bf6d16b67d01c4685490d15660ee7e70af67610652535a514cb90b606577649"
+        },
+        "wan-cn": {
+          "archive_member": "data/providers/wan-cn.yaml",
+          "sha256": "dba9f62e505ffff511ca40da37ce1c28b906094654fc37527971bfbac63365b1"
+        },
+        "wan": {
+          "archive_member": "data/providers/wan.yaml",
+          "sha256": "e3bcfe411d3b97d4dff259af7d9e6e8e34f44602b47a13a49865434e069af07c"
+        },
+        "wavespeed": {
+          "archive_member": "data/providers/wavespeed.yaml",
+          "sha256": "97c45ccfc78d31049920fe4a61efe1c58cef2ec172342c1284452d41e0cf09b0"
         },
         "windsurf": {
           "archive_member": "data/providers/windsurf.yaml",
@@ -1190,17 +1622,23 @@
           "adobe-firefly",
           "aihubmix",
           "alibaba-ai",
+          "alibaba-speech",
           "amazon-q",
           "anthropic",
           "anythingllm",
           "artificial-analysis",
           "augment-code",
+          "azure-speech",
+          "azure-speech-cn",
           "baichuan-ai",
           "baidu-ai",
+          "baidu-speech",
           "black-forest-labs",
           "bolt",
           "bytedance-ai",
           "bytedance-ai-cn",
+          "byteplus-ai",
+          "cartesia",
           "cerebras",
           "character-ai",
           "chutes",
@@ -1218,35 +1656,52 @@
           "copilot",
           "crewai",
           "cursor",
+          "deepgram",
           "deepinfra",
           "deepseek",
           "descript",
           "devin",
           "dia-browser",
           "dify",
+          "domoai",
+          "dreamina",
+          "dubverse",
           "duck-ai",
+          "dupdub",
           "eigent",
           "elevenlabs",
           "factory",
+          "fal",
           "fireworks-ai",
+          "fish-audio",
+          "flova",
           "gamma",
           "genspark",
           "google-ai",
+          "google-flow",
+          "google-tts",
           "grammarly",
           "groq",
           "h2o-ai",
+          "hailuo-ai",
           "hermes-agent",
           "heygen",
+          "higgsfield",
           "huawei-maas",
           "huggingface",
           "ideogram",
           "iflytek",
+          "iflytek-voice",
           "inflection",
+          "invideo",
           "jasper",
           "jetbrains-ai",
+          "jimeng",
+          "kie-ai",
           "kilo",
           "kiro",
           "kling-ai",
+          "krea",
           "langchain",
           "leonardo-ai",
           "liblib",
@@ -1255,6 +1710,7 @@
           "longcat",
           "lovable",
           "lovart",
+          "ltx-studio",
           "luma-ai",
           "manus",
           "meta-ai",
@@ -1265,8 +1721,12 @@
           "mistral-ai",
           "modelscope",
           "moonshot-ai",
+          "moyin",
+          "murf",
+          "noiz",
           "novita-ai",
           "nvidia-nim",
+          "oiioii",
           "ollama",
           "openai",
           "openart",
@@ -1275,33 +1735,53 @@
           "openrouter",
           "openspec",
           "otter-ai",
+          "peiyine",
+          "peiyinshenqi",
           "perplexity",
           "phind",
           "pika",
+          "pixverse",
           "poe",
           "ppio",
           "qoder",
+          "rask",
           "recraft",
           "replicate",
           "replit",
           "runway",
           "rwkv",
+          "seaart",
+          "seko",
           "sensenova",
           "siliconflow",
+          "skyreels",
           "sourcegraph",
+          "speechify",
           "stability-ai",
           "stepfun",
           "suno",
           "synthesia",
           "tabbit",
           "tabnine",
+          "tapnow",
+          "tapnow-cn",
           "tencent-ai",
+          "tencent-speech",
           "together-ai",
+          "topview",
+          "typecast",
           "udio",
           "v0",
           "vercel-ai-gateway",
+          "vidnoz",
+          "vidu",
+          "vidu-cn",
+          "viggle",
           "volcengine-ai",
           "voyage-ai",
+          "wan",
+          "wan-cn",
+          "wavespeed",
           "windsurf",
           "x-ai",
           "xiaomi-ai",
@@ -1313,13 +1793,18 @@
         ],
         "ai-cn": [
           "alibaba-ai",
+          "alibaba-speech",
+          "azure-speech-cn",
           "baichuan-ai",
           "baidu-ai",
+          "baidu-speech",
           "bytedance-ai-cn",
           "codebuddy",
           "deepseek",
           "huawei-maas",
           "iflytek",
+          "iflytek-voice",
+          "jimeng",
           "kling-ai",
           "liblib",
           "longcat",
@@ -1328,14 +1813,22 @@
           "minimax",
           "modelscope",
           "moonshot-ai",
+          "moyin",
+          "peiyine",
+          "peiyinshenqi",
           "ppio",
           "rwkv",
+          "seko",
           "sensenova",
           "siliconflow",
           "stepfun",
           "tabbit",
+          "tapnow-cn",
           "tencent-ai",
+          "tencent-speech",
+          "vidu-cn",
           "volcengine-ai",
+          "wan-cn",
           "xiaomi-ai",
           "youdao",
           "zhipu-ai"
@@ -1349,9 +1842,12 @@
           "anythingllm",
           "artificial-analysis",
           "augment-code",
+          "azure-speech",
           "black-forest-labs",
           "bolt",
           "bytedance-ai",
+          "byteplus-ai",
+          "cartesia",
           "cerebras",
           "character-ai",
           "chutes",
@@ -1368,44 +1864,63 @@
           "copilot",
           "crewai",
           "cursor",
+          "deepgram",
           "deepinfra",
           "descript",
           "devin",
           "dia-browser",
           "dify",
+          "domoai",
+          "dreamina",
+          "dubverse",
           "duck-ai",
+          "dupdub",
           "eigent",
           "elevenlabs",
           "factory",
+          "fal",
           "fireworks-ai",
+          "fish-audio",
+          "flova",
           "gamma",
           "genspark",
           "google-ai",
+          "google-flow",
+          "google-tts",
           "grammarly",
           "groq",
           "h2o-ai",
+          "hailuo-ai",
           "hermes-agent",
           "heygen",
+          "higgsfield",
           "huggingface",
           "ideogram",
           "inflection",
+          "invideo",
           "jasper",
           "jetbrains-ai",
+          "kie-ai",
           "kilo",
           "kiro",
+          "krea",
           "langchain",
           "leonardo-ai",
           "lmarena",
           "lmstudio",
           "lovable",
           "lovart",
+          "ltx-studio",
           "luma-ai",
           "manus",
           "meta-ai",
           "midjourney",
           "mistral-ai",
+          "murf",
+          "noiz",
           "novita-ai",
           "nvidia-nim",
+          "oiioii",
           "ollama",
           "openai",
           "openart",
@@ -1417,22 +1932,35 @@
           "perplexity",
           "phind",
           "pika",
+          "pixverse",
           "poe",
           "qoder",
+          "rask",
           "recraft",
           "replicate",
           "replit",
           "runway",
+          "seaart",
+          "skyreels",
           "sourcegraph",
+          "speechify",
           "stability-ai",
           "suno",
           "synthesia",
           "tabnine",
+          "tapnow",
           "together-ai",
+          "topview",
+          "typecast",
           "udio",
           "v0",
           "vercel-ai-gateway",
+          "vidnoz",
+          "vidu",
+          "viggle",
           "voyage-ai",
+          "wan",
+          "wavespeed",
           "windsurf",
           "x-ai",
           "you",
@@ -1507,15 +2035,15 @@
   "categories": {
     "geosite-ai-alibaba": {
       "status": "complete",
-      "rules": 18,
+      "rules": 37,
       "ruleset": "ruleset/geosite-ai-alibaba.list",
       "domainset": "domainset/geosite-ai-alibaba.txt",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-alibaba",
-          "entries": 18,
-          "added_entries": 18,
+          "entries": 37,
+          "added_entries": 37,
           "members": [
             "alibaba-ai"
           ]
@@ -1526,7 +2054,7 @@
     },
     "geosite-ai-all": {
       "status": "complete",
-      "rules": 508,
+      "rules": 720,
       "ruleset": "ruleset/geosite-ai-all.list",
       "script": "scripts/srs-regex-4755eea1712abbf7.js",
       "script_name": "srs-regex-4755eea1712abbf7",
@@ -1538,24 +2066,30 @@
         {
           "id": "vpsdance-ai",
           "category": "ai-all",
-          "entries": 508,
-          "added_entries": 508,
+          "entries": 720,
+          "added_entries": 720,
           "members": [
             "302-ai",
             "adobe-firefly",
             "aihubmix",
             "alibaba-ai",
+            "alibaba-speech",
             "amazon-q",
             "anthropic",
             "anythingllm",
             "artificial-analysis",
             "augment-code",
+            "azure-speech",
+            "azure-speech-cn",
             "baichuan-ai",
             "baidu-ai",
+            "baidu-speech",
             "black-forest-labs",
             "bolt",
             "bytedance-ai",
             "bytedance-ai-cn",
+            "byteplus-ai",
+            "cartesia",
             "cerebras",
             "character-ai",
             "chutes",
@@ -1573,35 +2107,52 @@
             "copilot",
             "crewai",
             "cursor",
+            "deepgram",
             "deepinfra",
             "deepseek",
             "descript",
             "devin",
             "dia-browser",
             "dify",
+            "domoai",
+            "dreamina",
+            "dubverse",
             "duck-ai",
+            "dupdub",
             "eigent",
             "elevenlabs",
             "factory",
+            "fal",
             "fireworks-ai",
+            "fish-audio",
+            "flova",
             "gamma",
             "genspark",
             "google-ai",
+            "google-flow",
+            "google-tts",
             "grammarly",
             "groq",
             "h2o-ai",
+            "hailuo-ai",
             "hermes-agent",
             "heygen",
+            "higgsfield",
             "huawei-maas",
             "huggingface",
             "ideogram",
             "iflytek",
+            "iflytek-voice",
             "inflection",
+            "invideo",
             "jasper",
             "jetbrains-ai",
+            "jimeng",
+            "kie-ai",
             "kilo",
             "kiro",
             "kling-ai",
+            "krea",
             "langchain",
             "leonardo-ai",
             "liblib",
@@ -1610,6 +2161,7 @@
             "longcat",
             "lovable",
             "lovart",
+            "ltx-studio",
             "luma-ai",
             "manus",
             "meta-ai",
@@ -1620,8 +2172,12 @@
             "mistral-ai",
             "modelscope",
             "moonshot-ai",
+            "moyin",
+            "murf",
+            "noiz",
             "novita-ai",
             "nvidia-nim",
+            "oiioii",
             "ollama",
             "openai",
             "openart",
@@ -1630,33 +2186,53 @@
             "openrouter",
             "openspec",
             "otter-ai",
+            "peiyine",
+            "peiyinshenqi",
             "perplexity",
             "phind",
             "pika",
+            "pixverse",
             "poe",
             "ppio",
             "qoder",
+            "rask",
             "recraft",
             "replicate",
             "replit",
             "runway",
             "rwkv",
+            "seaart",
+            "seko",
             "sensenova",
             "siliconflow",
+            "skyreels",
             "sourcegraph",
+            "speechify",
             "stability-ai",
             "stepfun",
             "suno",
             "synthesia",
             "tabbit",
             "tabnine",
+            "tapnow",
+            "tapnow-cn",
             "tencent-ai",
+            "tencent-speech",
             "together-ai",
+            "topview",
+            "typecast",
             "udio",
             "v0",
             "vercel-ai-gateway",
+            "vidnoz",
+            "vidu",
+            "vidu-cn",
+            "viggle",
             "volcengine-ai",
             "voyage-ai",
+            "wan",
+            "wan-cn",
+            "wavespeed",
             "windsurf",
             "x-ai",
             "xiaomi-ai",
@@ -1748,24 +2324,29 @@
     },
     "geosite-ai-cn": {
       "status": "complete",
-      "rules": 127,
+      "rules": 243,
       "ruleset": "ruleset/geosite-ai-cn.list",
       "domainset": "domainset/geosite-ai-cn.txt",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-cn",
-          "entries": 127,
-          "added_entries": 127,
+          "entries": 243,
+          "added_entries": 243,
           "members": [
             "alibaba-ai",
+            "alibaba-speech",
+            "azure-speech-cn",
             "baichuan-ai",
             "baidu-ai",
+            "baidu-speech",
             "bytedance-ai-cn",
             "codebuddy",
             "deepseek",
             "huawei-maas",
             "iflytek",
+            "iflytek-voice",
+            "jimeng",
             "kling-ai",
             "liblib",
             "longcat",
@@ -1774,14 +2355,22 @@
             "minimax",
             "modelscope",
             "moonshot-ai",
+            "moyin",
+            "peiyine",
+            "peiyinshenqi",
             "ppio",
             "rwkv",
+            "seko",
             "sensenova",
             "siliconflow",
             "stepfun",
             "tabbit",
+            "tapnow-cn",
             "tencent-ai",
+            "tencent-speech",
+            "vidu-cn",
             "volcengine-ai",
+            "wan-cn",
             "xiaomi-ai",
             "youdao",
             "zhipu-ai"
@@ -1830,14 +2419,14 @@
     },
     "geosite-ai-google": {
       "status": "complete",
-      "rules": 61,
+      "rules": 62,
       "ruleset": "ruleset/geosite-ai-google.list",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-google",
-          "entries": 61,
-          "added_entries": 61,
+          "entries": 62,
+          "added_entries": 62,
           "members": [
             "google-ai"
           ]
@@ -1867,15 +2456,15 @@
     },
     "geosite-ai-microsoft": {
       "status": "complete",
-      "rules": 27,
+      "rules": 29,
       "ruleset": "ruleset/geosite-ai-microsoft.list",
       "domainset": "domainset/geosite-ai-microsoft.txt",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-microsoft",
-          "entries": 27,
-          "added_entries": 27,
+          "entries": 29,
+          "added_entries": 29,
           "members": [
             "copilot"
           ]
@@ -1905,15 +2494,15 @@
     },
     "geosite-ai-minimax": {
       "status": "complete",
-      "rules": 6,
+      "rules": 7,
       "ruleset": "ruleset/geosite-ai-minimax.list",
       "domainset": "domainset/geosite-ai-minimax.txt",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-minimax",
-          "entries": 6,
-          "added_entries": 6,
+          "entries": 7,
+          "added_entries": 7,
           "members": [
             "minimax"
           ]
@@ -1962,7 +2551,7 @@
     },
     "geosite-ai-openai": {
       "status": "complete",
-      "rules": 52,
+      "rules": 58,
       "ruleset": "ruleset/geosite-ai-openai.list",
       "script": "scripts/srs-regex-245c8575054aa1d4.js",
       "script_name": "srs-regex-245c8575054aa1d4",
@@ -1974,8 +2563,8 @@
         {
           "id": "vpsdance-ai",
           "category": "ai-openai",
-          "entries": 52,
-          "added_entries": 52,
+          "entries": 58,
+          "added_entries": 58,
           "members": [
             "openai"
           ]
@@ -2177,7 +2766,7 @@
     },
     "geosite-geolocation-!cn": {
       "status": "complete",
-      "rules": 27414,
+      "rules": 27415,
       "ruleset": "ruleset/geosite-geolocation-!cn.list",
       "script": "scripts/srs-regex-e8071294e76010b8.js",
       "script_name": "srs-regex-e8071294e76010b8",
@@ -2196,8 +2785,8 @@
         {
           "id": "metacubex",
           "category": "geolocation-!cn",
-          "entries": 27005,
-          "added_entries": 27005
+          "entries": 27006,
+          "added_entries": 27006
         }
       ],
       "source_mode": "first",
@@ -2463,15 +3052,15 @@
       "categories": {
         "geosite-ai-alibaba": {
           "status": "complete",
-          "rules": 18,
+          "rules": 37,
           "ruleset": "ruleset/geosite-ai-alibaba.list",
           "domainset": "domainset/geosite-ai-alibaba.txt",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-alibaba",
-              "entries": 18,
-              "added_entries": 18,
+              "entries": 37,
+              "added_entries": 37,
               "members": [
                 "alibaba-ai"
               ]
@@ -2482,7 +3071,7 @@
         },
         "geosite-ai-all": {
           "status": "complete",
-          "rules": 508,
+          "rules": 720,
           "ruleset": "ruleset/geosite-ai-all.list",
           "script": "scripts/srs-regex-4755eea1712abbf7.js",
           "script_name": "srs-regex-4755eea1712abbf7",
@@ -2494,24 +3083,30 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-all",
-              "entries": 508,
-              "added_entries": 508,
+              "entries": 720,
+              "added_entries": 720,
               "members": [
                 "302-ai",
                 "adobe-firefly",
                 "aihubmix",
                 "alibaba-ai",
+                "alibaba-speech",
                 "amazon-q",
                 "anthropic",
                 "anythingllm",
                 "artificial-analysis",
                 "augment-code",
+                "azure-speech",
+                "azure-speech-cn",
                 "baichuan-ai",
                 "baidu-ai",
+                "baidu-speech",
                 "black-forest-labs",
                 "bolt",
                 "bytedance-ai",
                 "bytedance-ai-cn",
+                "byteplus-ai",
+                "cartesia",
                 "cerebras",
                 "character-ai",
                 "chutes",
@@ -2529,35 +3124,52 @@
                 "copilot",
                 "crewai",
                 "cursor",
+                "deepgram",
                 "deepinfra",
                 "deepseek",
                 "descript",
                 "devin",
                 "dia-browser",
                 "dify",
+                "domoai",
+                "dreamina",
+                "dubverse",
                 "duck-ai",
+                "dupdub",
                 "eigent",
                 "elevenlabs",
                 "factory",
+                "fal",
                 "fireworks-ai",
+                "fish-audio",
+                "flova",
                 "gamma",
                 "genspark",
                 "google-ai",
+                "google-flow",
+                "google-tts",
                 "grammarly",
                 "groq",
                 "h2o-ai",
+                "hailuo-ai",
                 "hermes-agent",
                 "heygen",
+                "higgsfield",
                 "huawei-maas",
                 "huggingface",
                 "ideogram",
                 "iflytek",
+                "iflytek-voice",
                 "inflection",
+                "invideo",
                 "jasper",
                 "jetbrains-ai",
+                "jimeng",
+                "kie-ai",
                 "kilo",
                 "kiro",
                 "kling-ai",
+                "krea",
                 "langchain",
                 "leonardo-ai",
                 "liblib",
@@ -2566,6 +3178,7 @@
                 "longcat",
                 "lovable",
                 "lovart",
+                "ltx-studio",
                 "luma-ai",
                 "manus",
                 "meta-ai",
@@ -2576,8 +3189,12 @@
                 "mistral-ai",
                 "modelscope",
                 "moonshot-ai",
+                "moyin",
+                "murf",
+                "noiz",
                 "novita-ai",
                 "nvidia-nim",
+                "oiioii",
                 "ollama",
                 "openai",
                 "openart",
@@ -2586,33 +3203,53 @@
                 "openrouter",
                 "openspec",
                 "otter-ai",
+                "peiyine",
+                "peiyinshenqi",
                 "perplexity",
                 "phind",
                 "pika",
+                "pixverse",
                 "poe",
                 "ppio",
                 "qoder",
+                "rask",
                 "recraft",
                 "replicate",
                 "replit",
                 "runway",
                 "rwkv",
+                "seaart",
+                "seko",
                 "sensenova",
                 "siliconflow",
+                "skyreels",
                 "sourcegraph",
+                "speechify",
                 "stability-ai",
                 "stepfun",
                 "suno",
                 "synthesia",
                 "tabbit",
                 "tabnine",
+                "tapnow",
+                "tapnow-cn",
                 "tencent-ai",
+                "tencent-speech",
                 "together-ai",
+                "topview",
+                "typecast",
                 "udio",
                 "v0",
                 "vercel-ai-gateway",
+                "vidnoz",
+                "vidu",
+                "vidu-cn",
+                "viggle",
                 "volcengine-ai",
                 "voyage-ai",
+                "wan",
+                "wan-cn",
+                "wavespeed",
                 "windsurf",
                 "x-ai",
                 "xiaomi-ai",
@@ -2704,24 +3341,29 @@
         },
         "geosite-ai-cn": {
           "status": "complete",
-          "rules": 127,
+          "rules": 243,
           "ruleset": "ruleset/geosite-ai-cn.list",
           "domainset": "domainset/geosite-ai-cn.txt",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-cn",
-              "entries": 127,
-              "added_entries": 127,
+              "entries": 243,
+              "added_entries": 243,
               "members": [
                 "alibaba-ai",
+                "alibaba-speech",
+                "azure-speech-cn",
                 "baichuan-ai",
                 "baidu-ai",
+                "baidu-speech",
                 "bytedance-ai-cn",
                 "codebuddy",
                 "deepseek",
                 "huawei-maas",
                 "iflytek",
+                "iflytek-voice",
+                "jimeng",
                 "kling-ai",
                 "liblib",
                 "longcat",
@@ -2730,14 +3372,22 @@
                 "minimax",
                 "modelscope",
                 "moonshot-ai",
+                "moyin",
+                "peiyine",
+                "peiyinshenqi",
                 "ppio",
                 "rwkv",
+                "seko",
                 "sensenova",
                 "siliconflow",
                 "stepfun",
                 "tabbit",
+                "tapnow-cn",
                 "tencent-ai",
+                "tencent-speech",
+                "vidu-cn",
                 "volcengine-ai",
+                "wan-cn",
                 "xiaomi-ai",
                 "youdao",
                 "zhipu-ai"
@@ -2786,14 +3436,14 @@
         },
         "geosite-ai-google": {
           "status": "complete",
-          "rules": 61,
+          "rules": 62,
           "ruleset": "ruleset/geosite-ai-google.list",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-google",
-              "entries": 61,
-              "added_entries": 61,
+              "entries": 62,
+              "added_entries": 62,
               "members": [
                 "google-ai"
               ]
@@ -2823,15 +3473,15 @@
         },
         "geosite-ai-microsoft": {
           "status": "complete",
-          "rules": 27,
+          "rules": 29,
           "ruleset": "ruleset/geosite-ai-microsoft.list",
           "domainset": "domainset/geosite-ai-microsoft.txt",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-microsoft",
-              "entries": 27,
-              "added_entries": 27,
+              "entries": 29,
+              "added_entries": 29,
               "members": [
                 "copilot"
               ]
@@ -2861,15 +3511,15 @@
         },
         "geosite-ai-minimax": {
           "status": "complete",
-          "rules": 6,
+          "rules": 7,
           "ruleset": "ruleset/geosite-ai-minimax.list",
           "domainset": "domainset/geosite-ai-minimax.txt",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-minimax",
-              "entries": 6,
-              "added_entries": 6,
+              "entries": 7,
+              "added_entries": 7,
               "members": [
                 "minimax"
               ]
@@ -2918,7 +3568,7 @@
         },
         "geosite-ai-openai": {
           "status": "complete",
-          "rules": 52,
+          "rules": 58,
           "ruleset": "ruleset/geosite-ai-openai.list",
           "script": "scripts/srs-regex-245c8575054aa1d4.js",
           "script_name": "srs-regex-245c8575054aa1d4",
@@ -2930,8 +3580,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-openai",
-              "entries": 52,
-              "added_entries": 52,
+              "entries": 58,
+              "added_entries": 58,
               "members": [
                 "openai"
               ]
@@ -3133,7 +3783,7 @@
         },
         "geosite-geolocation-!cn": {
           "status": "complete",
-          "rules": 27414,
+          "rules": 27415,
           "ruleset": "ruleset/geosite-geolocation-!cn.list",
           "script": "scripts/srs-regex-e8071294e76010b8.js",
           "script_name": "srs-regex-e8071294e76010b8",
@@ -3152,8 +3802,8 @@
             {
               "id": "metacubex",
               "category": "geolocation-!cn",
-              "entries": 27005,
-              "added_entries": 27005
+              "entries": 27006,
+              "added_entries": 27006
             }
           ],
           "source_mode": "first",
@@ -3419,7 +4069,7 @@
       "categories": {
         "geosite-ai-alibaba": {
           "status": "complete",
-          "rules": 18,
+          "rules": 36,
           "files": [
             "anywhere/geosite-ai-alibaba.arrs"
           ],
@@ -3429,7 +4079,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 18,
+          "source_rules": 37,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -3437,15 +4087,28 @@
             "examples": {}
           },
           "coverage": "complete",
-          "redundant_rules_removed": 0,
+          "redundant_rules_removed": 1,
           "transformations": {
             "exact_domain_to_suffix": [
               "bailian.console.aliyun.com",
+              "cn-hongkong.dashscope.aliyuncs.com",
+              "dashscope-a717.oss-accelerate.aliyuncs.com",
               "dashscope-intl.aliyuncs.com",
+              "dashscope-result-bj.oss-accelerate.aliyuncs.com",
+              "dashscope-result-bj.oss-cn-beijing.aliyuncs.com",
+              "dashscope-result-cd.oss-cn-chengdu.aliyuncs.com",
+              "dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com",
+              "dashscope-result-hy.oss-cn-heyuan.aliyuncs.com",
+              "dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com",
+              "dashscope-result-sh.oss-accelerate.aliyuncs.com",
+              "dashscope-result-sh.oss-cn-shanghai.aliyuncs.com",
+              "dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com",
+              "dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com",
+              "dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com",
+              "dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com",
+              "dashscope-us.aliyuncs.com",
               "dashscope.aliyuncs.com",
               "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
-              "token-plan.ap-southeast-1.maas.aliyuncs.com",
-              "token-plan.cn-beijing.maas.aliyuncs.com",
               "token-plan.maas.qianwenaiapi.com",
               "token-plan.maas.qwencloudapi.com"
             ]
@@ -3454,8 +4117,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-alibaba",
-              "entries": 18,
-              "added_entries": 18,
+              "entries": 37,
+              "added_entries": 37,
               "members": [
                 "alibaba-ai"
               ]
@@ -3466,7 +4129,7 @@
         },
         "geosite-ai-all": {
           "status": "complete",
-          "rules": 495,
+          "rules": 688,
           "files": [
             "anywhere/geosite-ai-all.arrs"
           ],
@@ -3476,7 +4139,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 551,
+          "source_rules": 755,
           "skipped_rules": 26,
           "skipped": {
             "counts": {
@@ -3536,7 +4199,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 30,
+          "redundant_rules_removed": 41,
           "transformations": {
             "exact_domain_to_suffix": [
               "agent.xfyun.cn",
@@ -3546,6 +4209,9 @@
               "aicloud-fe.ydstatic.com",
               "aicode.clients.google.com",
               "aicode.clients6.google.com",
+              "aigc.s3.amazonaws.com",
+              "aip.baidubce.com",
+              "aisandbox-pa-webchannel.clients6.google.com",
               "alkalicore-pa.clients.google.com",
               "alkalicore-pa.clients6.google.com",
               "alkalimakersuite-pa.clients.google.com",
@@ -3556,6 +4222,7 @@
               "antigravity-pa.googleapis.com",
               "antigravity.googleapis.com",
               "antigravity.static.usercontent.goog",
+              "api-dx.xf-yun.com",
               "api-inference.modelscope.ai",
               "api.cloudflare.com",
               "api.hunyuan.cloud.tencent.com",
@@ -3566,24 +4233,45 @@
               "appsgenaiserver-pa.clients.google.com",
               "appsgenaiserver-pa.clients6.google.com",
               "appsgenaiserver-pa.googleapis.com",
+              "ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com",
+              "ark-acg-cn-beijing.tos-cn-beijing.volces.com",
+              "ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com",
+              "ark-content-generation-cn-beijing.tos-cn-beijing.volces.com",
+              "ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com",
+              "ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com",
+              "ark.ap-southeast.bytepluses.com",
               "ark.cn-beijing.volces.com",
+              "asia-northeast1-texttospeech.googleapis.com",
+              "asia-southeast1-texttospeech.googleapis.com",
               "assets.msn.com",
+              "avatar-hci.xfyousheng.com",
+              "avatarcdn.xfyousheng.com",
               "aws-language-servers.us-east-1.amazonaws.com",
               "aws-toolkit-language-servers.amazonaws.com",
               "bailian.console.aliyun.com",
               "bing-shopping.microsoft-falcon.io",
+              "biz.peiyinapp.com",
               "build.nvidia.com",
+              "cbm01.cn-huabei-1.xf-yun.com",
               "cdn.growthbook.io",
+              "cdn.hailuo.ai",
               "cdn.usefathom.com",
+              "cdn.wanx.aliyuncs.com",
+              "cdn.wanxai.com",
               "cdn.workos.com",
               "challenges.cloudflare.com",
               "client-api.arkoselabs.com",
               "client-telemetry.us-east-1.amazonaws.com",
               "cloudaicompanion.googleapis.com",
               "cloudcode-pa.googleapis.com",
+              "cn-hongkong.dashscope.aliyuncs.com",
+              "cn-huabei-1.xf-yun.com",
               "codewhisperer.us-east-1.amazonaws.com",
               "cognito-identity.us-east-1.amazonaws.com",
+              "commerce-api-sg.capcut.com",
               "console.xfyun.cn",
+              "content-texttospeech.googleapis.com",
+              "content-texttospeech.mtls.googleapis.com",
               "copilot-proxy.githubusercontent.com",
               "copilot-reports.github.com",
               "copilot-telemetry-service.githubusercontent.com",
@@ -3591,15 +4279,35 @@
               "copilot-workspace.githubnext.com",
               "copilotprodattachments.blob.core.windows.net",
               "daily-cloudcode-pa.googleapis.com",
+              "dashscope-a717.oss-accelerate.aliyuncs.com",
               "dashscope-intl.aliyuncs.com",
+              "dashscope-result-bj.oss-accelerate.aliyuncs.com",
+              "dashscope-result-bj.oss-cn-beijing.aliyuncs.com",
+              "dashscope-result-cd.oss-cn-chengdu.aliyuncs.com",
+              "dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com",
+              "dashscope-result-hy.oss-cn-heyuan.aliyuncs.com",
+              "dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com",
+              "dashscope-result-sh.oss-accelerate.aliyuncs.com",
+              "dashscope-result-sh.oss-cn-shanghai.aliyuncs.com",
+              "dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com",
+              "dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com",
+              "dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com",
+              "dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com",
+              "dashscope-us.aliyuncs.com",
               "dashscope.aliyuncs.com",
               "default.exp-tas.com",
               "developer.meta.com",
+              "dnznrvs05pmza.cloudfront.net",
               "edgeservices.bing.com",
+              "edit-api-sg.capcut.com",
               "ernie.baidu.com",
+              "eu-texttospeech.googleapis.com",
+              "europe-west2-texttospeech.googleapis.com",
               "filecdn.minimax.chat",
               "forwarder.workos.com",
               "frontend-apps-multi-region.workos.com",
+              "frontier-sg.capcut.com",
+              "frontier.jianying.com",
               "gateway.bingviz.microsoft.net",
               "gateway.bingviz.microsoftapp.net",
               "geminiweb-pa.clients.google.com",
@@ -3607,9 +4315,14 @@
               "hunyuan.tencentcloudapi.com",
               "idetoolkits-hostedfiles.amazonaws.com",
               "idetoolkits.amazonwebservices.com",
+              "iflytts.oss-cn-qingdao.aliyuncs.com",
+              "images.higgs.ai",
               "images.workoscdn.com",
+              "img-1336283408.cos.accelerate.myqcloud.com",
               "integrate.api.nvidia.com",
               "js.stripe.com",
+              "kieai.redpandaai.co",
+              "lf3-lv-buz.vlabstatic.com",
               "liblibai-online.liblib.cloud",
               "liblibai-web-static.liblib.cloud",
               "llama.developer.meta.com",
@@ -3619,11 +4332,34 @@
               "maas-token-api-lac.xf-yun.com",
               "maas-token-api.cn-huabei-1.xf-yun.com",
               "maas.xfyun.cn",
+              "nls-gateway-cn-beijing.aliyuncs.com",
+              "nls-gateway-cn-shanghai.aliyuncs.com",
+              "nls-gateway-cn-shenzhen.aliyuncs.com",
+              "nls-meta.cn-shanghai.aliyuncs.com",
+              "northamerica-northeast1-texttospeech.googleapis.com",
               "notebooklm-pa.googleapis.com",
               "notebooklm.googleapis.com",
               "odc.officeapps.live.com",
               "openapi.youdao.com",
+              "openspeech.bytedance.com",
+              "openstorage.xfyousheng.com",
+              "opentrain.xfyousheng.com",
               "origin-tracker.githubusercontent.com",
+              "p11-artist-safe-sign.byteimg.com",
+              "p11-dreamina-safe-sign.byteimg.com",
+              "p11-seeyou-cn.byteimg.com",
+              "p16-dreamina-sign-sg.ibyteimg.com",
+              "p16-seeyou-sg.ibyteimg.com",
+              "p19-dreamina-sign-sg.ibyteimg.com",
+              "p26-artist-safe-sign.byteimg.com",
+              "p26-dreamina-safe-sign.byteimg.com",
+              "p26-dreamina-sign.byteimg.com",
+              "p3-artist-safe-sign.byteimg.com",
+              "p3-dreamina-safe-sign.byteimg.com",
+              "p3-dreamina-sign.byteimg.com",
+              "p9-dreamina-sign.byteimg.com",
+              "peiyin.xunfei.cn",
+              "peiyinshenqi-1254161078.file.myqcloud.com",
               "ppl-ai-file-upload.s3.amazonaws.com",
               "pplx-res.cloudinary.com",
               "production-copilot-host-austriaeast.webpubsub.azure.com",
@@ -3638,21 +4374,87 @@
               "qanything.youdao.com",
               "qianfan.baidubce.com",
               "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
+              "runway-static-assets.s3.amazonaws.com",
+              "seko-resource.sensetime.com",
               "servd-anthropic-website.b-cdn.net",
               "setup.workos.com",
+              "sf16-web-login-neutral.capcutstatic.com",
+              "sf16-web-tos-buz.capcutstatic.com",
               "spark-api-open.xf-yun.com",
               "spark-api.xf-yun.com",
               "spark-openapi-n.cn-huabei-1.xf-yun.com",
+              "speech.azure.cn",
+              "speech.azure.us",
+              "speech.microsoft.com",
               "sso.xfyun.cn",
+              "static-oiioii-sg.hogiai.cn",
+              "static-openstorage.xfyousheng.com",
+              "static.aiquickdraw.com",
               "storage.googleapis.com",
               "sydney.bing.com",
-              "token-plan.ap-southeast-1.maas.aliyuncs.com",
-              "token-plan.cn-beijing.maas.aliyuncs.com",
+              "tc-nj-backend-ms-pub-cdn.mobvoi.com",
+              "tempfile.aiquickdraw.com",
+              "tempfile.redpandaai.co",
+              "texttospeech.googleapis.com",
+              "texttospeech.mtls.googleapis.com",
               "token-plan.maas.qianwenaiapi.com",
               "token-plan.maas.qwencloudapi.com",
               "tokenhub-intl.tencentmaas.com",
               "tokenhub.tencentmaas.com",
               "tokenplan.youdao.com",
+              "tsn.baidu.com",
+              "tts-api.xfyun.cn",
+              "tts.ap-bangkok.tencentcloudapi.com",
+              "tts.ap-beijing.tencentcloudapi.com",
+              "tts.ap-chengdu.tencentcloudapi.com",
+              "tts.ap-chongqing.tencentcloudapi.com",
+              "tts.ap-guangzhou.tencentcloudapi.com",
+              "tts.ap-hongkong.tencentcloudapi.com",
+              "tts.ap-jakarta.tencentcloudapi.com",
+              "tts.ap-nanjing.tencentcloudapi.com",
+              "tts.ap-seoul.tencentcloudapi.com",
+              "tts.ap-shanghai-fsi.tencentcloudapi.com",
+              "tts.ap-shanghai.tencentcloudapi.com",
+              "tts.ap-shenzhen-fsi.tencentcloudapi.com",
+              "tts.ap-singapore.tencentcloudapi.com",
+              "tts.ap-tokyo.tencentcloudapi.com",
+              "tts.cloud.tencent.com",
+              "tts.eu-frankfurt.tencentcloudapi.com",
+              "tts.intl.tencentcloudapi.com",
+              "tts.na-ashburn.tencentcloudapi.com",
+              "tts.na-siliconvalley.tencentcloudapi.com",
+              "tts.sa-saopaulo.tencentcloudapi.com",
+              "tts.tencentcloudapi.com",
+              "txcdn.peiyinapp.com",
+              "us-central1-speechifymobile.cloudfunctions.net",
+              "us-central1-texttospeech.googleapis.com",
+              "us-texttospeech.googleapis.com",
+              "v16-cc.capcut.com",
+              "v3-artist.vlabvod.com",
+              "v6-artist.vlabvod.com",
+              "voice.cn-beijing.volces.com",
+              "vrs.ap-bangkok.tencentcloudapi.com",
+              "vrs.ap-beijing.tencentcloudapi.com",
+              "vrs.ap-chengdu.tencentcloudapi.com",
+              "vrs.ap-chongqing.tencentcloudapi.com",
+              "vrs.ap-guangzhou.tencentcloudapi.com",
+              "vrs.ap-hongkong.tencentcloudapi.com",
+              "vrs.ap-jakarta.tencentcloudapi.com",
+              "vrs.ap-nanjing.tencentcloudapi.com",
+              "vrs.ap-seoul.tencentcloudapi.com",
+              "vrs.ap-shanghai-fsi.tencentcloudapi.com",
+              "vrs.ap-shanghai.tencentcloudapi.com",
+              "vrs.ap-shenzhen-fsi.tencentcloudapi.com",
+              "vrs.ap-singapore.tencentcloudapi.com",
+              "vrs.ap-tokyo.tencentcloudapi.com",
+              "vrs.eu-frankfurt.tencentcloudapi.com",
+              "vrs.na-ashburn.tencentcloudapi.com",
+              "vrs.na-siliconvalley.tencentcloudapi.com",
+              "vrs.sa-saopaulo.tencentcloudapi.com",
+              "vrs.tencentcloudapi.com",
+              "wanx.biz.aliyun.com",
+              "wanxiang.aliyun.com",
+              "web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com",
               "webchannel-alkalimakersuite-pa.clients.google.com",
               "webchannel-alkalimakersuite-pa.clients6.google.com",
               "wenxin.baidu.com",
@@ -3684,24 +4486,30 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-all",
-              "entries": 508,
-              "added_entries": 300,
+              "entries": 720,
+              "added_entries": 504,
               "members": [
                 "302-ai",
                 "adobe-firefly",
                 "aihubmix",
                 "alibaba-ai",
+                "alibaba-speech",
                 "amazon-q",
                 "anthropic",
                 "anythingllm",
                 "artificial-analysis",
                 "augment-code",
+                "azure-speech",
+                "azure-speech-cn",
                 "baichuan-ai",
                 "baidu-ai",
+                "baidu-speech",
                 "black-forest-labs",
                 "bolt",
                 "bytedance-ai",
                 "bytedance-ai-cn",
+                "byteplus-ai",
+                "cartesia",
                 "cerebras",
                 "character-ai",
                 "chutes",
@@ -3719,35 +4527,52 @@
                 "copilot",
                 "crewai",
                 "cursor",
+                "deepgram",
                 "deepinfra",
                 "deepseek",
                 "descript",
                 "devin",
                 "dia-browser",
                 "dify",
+                "domoai",
+                "dreamina",
+                "dubverse",
                 "duck-ai",
+                "dupdub",
                 "eigent",
                 "elevenlabs",
                 "factory",
+                "fal",
                 "fireworks-ai",
+                "fish-audio",
+                "flova",
                 "gamma",
                 "genspark",
                 "google-ai",
+                "google-flow",
+                "google-tts",
                 "grammarly",
                 "groq",
                 "h2o-ai",
+                "hailuo-ai",
                 "hermes-agent",
                 "heygen",
+                "higgsfield",
                 "huawei-maas",
                 "huggingface",
                 "ideogram",
                 "iflytek",
+                "iflytek-voice",
                 "inflection",
+                "invideo",
                 "jasper",
                 "jetbrains-ai",
+                "jimeng",
+                "kie-ai",
                 "kilo",
                 "kiro",
                 "kling-ai",
+                "krea",
                 "langchain",
                 "leonardo-ai",
                 "liblib",
@@ -3756,6 +4581,7 @@
                 "longcat",
                 "lovable",
                 "lovart",
+                "ltx-studio",
                 "luma-ai",
                 "manus",
                 "meta-ai",
@@ -3766,8 +4592,12 @@
                 "mistral-ai",
                 "modelscope",
                 "moonshot-ai",
+                "moyin",
+                "murf",
+                "noiz",
                 "novita-ai",
                 "nvidia-nim",
+                "oiioii",
                 "ollama",
                 "openai",
                 "openart",
@@ -3776,33 +4606,53 @@
                 "openrouter",
                 "openspec",
                 "otter-ai",
+                "peiyine",
+                "peiyinshenqi",
                 "perplexity",
                 "phind",
                 "pika",
+                "pixverse",
                 "poe",
                 "ppio",
                 "qoder",
+                "rask",
                 "recraft",
                 "replicate",
                 "replit",
                 "runway",
                 "rwkv",
+                "seaart",
+                "seko",
                 "sensenova",
                 "siliconflow",
+                "skyreels",
                 "sourcegraph",
+                "speechify",
                 "stability-ai",
                 "stepfun",
                 "suno",
                 "synthesia",
                 "tabbit",
                 "tabnine",
+                "tapnow",
+                "tapnow-cn",
                 "tencent-ai",
+                "tencent-speech",
                 "together-ai",
+                "topview",
+                "typecast",
                 "udio",
                 "v0",
                 "vercel-ai-gateway",
+                "vidnoz",
+                "vidu",
+                "vidu-cn",
+                "viggle",
                 "volcengine-ai",
                 "voyage-ai",
+                "wan",
+                "wan-cn",
+                "wavespeed",
                 "windsurf",
                 "x-ai",
                 "xiaomi-ai",
@@ -3877,7 +4727,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 54,
+          "source_rules": 52,
           "skipped_rules": 6,
           "skipped": {
             "counts": {
@@ -3910,7 +4760,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 4,
+          "redundant_rules_removed": 2,
           "transformations": {
             "exact_domain_to_suffix": [
               "anthropic-com.ghost.io",
@@ -3932,8 +4782,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-anthropic",
-              "entries": 52,
-              "added_entries": 33,
+              "entries": 50,
+              "added_entries": 31,
               "members": [
                 "anthropic"
               ]
@@ -4026,7 +4876,7 @@
         },
         "geosite-ai-cn": {
           "status": "complete",
-          "rules": 127,
+          "rules": 236,
           "files": [
             "anywhere/geosite-ai-cn.arrs"
           ],
@@ -4036,7 +4886,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 127,
+          "source_rules": 243,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -4044,23 +4894,53 @@
             "examples": {}
           },
           "coverage": "complete",
-          "redundant_rules_removed": 0,
+          "redundant_rules_removed": 7,
           "transformations": {
             "exact_domain_to_suffix": [
               "agent.xfyun.cn",
               "ai.youdao.com",
               "aicloud-fe.ydstatic.com",
+              "aip.baidubce.com",
+              "api-dx.xf-yun.com",
               "api-inference.modelscope.ai",
               "api.hunyuan.cloud.tencent.com",
               "api.modelarts-maas.com",
+              "ark-acg-cn-beijing.tos-cn-beijing.volces.com",
+              "ark-content-generation-cn-beijing.tos-cn-beijing.volces.com",
+              "ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com",
               "ark.cn-beijing.volces.com",
+              "avatar-hci.xfyousheng.com",
+              "avatarcdn.xfyousheng.com",
               "bailian.console.aliyun.com",
+              "biz.peiyinapp.com",
+              "cbm01.cn-huabei-1.xf-yun.com",
+              "cdn.hailuo.ai",
+              "cdn.wanx.aliyuncs.com",
+              "cn-hongkong.dashscope.aliyuncs.com",
+              "cn-huabei-1.xf-yun.com",
               "console.xfyun.cn",
+              "dashscope-a717.oss-accelerate.aliyuncs.com",
               "dashscope-intl.aliyuncs.com",
+              "dashscope-result-bj.oss-accelerate.aliyuncs.com",
+              "dashscope-result-bj.oss-cn-beijing.aliyuncs.com",
+              "dashscope-result-cd.oss-cn-chengdu.aliyuncs.com",
+              "dashscope-result-gz.oss-cn-guangzhou.aliyuncs.com",
+              "dashscope-result-hy.oss-cn-heyuan.aliyuncs.com",
+              "dashscope-result-hz.oss-cn-hangzhou.aliyuncs.com",
+              "dashscope-result-sh.oss-accelerate.aliyuncs.com",
+              "dashscope-result-sh.oss-cn-shanghai.aliyuncs.com",
+              "dashscope-result-sz.oss-cn-shenzhen.aliyuncs.com",
+              "dashscope-result-wlcb-acdr-1.oss-cn-wulanchabu-acdr-1.aliyuncs.com",
+              "dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com",
+              "dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com",
+              "dashscope-us.aliyuncs.com",
               "dashscope.aliyuncs.com",
               "ernie.baidu.com",
               "filecdn.minimax.chat",
+              "frontier.jianying.com",
               "hunyuan.tencentcloudapi.com",
+              "iflytts.oss-cn-qingdao.aliyuncs.com",
+              "lf3-lv-buz.vlabstatic.com",
               "liblibai-online.liblib.cloud",
               "liblibai-web-static.liblib.cloud",
               "maas-api.cn-huabei-1.xf-yun.com",
@@ -4068,22 +4948,92 @@
               "maas-token-api-lac.xf-yun.com",
               "maas-token-api.cn-huabei-1.xf-yun.com",
               "maas.xfyun.cn",
+              "nls-gateway-cn-beijing.aliyuncs.com",
+              "nls-gateway-cn-shanghai.aliyuncs.com",
+              "nls-gateway-cn-shenzhen.aliyuncs.com",
+              "nls-meta.cn-shanghai.aliyuncs.com",
               "openapi.youdao.com",
+              "openspeech.bytedance.com",
+              "openstorage.xfyousheng.com",
+              "opentrain.xfyousheng.com",
+              "p11-artist-safe-sign.byteimg.com",
+              "p11-dreamina-safe-sign.byteimg.com",
+              "p11-seeyou-cn.byteimg.com",
+              "p26-artist-safe-sign.byteimg.com",
+              "p26-dreamina-safe-sign.byteimg.com",
+              "p26-dreamina-sign.byteimg.com",
+              "p3-artist-safe-sign.byteimg.com",
+              "p3-dreamina-safe-sign.byteimg.com",
+              "p3-dreamina-sign.byteimg.com",
+              "p9-dreamina-sign.byteimg.com",
+              "peiyin.xunfei.cn",
+              "peiyinshenqi-1254161078.file.myqcloud.com",
               "qanything.ai",
               "qanything.youdao.com",
               "qianfan.baidubce.com",
               "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
+              "seko-resource.sensetime.com",
               "spark-api-open.xf-yun.com",
               "spark-api.xf-yun.com",
               "spark-openapi-n.cn-huabei-1.xf-yun.com",
+              "speech.azure.cn",
               "sso.xfyun.cn",
-              "token-plan.ap-southeast-1.maas.aliyuncs.com",
-              "token-plan.cn-beijing.maas.aliyuncs.com",
+              "static-openstorage.xfyousheng.com",
+              "tc-nj-backend-ms-pub-cdn.mobvoi.com",
               "token-plan.maas.qianwenaiapi.com",
               "token-plan.maas.qwencloudapi.com",
               "tokenhub-intl.tencentmaas.com",
               "tokenhub.tencentmaas.com",
               "tokenplan.youdao.com",
+              "tsn.baidu.com",
+              "tts-api.xfyun.cn",
+              "tts.ap-bangkok.tencentcloudapi.com",
+              "tts.ap-beijing.tencentcloudapi.com",
+              "tts.ap-chengdu.tencentcloudapi.com",
+              "tts.ap-chongqing.tencentcloudapi.com",
+              "tts.ap-guangzhou.tencentcloudapi.com",
+              "tts.ap-hongkong.tencentcloudapi.com",
+              "tts.ap-jakarta.tencentcloudapi.com",
+              "tts.ap-nanjing.tencentcloudapi.com",
+              "tts.ap-seoul.tencentcloudapi.com",
+              "tts.ap-shanghai-fsi.tencentcloudapi.com",
+              "tts.ap-shanghai.tencentcloudapi.com",
+              "tts.ap-shenzhen-fsi.tencentcloudapi.com",
+              "tts.ap-singapore.tencentcloudapi.com",
+              "tts.ap-tokyo.tencentcloudapi.com",
+              "tts.cloud.tencent.com",
+              "tts.eu-frankfurt.tencentcloudapi.com",
+              "tts.intl.tencentcloudapi.com",
+              "tts.na-ashburn.tencentcloudapi.com",
+              "tts.na-siliconvalley.tencentcloudapi.com",
+              "tts.sa-saopaulo.tencentcloudapi.com",
+              "tts.tencentcloudapi.com",
+              "txcdn.peiyinapp.com",
+              "v3-artist.vlabvod.com",
+              "v6-artist.vlabvod.com",
+              "voice.cn-beijing.volces.com",
+              "vrs.ap-bangkok.tencentcloudapi.com",
+              "vrs.ap-beijing.tencentcloudapi.com",
+              "vrs.ap-chengdu.tencentcloudapi.com",
+              "vrs.ap-chongqing.tencentcloudapi.com",
+              "vrs.ap-guangzhou.tencentcloudapi.com",
+              "vrs.ap-hongkong.tencentcloudapi.com",
+              "vrs.ap-jakarta.tencentcloudapi.com",
+              "vrs.ap-nanjing.tencentcloudapi.com",
+              "vrs.ap-seoul.tencentcloudapi.com",
+              "vrs.ap-shanghai-fsi.tencentcloudapi.com",
+              "vrs.ap-shanghai.tencentcloudapi.com",
+              "vrs.ap-shenzhen-fsi.tencentcloudapi.com",
+              "vrs.ap-singapore.tencentcloudapi.com",
+              "vrs.ap-tokyo.tencentcloudapi.com",
+              "vrs.eu-frankfurt.tencentcloudapi.com",
+              "vrs.na-ashburn.tencentcloudapi.com",
+              "vrs.na-siliconvalley.tencentcloudapi.com",
+              "vrs.sa-saopaulo.tencentcloudapi.com",
+              "vrs.tencentcloudapi.com",
+              "wanx.biz.aliyun.com",
+              "wanxiang.aliyun.com",
+              "web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com",
               "wenxin.baidu.com",
               "xingchen-api.xf-yun.com",
               "xinghuo.xfyun.cn",
@@ -4094,17 +5044,22 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-cn",
-              "entries": 127,
-              "added_entries": 127,
+              "entries": 243,
+              "added_entries": 243,
               "members": [
                 "alibaba-ai",
+                "alibaba-speech",
+                "azure-speech-cn",
                 "baichuan-ai",
                 "baidu-ai",
+                "baidu-speech",
                 "bytedance-ai-cn",
                 "codebuddy",
                 "deepseek",
                 "huawei-maas",
                 "iflytek",
+                "iflytek-voice",
+                "jimeng",
                 "kling-ai",
                 "liblib",
                 "longcat",
@@ -4113,14 +5068,22 @@
                 "minimax",
                 "modelscope",
                 "moonshot-ai",
+                "moyin",
+                "peiyine",
+                "peiyinshenqi",
                 "ppio",
                 "rwkv",
+                "seko",
                 "sensenova",
                 "siliconflow",
                 "stepfun",
                 "tabbit",
+                "tapnow-cn",
                 "tencent-ai",
+                "tencent-speech",
+                "vidu-cn",
                 "volcengine-ai",
+                "wan-cn",
                 "xiaomi-ai",
                 "youdao",
                 "zhipu-ai"
@@ -4222,7 +5185,7 @@
         },
         "geosite-ai-google": {
           "status": "complete",
-          "rules": 58,
+          "rules": 59,
           "files": [
             "anywhere/geosite-ai-google.arrs"
           ],
@@ -4232,7 +5195,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 61,
+          "source_rules": 62,
           "skipped_rules": 3,
           "skipped": {
             "counts": {
@@ -4259,6 +5222,7 @@
             "exact_domain_to_suffix": [
               "aicode.clients.google.com",
               "aicode.clients6.google.com",
+              "aisandbox-pa-webchannel.clients6.google.com",
               "alkalicore-pa.clients.google.com",
               "alkalicore-pa.clients6.google.com",
               "alkalimakersuite-pa.clients.google.com",
@@ -4284,8 +5248,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-google",
-              "entries": 61,
-              "added_entries": 61,
+              "entries": 62,
+              "added_entries": 62,
               "members": [
                 "google-ai"
               ]
@@ -4338,7 +5302,7 @@
         },
         "geosite-ai-microsoft": {
           "status": "complete",
-          "rules": 27,
+          "rules": 29,
           "files": [
             "anywhere/geosite-ai-microsoft.arrs"
           ],
@@ -4348,7 +5312,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 27,
+          "source_rules": 29,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -4365,6 +5329,8 @@
               "challenges.cloudflare.com",
               "copilot-proxy.githubusercontent.com",
               "copilot-reports.github.com",
+              "copilot-telemetry-service.githubusercontent.com",
+              "copilot-telemetry.githubusercontent.com",
               "copilot-workspace.githubnext.com",
               "copilotprodattachments.blob.core.windows.net",
               "default.exp-tas.com",
@@ -4388,8 +5354,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-microsoft",
-              "entries": 27,
-              "added_entries": 27,
+              "entries": 29,
+              "added_entries": 29,
               "members": [
                 "copilot"
               ]
@@ -4438,7 +5404,7 @@
         },
         "geosite-ai-minimax": {
           "status": "complete",
-          "rules": 6,
+          "rules": 7,
           "files": [
             "anywhere/geosite-ai-minimax.arrs"
           ],
@@ -4448,7 +5414,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 6,
+          "source_rules": 7,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -4459,6 +5425,7 @@
           "redundant_rules_removed": 0,
           "transformations": {
             "exact_domain_to_suffix": [
+              "cdn.hailuo.ai",
               "filecdn.minimax.chat"
             ]
           },
@@ -4466,8 +5433,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-minimax",
-              "entries": 6,
-              "added_entries": 6,
+              "entries": 7,
+              "added_entries": 7,
               "members": [
                 "minimax"
               ]
@@ -4554,7 +5521,7 @@
         },
         "geosite-ai-openai": {
           "status": "complete",
-          "rules": 32,
+          "rules": 37,
           "files": [
             "anywhere/geosite-ai-openai.arrs"
           ],
@@ -4564,7 +5531,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 52,
+          "source_rules": 58,
           "skipped_rules": 8,
           "skipped": {
             "counts": {
@@ -4605,10 +5572,11 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 12,
+          "redundant_rules_removed": 13,
           "transformations": {
             "exact_domain_to_suffix": [
               "api.statsig.com",
+              "browser-intake-datadoghq.com",
               "cdn.workos.com",
               "challenges.cloudflare.com",
               "client-api.arkoselabs.com",
@@ -4616,6 +5584,11 @@
               "frontend-apps-multi-region.workos.com",
               "images.workoscdn.com",
               "js.stripe.com",
+              "o207216.ingest.sentry.io",
+              "o207216.ingest.us.sentry.io",
+              "o33249.ingest.sentry.io",
+              "o33249.ingest.us.sentry.io",
+              "rum.browser-intake-datadoghq.com",
               "setup.workos.com",
               "workos.imgix.net"
             ]
@@ -4624,8 +5597,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-openai",
-              "entries": 52,
-              "added_entries": 52,
+              "entries": 58,
+              "added_entries": 58,
               "members": [
                 "openai"
               ]
@@ -5378,7 +6351,7 @@
         },
         "geosite-geolocation-!cn": {
           "status": "complete",
-          "rules": 26751,
+          "rules": 26752,
           "files": [
             "anywhere/geosite-geolocation-!cn.arrs"
           ],
@@ -5388,7 +6361,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 27054,
+          "source_rules": 27055,
           "skipped_rules": 151,
           "skipped": {
             "counts": {
@@ -5671,13 +6644,13 @@
             {
               "id": "metacubex",
               "category": "geolocation-!cn",
-              "entries": 27005,
-              "added_entries": 27005
+              "entries": 27006,
+              "added_entries": 27006
             },
             {
               "id": "loyalsoldier",
               "category": "geolocation-!cn",
-              "entries": 26899,
+              "entries": 26900,
               "added_entries": 49
             }
           ],
@@ -6463,7 +7436,7 @@
         },
         "geosite-ai-!cn": {
           "status": "complete",
-          "rules": 377,
+          "rules": 461,
           "files": [
             "anywhere/geosite-ai-!cn.arrs"
           ],
@@ -6473,7 +7446,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 432,
+          "source_rules": 520,
           "skipped_rules": 26,
           "skipped": {
             "counts": {
@@ -6533,13 +7506,15 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 29,
+          "redundant_rules_removed": 33,
           "transformations": {
             "exact_domain_to_suffix": [
               "ai-gateway.vercel.sh",
               "ai.developer.meta.com",
               "aicode.clients.google.com",
               "aicode.clients6.google.com",
+              "aigc.s3.amazonaws.com",
+              "aisandbox-pa-webchannel.clients6.google.com",
               "alkalicore-pa.clients.google.com",
               "alkalicore-pa.clients6.google.com",
               "alkalimakersuite-pa.clients.google.com",
@@ -6557,6 +7532,12 @@
               "appsgenaiserver-pa.clients.google.com",
               "appsgenaiserver-pa.clients6.google.com",
               "appsgenaiserver-pa.googleapis.com",
+              "ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com",
+              "ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com",
+              "ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com",
+              "ark.ap-southeast.bytepluses.com",
+              "asia-northeast1-texttospeech.googleapis.com",
+              "asia-southeast1-texttospeech.googleapis.com",
               "assets.msn.com",
               "aws-language-servers.us-east-1.amazonaws.com",
               "aws-toolkit-language-servers.amazonaws.com",
@@ -6564,6 +7545,7 @@
               "build.nvidia.com",
               "cdn.growthbook.io",
               "cdn.usefathom.com",
+              "cdn.wanxai.com",
               "cdn.workos.com",
               "challenges.cloudflare.com",
               "client-api.arkoselabs.com",
@@ -6572,6 +7554,9 @@
               "cloudcode-pa.googleapis.com",
               "codewhisperer.us-east-1.amazonaws.com",
               "cognito-identity.us-east-1.amazonaws.com",
+              "commerce-api-sg.capcut.com",
+              "content-texttospeech.googleapis.com",
+              "content-texttospeech.mtls.googleapis.com",
               "copilot-proxy.githubusercontent.com",
               "copilot-reports.github.com",
               "copilot-telemetry-service.githubusercontent.com",
@@ -6581,24 +7566,36 @@
               "daily-cloudcode-pa.googleapis.com",
               "default.exp-tas.com",
               "developer.meta.com",
+              "dnznrvs05pmza.cloudfront.net",
               "edgeservices.bing.com",
+              "edit-api-sg.capcut.com",
+              "eu-texttospeech.googleapis.com",
+              "europe-west2-texttospeech.googleapis.com",
               "forwarder.workos.com",
               "frontend-apps-multi-region.workos.com",
+              "frontier-sg.capcut.com",
               "gateway.bingviz.microsoft.net",
               "gateway.bingviz.microsoftapp.net",
               "geminiweb-pa.clients.google.com",
               "geminiweb-pa.clients6.google.com",
               "idetoolkits-hostedfiles.amazonaws.com",
               "idetoolkits.amazonwebservices.com",
+              "images.higgs.ai",
               "images.workoscdn.com",
+              "img-1336283408.cos.accelerate.myqcloud.com",
               "integrate.api.nvidia.com",
               "js.stripe.com",
+              "kieai.redpandaai.co",
               "llama.developer.meta.com",
               "location.microsoft.com",
+              "northamerica-northeast1-texttospeech.googleapis.com",
               "notebooklm-pa.googleapis.com",
               "notebooklm.googleapis.com",
               "odc.officeapps.live.com",
               "origin-tracker.githubusercontent.com",
+              "p16-dreamina-sign-sg.ibyteimg.com",
+              "p16-seeyou-sg.ibyteimg.com",
+              "p19-dreamina-sign-sg.ibyteimg.com",
               "ppl-ai-file-upload.s3.amazonaws.com",
               "pplx-res.cloudinary.com",
               "production-copilot-host-austriaeast.webpubsub.azure.com",
@@ -6609,10 +7606,25 @@
               "production-copilot-host-westus3.webpubsub.azure.com",
               "production-copilot-host.webpubsub.azure.com",
               "q-developer-integration.us-east-1.api.aws",
+              "runway-static-assets.s3.amazonaws.com",
               "servd-anthropic-website.b-cdn.net",
               "setup.workos.com",
+              "sf16-web-login-neutral.capcutstatic.com",
+              "sf16-web-tos-buz.capcutstatic.com",
+              "speech.azure.us",
+              "speech.microsoft.com",
+              "static-oiioii-sg.hogiai.cn",
+              "static.aiquickdraw.com",
               "storage.googleapis.com",
               "sydney.bing.com",
+              "tempfile.aiquickdraw.com",
+              "tempfile.redpandaai.co",
+              "texttospeech.googleapis.com",
+              "texttospeech.mtls.googleapis.com",
+              "us-central1-speechifymobile.cloudfunctions.net",
+              "us-central1-texttospeech.googleapis.com",
+              "us-texttospeech.googleapis.com",
+              "v16-cc.capcut.com",
               "webchannel-alkalimakersuite-pa.clients.google.com",
               "webchannel-alkalimakersuite-pa.clients6.google.com",
               "workos.imgix.net"
@@ -6634,8 +7646,8 @@
             {
               "id": "vpsdance-ai",
               "category": "category-ai-!cn",
-              "entries": 381,
-              "added_entries": 181,
+              "entries": 477,
+              "added_entries": 269,
               "members": [
                 "302-ai",
                 "adobe-firefly",
@@ -6645,9 +7657,12 @@
                 "anythingllm",
                 "artificial-analysis",
                 "augment-code",
+                "azure-speech",
                 "black-forest-labs",
                 "bolt",
                 "bytedance-ai",
+                "byteplus-ai",
+                "cartesia",
                 "cerebras",
                 "character-ai",
                 "chutes",
@@ -6664,44 +7679,63 @@
                 "copilot",
                 "crewai",
                 "cursor",
+                "deepgram",
                 "deepinfra",
                 "descript",
                 "devin",
                 "dia-browser",
                 "dify",
+                "domoai",
+                "dreamina",
+                "dubverse",
                 "duck-ai",
+                "dupdub",
                 "eigent",
                 "elevenlabs",
                 "factory",
+                "fal",
                 "fireworks-ai",
+                "fish-audio",
+                "flova",
                 "gamma",
                 "genspark",
                 "google-ai",
+                "google-flow",
+                "google-tts",
                 "grammarly",
                 "groq",
                 "h2o-ai",
+                "hailuo-ai",
                 "hermes-agent",
                 "heygen",
+                "higgsfield",
                 "huggingface",
                 "ideogram",
                 "inflection",
+                "invideo",
                 "jasper",
                 "jetbrains-ai",
+                "kie-ai",
                 "kilo",
                 "kiro",
+                "krea",
                 "langchain",
                 "leonardo-ai",
                 "lmarena",
                 "lmstudio",
                 "lovable",
                 "lovart",
+                "ltx-studio",
                 "luma-ai",
                 "manus",
                 "meta-ai",
                 "midjourney",
                 "mistral-ai",
+                "murf",
+                "noiz",
                 "novita-ai",
                 "nvidia-nim",
+                "oiioii",
                 "ollama",
                 "openai",
                 "openart",
@@ -6713,22 +7747,35 @@
                 "perplexity",
                 "phind",
                 "pika",
+                "pixverse",
                 "poe",
                 "qoder",
+                "rask",
                 "recraft",
                 "replicate",
                 "replit",
                 "runway",
+                "seaart",
+                "skyreels",
                 "sourcegraph",
+                "speechify",
                 "stability-ai",
                 "suno",
                 "synthesia",
                 "tabnine",
+                "tapnow",
                 "together-ai",
+                "topview",
+                "typecast",
                 "udio",
                 "v0",
                 "vercel-ai-gateway",
+                "vidnoz",
+                "vidu",
+                "viggle",
                 "voyage-ai",
+                "wan",
+                "wavespeed",
                 "windsurf",
                 "x-ai",
                 "you",
