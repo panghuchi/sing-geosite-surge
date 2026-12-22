@@ -49,10 +49,12 @@ DOMAIN,maas-coding-api.cn-huabei-1.xf-yun.com
 DOMAIN,maas-token-api-lac.xf-yun.com
 DOMAIN,maas-token-api.cn-huabei-1.xf-yun.com
 DOMAIN,maas.xfyun.cn
+DOMAIN,nie.res.netease.com
 DOMAIN,nls-gateway-cn-beijing.aliyuncs.com
 DOMAIN,nls-gateway-cn-shanghai.aliyuncs.com
 DOMAIN,nls-gateway-cn-shenzhen.aliyuncs.com
 DOMAIN,nls-meta.cn-shanghai.aliyuncs.com
+DOMAIN,nos.netease.com
 DOMAIN,openapi.youdao.com
 DOMAIN,openspeech.bytedance.com
 DOMAIN,openstorage.xfyousheng.com
@@ -81,6 +83,7 @@ DOMAIN,speech.azure.cn
 DOMAIN,sso.xfyun.cn
 DOMAIN,static-openstorage.xfyousheng.com
 DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
+DOMAIN,tianyin.nos-jd.163yun.com
 DOMAIN,token-plan.maas.qianwenaiapi.com
 DOMAIN,token-plan.maas.qwencloudapi.com
 DOMAIN,tokenhub-intl.tencentmaas.com
@@ -112,6 +115,7 @@ DOMAIN,tts.tencentcloudapi.com
 DOMAIN,txcdn.peiyinapp.com
 DOMAIN,v3-artist.vlabvod.com
 DOMAIN,v6-artist.vlabvod.com
+DOMAIN,vodkgeyttp9c.vod.126.net
 DOMAIN,voice.cn-beijing.volces.com
 DOMAIN,vrs.ap-bangkok.tencentcloudapi.com
 DOMAIN,vrs.ap-beijing.tencentcloudapi.com
@@ -139,6 +143,7 @@ DOMAIN,wenxin.baidu.com
 DOMAIN,xingchen-api.xf-yun.com
 DOMAIN,xinghuo.xfyun.cn
 DOMAIN,yiyan.baidu.com
+DOMAIN-SUFFIX,aorizon.cn
 DOMAIN-SUFFIX,ap-northeast-1.maas.aliyuncs.com
 DOMAIN-SUFFIX,ap-southeast-1.maas.aliyuncs.com
 DOMAIN-SUFFIX,baichuan-ai.com
@@ -163,6 +168,11 @@ DOMAIN-SUFFIX,doubao.com
 DOMAIN-SUFFIX,doudou.com
 DOMAIN-SUFFIX,eu-central-1.maas.aliyuncs.com
 DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,haimian.com
+DOMAIN-SUFFIX,haimianyinyue.com
+DOMAIN-SUFFIX,happyhorse.cn
+DOMAIN-SUFFIX,happyshrimp.cn
+DOMAIN-SUFFIX,happywan.cn
 DOMAIN-SUFFIX,hunyuan.tencent.com
 DOMAIN-SUFFIX,jimeng.jianying.com
 DOMAIN-SUFFIX,kechuangai.com
@@ -196,6 +206,10 @@ DOMAIN-SUFFIX,modelscope.com
 DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,moonshot.cn
 DOMAIN-SUFFIX,moyin.com
+DOMAIN-SUFFIX,mureka.cn
+DOMAIN-SUFFIX,music.126.net
+DOMAIN-SUFFIX,music.163.com
+DOMAIN-SUFFIX,musicbuddy.cn
 DOMAIN-SUFFIX,peiyine.com
 DOMAIN-SUFFIX,peiyinshenqi.club
 DOMAIN-SUFFIX,peiyinshenqi.com
@@ -215,12 +229,15 @@ DOMAIN-SUFFIX,seko.sensetime.com
 DOMAIN-SUFFIX,sensenova.cn
 DOMAIN-SUFFIX,siliconflow.cn
 DOMAIN-SUFFIX,siliconflow.com
+DOMAIN-SUFFIX,sleeplesshorizon.cn
 DOMAIN-SUFFIX,stepfun.ai
 DOMAIN-SUFFIX,stepfun.com
 DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tapnow.top
 DOMAIN-SUFFIX,tcwqqdy.guru
+DOMAIN-SUFFIX,tencentmusic.com
+DOMAIN-SUFFIX,tianyin.163.com
 DOMAIN-SUFFIX,tongyi.aliyun.com
 DOMAIN-SUFFIX,tongyi.com
 DOMAIN-SUFFIX,trae.cn

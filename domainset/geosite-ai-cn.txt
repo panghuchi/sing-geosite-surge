@@ -1,3 +1,4 @@
+.aorizon.cn
 .ap-northeast-1.maas.aliyuncs.com
 .ap-southeast-1.maas.aliyuncs.com
 .baichuan-ai.com
@@ -22,6 +23,11 @@
 .doudou.com
 .eu-central-1.maas.aliyuncs.com
 .hailuoai.com
+.haimian.com
+.haimianyinyue.com
+.happyhorse.cn
+.happyshrimp.cn
+.happywan.cn
 .hunyuan.tencent.com
 .jimeng.jianying.com
 .kechuangai.com
@@ -55,6 +61,10 @@
 .moonshot.ai
 .moonshot.cn
 .moyin.com
+.mureka.cn
+.music.126.net
+.music.163.com
+.musicbuddy.cn
 .peiyine.com
 .peiyinshenqi.club
 .peiyinshenqi.com
@@ -74,12 +84,15 @@
 .sensenova.cn
 .siliconflow.cn
 .siliconflow.com
+.sleeplesshorizon.cn
 .stepfun.ai
 .stepfun.com
 .tabbit.ai
 .tabbit.com
 .tapnow.top
 .tcwqqdy.guru
+.tencentmusic.com
+.tianyin.163.com
 .tongyi.aliyun.com
 .tongyi.com
 .trae.cn
@@ -151,10 +164,12 @@ maas-coding-api.cn-huabei-1.xf-yun.com
 maas-token-api-lac.xf-yun.com
 maas-token-api.cn-huabei-1.xf-yun.com
 maas.xfyun.cn
+nie.res.netease.com
 nls-gateway-cn-beijing.aliyuncs.com
 nls-gateway-cn-shanghai.aliyuncs.com
 nls-gateway-cn-shenzhen.aliyuncs.com
 nls-meta.cn-shanghai.aliyuncs.com
+nos.netease.com
 openapi.youdao.com
 openspeech.bytedance.com
 openstorage.xfyousheng.com
@@ -183,6 +198,7 @@ speech.azure.cn
 sso.xfyun.cn
 static-openstorage.xfyousheng.com
 tc-nj-backend-ms-pub-cdn.mobvoi.com
+tianyin.nos-jd.163yun.com
 token-plan.maas.qianwenaiapi.com
 token-plan.maas.qwencloudapi.com
 tokenhub-intl.tencentmaas.com
@@ -214,6 +230,7 @@ tts.tencentcloudapi.com
 txcdn.peiyinapp.com
 v3-artist.vlabvod.com
 v6-artist.vlabvod.com
+vodkgeyttp9c.vod.126.net
 voice.cn-beijing.volces.com
 vrs.ap-bangkok.tencentcloudapi.com
 vrs.ap-beijing.tencentcloudapi.com

@@ -29,6 +29,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, aisandbox-pa-webchannel.clients6.google.com
 2, aisandbox-pa.googleapis.com
 2, aistudio.google.com
+2, aiva.ai
 2, alkalicore-pa.clients.google.com
 2, alkalicore-pa.clients6.google.com
 2, alkalimakersuite-pa.clients.google.com
@@ -74,6 +75,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, awsapps.com
 2, awsstatic.com
 2, bard.google.com
+2, beatoven.ai
 2, bfl.ai
 2, bing-shopping.microsoft-falcon.io
 2, bolt.new
@@ -185,6 +187,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, elevenlabs.com
 2, elevenlabs.io
 2, elevenlabsusercontent.com
+2, elevenmusic.io
 2, envato-static.com
 2, envato.com
 2, envatousercontent.com
@@ -202,6 +205,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, flova.ai
 2, flow.google
 2, flow.google.com
+2, flowmusic.app
 2, forwarder.workos.com
 2, frontend-apps-multi-region.workos.com
 2, frontier-sg.capcut.com
@@ -231,6 +235,8 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, groq.com
 2, h2o.ai
 2, hailuoai.video
+2, happyhorse.com
+2, happywan.com
 2, heygen.ai
 2, heygen.com
 2, hf.co
@@ -277,6 +283,8 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, lmarena.ai
 2, lmstudio.ai
 2, location.microsoft.com
+2, loudly.com
+2, loudme.ai
 2, lovable.app
 2, lovable.dev
 2, lovableproject.com
@@ -285,6 +293,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, ltx.io
 2, ltx.studio
 2, lumalabs.ai
+2, magnific.ai
 2, magnific.com
 2, makersuite.google.com
 2, manus.im
@@ -303,8 +312,10 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, modelcontextprotocol.org
 2, moonshot.ai
 2, mozilla.ai
+2, mureka.ai
 2, murf.ai
 2, muse.ai
+2, musicgpt.com
 2, muthos.com
 2, noiz.ai
 2, northamerica-northeast1-texttospeech.googleapis.com
@@ -352,6 +363,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, pplx-res.cloudinary.com
 2, pplx.ai
 2, proactivebackend-pa.googleapis.com
+2, producer.ai
 2, production-copilot-host-austriaeast.webpubsub.azure.com
 2, production-copilot-host-centralus-02.webpubsub.azure.com
 2, production-copilot-host-centralus.webpubsub.azure.com
@@ -376,6 +388,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, replit.app
 2, replit.com
 2, replit.dev
+2, riffusion.com
 2, robinfrontend-pa.googleapis.com
 2, runway-static-assets.s3.amazonaws.com
 2, runway.com
@@ -391,7 +404,9 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, sider.ai
 2, sillylittleguy.org
 2, skyreels.ai
+2, sonauto.ai
 2, sora.com
+2, soundraw.io
 2, sourcegraph.com
 2, spacexsi.com
 2, speech.azure.us
@@ -401,6 +416,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, spicywriter.com
 2, sso.amazonaws.com
 2, stability.ai
+2, stableaudio.com
 2, starling.zijieapi.com
 2, static-oiioii-sg.hogiai.cn
 2, static.aiquickdraw.com
@@ -428,8 +444,11 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, topviewai.app
 2, trae-api-sg.mchost.guru
 2, trae.ai
+2, treblo.com
 2, tripo3d.ai
 2, tron-sg.bytelemon.com
+2, tunee.ai
+2, tunee.net
 2, turn.livekit.cloud
 2, typecast.ai
 2, typesafe.ai

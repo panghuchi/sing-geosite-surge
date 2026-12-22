@@ -1,8 +1,8 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "c6010f3ebb5a9310a9665fe405ee96445ba10eb01c74c96b97cca1f0bd6fb412",
+  "upstream_revision": "7a634b2ae002b5bdafb508a84b6e50b604038eb61292008484d76ff7f3e94f67",
   "decoder": "sing-box version 1.14.4",
-  "complete": 44,
+  "complete": 46,
   "unsupported": 0,
   "sources": [
     {
@@ -58,7 +58,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "007449955ade84a000b4d515abcdddf17c6a703bf2fb4c726af46d4585f26287",
+      "sha256": "babb1b7839052dd4952dc743556fc27968e86673e4910742ff9440faa01ce65b",
       "labels": {
         "302-ai": {
           "provider": "302-ai",
@@ -74,6 +74,11 @@
           "provider": "aihubmix",
           "scope": "global",
           "name": "AIHubMix"
+        },
+        "aiva": {
+          "provider": "aiva",
+          "scope": "global",
+          "name": "AIVA"
         },
         "alibaba-ai": {
           "provider": "alibaba-ai",
@@ -134,6 +139,11 @@
           "provider": "baidu-speech",
           "scope": "cn",
           "name": "Baidu Speech"
+        },
+        "beatoven": {
+          "provider": "beatoven",
+          "scope": "global",
+          "name": "Beatoven.ai"
         },
         "black-forest-labs": {
           "provider": "black-forest-labs",
@@ -360,6 +370,11 @@
           "scope": "global",
           "name": "Google AI"
         },
+        "google-flow-music": {
+          "provider": "google-flow-music",
+          "scope": "global",
+          "name": "Google Flow Music"
+        },
         "google-flow": {
           "provider": "google-flow",
           "scope": "global",
@@ -389,6 +404,21 @@
           "provider": "hailuo-ai",
           "scope": "global",
           "name": "Hailuo AI"
+        },
+        "haimian": {
+          "provider": "haimian",
+          "scope": "cn",
+          "name": "Haimian Music"
+        },
+        "happyhorse-cn": {
+          "provider": "happyhorse-cn",
+          "scope": "cn",
+          "name": "HappyHorse (China)"
+        },
+        "happyhorse": {
+          "provider": "happyhorse",
+          "scope": "global",
+          "name": "HappyHorse"
         },
         "hermes-agent": {
           "provider": "hermes-agent",
@@ -510,6 +540,16 @@
           "scope": "cn",
           "name": "LongCat"
         },
+        "loudly": {
+          "provider": "loudly",
+          "scope": "global",
+          "name": "Loudly"
+        },
+        "loudme": {
+          "provider": "loudme",
+          "scope": "global",
+          "name": "LoudMe"
+        },
         "lovable": {
           "provider": "lovable",
           "scope": "global",
@@ -529,6 +569,11 @@
           "provider": "luma-ai",
           "scope": "global",
           "name": "Luma AI"
+        },
+        "magnific": {
+          "provider": "magnific",
+          "scope": "global",
+          "name": "Magnific"
         },
         "manus": {
           "provider": "manus",
@@ -580,15 +625,45 @@
           "scope": "cn",
           "name": "Moyin"
         },
+        "mureka-cn": {
+          "provider": "mureka-cn",
+          "scope": "cn",
+          "name": "Mureka (China)"
+        },
+        "mureka": {
+          "provider": "mureka",
+          "scope": "global",
+          "name": "Mureka"
+        },
         "murf": {
           "provider": "murf",
           "scope": "global",
           "name": "Murf AI"
         },
+        "musicbuddy": {
+          "provider": "musicbuddy",
+          "scope": "cn",
+          "name": "MusicBuddy"
+        },
+        "musicgpt": {
+          "provider": "musicgpt",
+          "scope": "global",
+          "name": "MusicGPT"
+        },
+        "netease-tianyin": {
+          "provider": "netease-tianyin",
+          "scope": "cn",
+          "name": "NetEase Tianyin"
+        },
         "noiz": {
           "provider": "noiz",
           "scope": "global",
           "name": "Noiz AI"
+        },
+        "novelai": {
+          "provider": "novelai",
+          "scope": "global",
+          "name": "NovelAI"
         },
         "novita-ai": {
           "provider": "novita-ai",
@@ -675,6 +750,11 @@
           "scope": "global",
           "name": "PixVerse"
         },
+        "plannotator": {
+          "provider": "plannotator",
+          "scope": "global",
+          "name": "Plannotator"
+        },
         "poe": {
           "provider": "poe",
           "scope": "global",
@@ -745,6 +825,11 @@
           "scope": "global",
           "name": "SkyReels"
         },
+        "soundraw": {
+          "provider": "soundraw",
+          "scope": "global",
+          "name": "SOUNDRAW"
+        },
         "sourcegraph": {
           "provider": "sourcegraph",
           "scope": "global",
@@ -814,6 +899,21 @@
           "provider": "topview",
           "scope": "global",
           "name": "TopView"
+        },
+        "treblo": {
+          "provider": "treblo",
+          "scope": "global",
+          "name": "Treblo"
+        },
+        "tripo3d": {
+          "provider": "tripo3d",
+          "scope": "global",
+          "name": "Tripo"
+        },
+        "tunee": {
+          "provider": "tunee",
+          "scope": "global",
+          "name": "Tunee"
         },
         "typecast": {
           "provider": "typecast",
@@ -934,6 +1034,10 @@
           "archive_member": "data/providers/aihubmix.yaml",
           "sha256": "796fe61a9d268541d7b70970366bf7f370cfbe137d0c59f36259bdf4e23df6a1"
         },
+        "aiva": {
+          "archive_member": "data/providers/aiva.yaml",
+          "sha256": "edbac6755649f4f11fd28cea277d9bb58b5cadce03d9d787b937cc633acaea36"
+        },
         "alibaba-ai": {
           "archive_member": "data/providers/alibaba-ai.yaml",
           "sha256": "1f2b217eb757dcbe6bb4e84ca476df82adc972b0639545e2f0f20d122660c85f"
@@ -981,6 +1085,10 @@
         "baidu-speech": {
           "archive_member": "data/providers/baidu-speech.yaml",
           "sha256": "5a411459c048e81fa3a406416c501e71b10b7e31610247aaa6795b6f7c611a43"
+        },
+        "beatoven": {
+          "archive_member": "data/providers/beatoven.yaml",
+          "sha256": "c59820bea218f0bdb9827241bd9281ecaf69c458c462d6547b6890dd11a0f20e"
         },
         "black-forest-labs": {
           "archive_member": "data/providers/black-forest-labs.yaml",
@@ -1048,7 +1156,7 @@
         },
         "comfyui": {
           "archive_member": "data/providers/comfyui.yaml",
-          "sha256": "88ac1f95db713505975dc969cd80db7633724b10153668282b838c6f302e970c"
+          "sha256": "bf936ee68cb5bdc5f52dc79ea6f3903cd7af4a88a88d25fc8726049ab8a61e93"
         },
         "command-code": {
           "archive_member": "data/providers/command-code.yaml",
@@ -1128,7 +1236,7 @@
         },
         "elevenlabs": {
           "archive_member": "data/providers/elevenlabs.yaml",
-          "sha256": "97c5e7cce4d643b187a150cc8f881f21ad04699e7593269a2c2b7557946a40ea"
+          "sha256": "10fdabed63de9f140e5e0de2c6e8deb9a23c776fb823569480719feb0eea5976"
         },
         "factory": {
           "archive_member": "data/providers/factory.yaml",
@@ -1162,6 +1270,10 @@
           "archive_member": "data/providers/google-ai.yaml",
           "sha256": "ed51f153610d77b99a01f6c2b62cee113ae3ffba5d22ca8a4a821edb7773b210"
         },
+        "google-flow-music": {
+          "archive_member": "data/providers/google-flow-music.yaml",
+          "sha256": "3c4ca564847faa3c60e008858b12b0b4d270579613b59d98fa4d40ab590441c9"
+        },
         "google-flow": {
           "archive_member": "data/providers/google-flow.yaml",
           "sha256": "914c63114162da92732ec95376fcc882d5fa6a8ecd4b0eca4f2f205a1ef77365"
@@ -1185,6 +1297,18 @@
         "hailuo-ai": {
           "archive_member": "data/providers/hailuo-ai.yaml",
           "sha256": "015862a23950785a9c477bba97e18490d674fc8c25144e9099ff750c53ec4e15"
+        },
+        "haimian": {
+          "archive_member": "data/providers/haimian.yaml",
+          "sha256": "bf77b0826470d37dded8470936400a34285175027697d235820bf88261f09b91"
+        },
+        "happyhorse-cn": {
+          "archive_member": "data/providers/happyhorse-cn.yaml",
+          "sha256": "e0c1db2d8b57b6cd500c096759b21b97053ba916b8a7969b356828321cc759be"
+        },
+        "happyhorse": {
+          "archive_member": "data/providers/happyhorse.yaml",
+          "sha256": "a0c144f00e5765a97077c69626cc8e6d68b7abed0c6800dd29df95a7343b6b23"
         },
         "hermes-agent": {
           "archive_member": "data/providers/hermes-agent.yaml",
@@ -1282,6 +1406,14 @@
           "archive_member": "data/providers/longcat.yaml",
           "sha256": "e162018e150cfaa54e9284b9f13db00fb2cb91c84f669b696d5055ebb5d95028"
         },
+        "loudly": {
+          "archive_member": "data/providers/loudly.yaml",
+          "sha256": "a4777d5b58fd40984830f085a36feb1e0ef3ad513dc4619a1a8b89a32a229df4"
+        },
+        "loudme": {
+          "archive_member": "data/providers/loudme.yaml",
+          "sha256": "b2fdf62a4b2e4b5abd9c863383dcf7c73319ff2c7ccab2f032d1c3c9eb5b2c1d"
+        },
         "lovable": {
           "archive_member": "data/providers/lovable.yaml",
           "sha256": "b92ed9f33ce778285deaff037dc6a4be757bcbcfe93ccea8478c102a624b720f"
@@ -1297,6 +1429,10 @@
         "luma-ai": {
           "archive_member": "data/providers/luma-ai.yaml",
           "sha256": "ce87f487a0d360829df953cc050d57c7b6165d39a7cdd04db62899b802e27c34"
+        },
+        "magnific": {
+          "archive_member": "data/providers/magnific.yaml",
+          "sha256": "7613ac99f59c499427b41705b9bb2c6980b3a6a0b6f1cef60cbaf04be089fdaa"
         },
         "manus": {
           "archive_member": "data/providers/manus.yaml",
@@ -1338,13 +1474,37 @@
           "archive_member": "data/providers/moyin.yaml",
           "sha256": "f4c6943b1c16310a0e25e1b4ccc4f0c908c3fcb36a14c499a7c62b5b85af71ad"
         },
+        "mureka-cn": {
+          "archive_member": "data/providers/mureka-cn.yaml",
+          "sha256": "06fb9ea789f675e696e79d5c1a81233502e31edfac0b21dd6661f64420acb525"
+        },
+        "mureka": {
+          "archive_member": "data/providers/mureka.yaml",
+          "sha256": "4d33291e2a361603170f0ea4d85d37ce51d2c53f99edb923b6fe61db6ab58240"
+        },
         "murf": {
           "archive_member": "data/providers/murf.yaml",
           "sha256": "6ad0ea7d206e550a092e3edce7c2332813e9e5bfce0ec8c6aacf9396fae901f9"
         },
+        "musicbuddy": {
+          "archive_member": "data/providers/musicbuddy.yaml",
+          "sha256": "7d27c7c08121c13bcf525ce95873bfa49bb056edb818afa910f872302eed963c"
+        },
+        "musicgpt": {
+          "archive_member": "data/providers/musicgpt.yaml",
+          "sha256": "db493fd25b54449a9b24bb0447ddd35ba01548fed8f4e5124f17b46d36a7b861"
+        },
+        "netease-tianyin": {
+          "archive_member": "data/providers/netease-tianyin.yaml",
+          "sha256": "f727ad8b1d2e977504861e9de14eea1dc4c13e8ff0fa78a625bf72efeba74e53"
+        },
         "noiz": {
           "archive_member": "data/providers/noiz.yaml",
           "sha256": "70dc7c1b4d2cc05e45c0a466ef734d7a374718a1d9d9c922eb99eafc98871b8d"
+        },
+        "novelai": {
+          "archive_member": "data/providers/novelai.yaml",
+          "sha256": "aaa32eef6913c65f52dbea6a1d5613bb154a4864b78ef6fe2db02f8d0f708a18"
         },
         "novita-ai": {
           "archive_member": "data/providers/novita-ai.yaml",
@@ -1400,7 +1560,7 @@
         },
         "perplexity": {
           "archive_member": "data/providers/perplexity.yaml",
-          "sha256": "4906d77b261c8c490bad835c44e434142152db6892f53e0df7a1a5708c283e0c"
+          "sha256": "7d7a9b5cfa6b3515add4f310374df588310ab544914e639140d3dc42d62d5e2c"
         },
         "phind": {
           "archive_member": "data/providers/phind.yaml",
@@ -1414,9 +1574,13 @@
           "archive_member": "data/providers/pixverse.yaml",
           "sha256": "b1e113d219e6d1c52157538abd69d38641c72e033dd65c3801a321a739e99128"
         },
+        "plannotator": {
+          "archive_member": "data/providers/plannotator.yaml",
+          "sha256": "58457a9fcb95d4aa12de066f2798c852c3c19347ef1b7d8a49d9e8f97cc74dde"
+        },
         "poe": {
           "archive_member": "data/providers/poe.yaml",
-          "sha256": "ae30ee353399c5ded2204bc566c769dd65f603f843abd3831cd70f2fba027e37"
+          "sha256": "0bc007dac60b626aee5d9030af9c2baecfcb54cf83b35ec524a7d8d8a4248c6f"
         },
         "ppio": {
           "archive_member": "data/providers/ppio.yaml",
@@ -1470,6 +1634,10 @@
           "archive_member": "data/providers/skyreels.yaml",
           "sha256": "13c76ebbee8b2f0634a74bf8cf57493ab9a36eb673be54fee0eeef500ae048df"
         },
+        "soundraw": {
+          "archive_member": "data/providers/soundraw.yaml",
+          "sha256": "6d9a975d45b3b6a376025d243395f7d2f9dcd34ad7bc07052c75793a0458556c"
+        },
         "sourcegraph": {
           "archive_member": "data/providers/sourcegraph.yaml",
           "sha256": "16361f097deabd9043cb4216283f4706234e5500a2838d494e7c667be303a53e"
@@ -1480,7 +1648,7 @@
         },
         "stability-ai": {
           "archive_member": "data/providers/stability-ai.yaml",
-          "sha256": "1fc8d5385eea14bbe6f56e109b6591b23be1b7bf9475cb1aabe6b40d3dec59ce"
+          "sha256": "e7d445d9552e03064b97a2a08d52e7d0beff528145b41913b9b30d65cc1f062f"
         },
         "stepfun": {
           "archive_member": "data/providers/stepfun.yaml",
@@ -1525,6 +1693,18 @@
         "topview": {
           "archive_member": "data/providers/topview.yaml",
           "sha256": "6c41a4d75ef1e8e6f3ccfef856d8e8df4db93fe92d143cdbc02e1b049c3e9a69"
+        },
+        "treblo": {
+          "archive_member": "data/providers/treblo.yaml",
+          "sha256": "cf2775e278ecc4ba5b5316b1c6fdb57a8fd06e444bd783f99e13cea31a37dd9b"
+        },
+        "tripo3d": {
+          "archive_member": "data/providers/tripo3d.yaml",
+          "sha256": "d65e2914da9fb9a0026ff453c1e60a878c33538fa580f508f10034068c8318ab"
+        },
+        "tunee": {
+          "archive_member": "data/providers/tunee.yaml",
+          "sha256": "fa31051cb3a597b6e79ef7a99fbb183349c86f3fd038cd596714feb87658dc92"
         },
         "typecast": {
           "archive_member": "data/providers/typecast.yaml",
@@ -1584,7 +1764,7 @@
         },
         "x-ai": {
           "archive_member": "data/providers/x-ai.yaml",
-          "sha256": "4cc8d2aea4f83bdb5a68dd0112d721beb293ff8861551b6273d4cba639a8111d"
+          "sha256": "d38caef2299604b17a34c409f9c1b46d1fd0ea753a08357d05b3ae6669a6080f"
         },
         "xiaomi-ai": {
           "archive_member": "data/providers/xiaomi-ai.yaml",
@@ -1592,7 +1772,7 @@
         },
         "you": {
           "archive_member": "data/providers/you.yaml",
-          "sha256": "66ab857fa6b99db4dcabf6db1d4bd1ec34eace49ee6c50e354c32ef54af4ea96"
+          "sha256": "c59fb76db0f5eb9ce0011a38cf7387762a7b2fbddf4a874fa30dca637e67196c"
         },
         "youdao": {
           "archive_member": "data/providers/youdao.yaml",
@@ -1621,6 +1801,7 @@
           "302-ai",
           "adobe-firefly",
           "aihubmix",
+          "aiva",
           "alibaba-ai",
           "alibaba-speech",
           "amazon-q",
@@ -1633,6 +1814,7 @@
           "baichuan-ai",
           "baidu-ai",
           "baidu-speech",
+          "beatoven",
           "black-forest-labs",
           "bolt",
           "bytedance-ai",
@@ -1679,11 +1861,15 @@
           "genspark",
           "google-ai",
           "google-flow",
+          "google-flow-music",
           "google-tts",
           "grammarly",
           "groq",
           "h2o-ai",
           "hailuo-ai",
+          "haimian",
+          "happyhorse",
+          "happyhorse-cn",
           "hermes-agent",
           "heygen",
           "higgsfield",
@@ -1708,10 +1894,13 @@
           "lmarena",
           "lmstudio",
           "longcat",
+          "loudly",
+          "loudme",
           "lovable",
           "lovart",
           "ltx-studio",
           "luma-ai",
+          "magnific",
           "manus",
           "meta-ai",
           "metaso",
@@ -1722,8 +1911,14 @@
           "modelscope",
           "moonshot-ai",
           "moyin",
+          "mureka",
+          "mureka-cn",
           "murf",
+          "musicbuddy",
+          "musicgpt",
+          "netease-tianyin",
           "noiz",
+          "novelai",
           "novita-ai",
           "nvidia-nim",
           "oiioii",
@@ -1741,6 +1936,7 @@
           "phind",
           "pika",
           "pixverse",
+          "plannotator",
           "poe",
           "ppio",
           "qoder",
@@ -1755,6 +1951,7 @@
           "sensenova",
           "siliconflow",
           "skyreels",
+          "soundraw",
           "sourcegraph",
           "speechify",
           "stability-ai",
@@ -1769,6 +1966,9 @@
           "tencent-speech",
           "together-ai",
           "topview",
+          "treblo",
+          "tripo3d",
+          "tunee",
           "typecast",
           "udio",
           "v0",
@@ -1801,6 +2001,8 @@
           "bytedance-ai-cn",
           "codebuddy",
           "deepseek",
+          "haimian",
+          "happyhorse-cn",
           "huawei-maas",
           "iflytek",
           "iflytek-voice",
@@ -1814,6 +2016,9 @@
           "modelscope",
           "moonshot-ai",
           "moyin",
+          "mureka-cn",
+          "musicbuddy",
+          "netease-tianyin",
           "peiyine",
           "peiyinshenqi",
           "ppio",
@@ -1837,12 +2042,14 @@
           "302-ai",
           "adobe-firefly",
           "aihubmix",
+          "aiva",
           "amazon-q",
           "anthropic",
           "anythingllm",
           "artificial-analysis",
           "augment-code",
           "azure-speech",
+          "beatoven",
           "black-forest-labs",
           "bolt",
           "bytedance-ai",
@@ -1886,11 +2093,13 @@
           "genspark",
           "google-ai",
           "google-flow",
+          "google-flow-music",
           "google-tts",
           "grammarly",
           "groq",
           "h2o-ai",
           "hailuo-ai",
+          "happyhorse",
           "hermes-agent",
           "heygen",
           "higgsfield",
@@ -1908,16 +2117,22 @@
           "leonardo-ai",
           "lmarena",
           "lmstudio",
+          "loudly",
+          "loudme",
           "lovable",
           "lovart",
           "ltx-studio",
           "luma-ai",
+          "magnific",
           "manus",
           "meta-ai",
           "midjourney",
           "mistral-ai",
+          "mureka",
           "murf",
+          "musicgpt",
           "noiz",
+          "novelai",
           "novita-ai",
           "nvidia-nim",
           "oiioii",
@@ -1933,6 +2148,7 @@
           "phind",
           "pika",
           "pixverse",
+          "plannotator",
           "poe",
           "qoder",
           "rask",
@@ -1942,6 +2158,7 @@
           "runway",
           "seaart",
           "skyreels",
+          "soundraw",
           "sourcegraph",
           "speechify",
           "stability-ai",
@@ -1951,6 +2168,9 @@
           "tapnow",
           "together-ai",
           "topview",
+          "treblo",
+          "tripo3d",
+          "tunee",
           "typecast",
           "udio",
           "v0",
@@ -2054,7 +2274,7 @@
     },
     "geosite-ai-all": {
       "status": "complete",
-      "rules": 720,
+      "rules": 763,
       "ruleset": "ruleset/geosite-ai-all.list",
       "script": "scripts/srs-regex-4755eea1712abbf7.js",
       "script_name": "srs-regex-4755eea1712abbf7",
@@ -2066,12 +2286,13 @@
         {
           "id": "vpsdance-ai",
           "category": "ai-all",
-          "entries": 720,
-          "added_entries": 720,
+          "entries": 763,
+          "added_entries": 763,
           "members": [
             "302-ai",
             "adobe-firefly",
             "aihubmix",
+            "aiva",
             "alibaba-ai",
             "alibaba-speech",
             "amazon-q",
@@ -2084,6 +2305,7 @@
             "baichuan-ai",
             "baidu-ai",
             "baidu-speech",
+            "beatoven",
             "black-forest-labs",
             "bolt",
             "bytedance-ai",
@@ -2130,11 +2352,15 @@
             "genspark",
             "google-ai",
             "google-flow",
+            "google-flow-music",
             "google-tts",
             "grammarly",
             "groq",
             "h2o-ai",
             "hailuo-ai",
+            "haimian",
+            "happyhorse",
+            "happyhorse-cn",
             "hermes-agent",
             "heygen",
             "higgsfield",
@@ -2159,10 +2385,13 @@
             "lmarena",
             "lmstudio",
             "longcat",
+            "loudly",
+            "loudme",
             "lovable",
             "lovart",
             "ltx-studio",
             "luma-ai",
+            "magnific",
             "manus",
             "meta-ai",
             "metaso",
@@ -2173,8 +2402,14 @@
             "modelscope",
             "moonshot-ai",
             "moyin",
+            "mureka",
+            "mureka-cn",
             "murf",
+            "musicbuddy",
+            "musicgpt",
+            "netease-tianyin",
             "noiz",
+            "novelai",
             "novita-ai",
             "nvidia-nim",
             "oiioii",
@@ -2192,6 +2427,7 @@
             "phind",
             "pika",
             "pixverse",
+            "plannotator",
             "poe",
             "ppio",
             "qoder",
@@ -2206,6 +2442,7 @@
             "sensenova",
             "siliconflow",
             "skyreels",
+            "soundraw",
             "sourcegraph",
             "speechify",
             "stability-ai",
@@ -2220,6 +2457,9 @@
             "tencent-speech",
             "together-ai",
             "topview",
+            "treblo",
+            "tripo3d",
+            "tunee",
             "typecast",
             "udio",
             "v0",
@@ -2324,15 +2564,15 @@
     },
     "geosite-ai-cn": {
       "status": "complete",
-      "rules": 243,
+      "rules": 260,
       "ruleset": "ruleset/geosite-ai-cn.list",
       "domainset": "domainset/geosite-ai-cn.txt",
       "contributions": [
         {
           "id": "vpsdance-ai",
           "category": "ai-cn",
-          "entries": 243,
-          "added_entries": 243,
+          "entries": 260,
+          "added_entries": 260,
           "members": [
             "alibaba-ai",
             "alibaba-speech",
@@ -2343,6 +2583,8 @@
             "bytedance-ai-cn",
             "codebuddy",
             "deepseek",
+            "haimian",
+            "happyhorse-cn",
             "huawei-maas",
             "iflytek",
             "iflytek-voice",
@@ -2356,6 +2598,9 @@
             "modelscope",
             "moonshot-ai",
             "moyin",
+            "mureka-cn",
+            "musicbuddy",
+            "netease-tianyin",
             "peiyine",
             "peiyinshenqi",
             "ppio",
@@ -2417,6 +2662,22 @@
       "source_mode": "first",
       "source_selection": "default"
     },
+    "geosite-ai-gemini": {
+      "status": "complete",
+      "rules": 58,
+      "ruleset": "ruleset/geosite-ai-gemini.list",
+      "domainset": "domainset/geosite-ai-gemini.txt",
+      "contributions": [
+        {
+          "id": "metacubex",
+          "category": "google-gemini",
+          "entries": 58,
+          "added_entries": 58
+        }
+      ],
+      "source_mode": "first",
+      "source_selection": "default"
+    },
     "geosite-ai-google": {
       "status": "complete",
       "rules": 62,
@@ -2430,6 +2691,22 @@
           "members": [
             "google-ai"
           ]
+        }
+      ],
+      "source_mode": "first",
+      "source_selection": "default"
+    },
+    "geosite-ai-grok": {
+      "status": "complete",
+      "rules": 5,
+      "ruleset": "ruleset/geosite-ai-grok.list",
+      "domainset": "domainset/geosite-ai-grok.txt",
+      "contributions": [
+        {
+          "id": "metacubex",
+          "category": "xai",
+          "entries": 5,
+          "added_entries": 5
         }
       ],
       "source_mode": "first",
@@ -3046,7 +3323,7 @@
     "surge": {
       "mode": "native",
       "source_mode": "first",
-      "complete": 44,
+      "complete": 46,
       "unsupported": 0,
       "with_skipped": 0,
       "categories": {
@@ -3071,7 +3348,7 @@
         },
         "geosite-ai-all": {
           "status": "complete",
-          "rules": 720,
+          "rules": 763,
           "ruleset": "ruleset/geosite-ai-all.list",
           "script": "scripts/srs-regex-4755eea1712abbf7.js",
           "script_name": "srs-regex-4755eea1712abbf7",
@@ -3083,12 +3360,13 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-all",
-              "entries": 720,
-              "added_entries": 720,
+              "entries": 763,
+              "added_entries": 763,
               "members": [
                 "302-ai",
                 "adobe-firefly",
                 "aihubmix",
+                "aiva",
                 "alibaba-ai",
                 "alibaba-speech",
                 "amazon-q",
@@ -3101,6 +3379,7 @@
                 "baichuan-ai",
                 "baidu-ai",
                 "baidu-speech",
+                "beatoven",
                 "black-forest-labs",
                 "bolt",
                 "bytedance-ai",
@@ -3147,11 +3426,15 @@
                 "genspark",
                 "google-ai",
                 "google-flow",
+                "google-flow-music",
                 "google-tts",
                 "grammarly",
                 "groq",
                 "h2o-ai",
                 "hailuo-ai",
+                "haimian",
+                "happyhorse",
+                "happyhorse-cn",
                 "hermes-agent",
                 "heygen",
                 "higgsfield",
@@ -3176,10 +3459,13 @@
                 "lmarena",
                 "lmstudio",
                 "longcat",
+                "loudly",
+                "loudme",
                 "lovable",
                 "lovart",
                 "ltx-studio",
                 "luma-ai",
+                "magnific",
                 "manus",
                 "meta-ai",
                 "metaso",
@@ -3190,8 +3476,14 @@
                 "modelscope",
                 "moonshot-ai",
                 "moyin",
+                "mureka",
+                "mureka-cn",
                 "murf",
+                "musicbuddy",
+                "musicgpt",
+                "netease-tianyin",
                 "noiz",
+                "novelai",
                 "novita-ai",
                 "nvidia-nim",
                 "oiioii",
@@ -3209,6 +3501,7 @@
                 "phind",
                 "pika",
                 "pixverse",
+                "plannotator",
                 "poe",
                 "ppio",
                 "qoder",
@@ -3223,6 +3516,7 @@
                 "sensenova",
                 "siliconflow",
                 "skyreels",
+                "soundraw",
                 "sourcegraph",
                 "speechify",
                 "stability-ai",
@@ -3237,6 +3531,9 @@
                 "tencent-speech",
                 "together-ai",
                 "topview",
+                "treblo",
+                "tripo3d",
+                "tunee",
                 "typecast",
                 "udio",
                 "v0",
@@ -3341,15 +3638,15 @@
         },
         "geosite-ai-cn": {
           "status": "complete",
-          "rules": 243,
+          "rules": 260,
           "ruleset": "ruleset/geosite-ai-cn.list",
           "domainset": "domainset/geosite-ai-cn.txt",
           "contributions": [
             {
               "id": "vpsdance-ai",
               "category": "ai-cn",
-              "entries": 243,
-              "added_entries": 243,
+              "entries": 260,
+              "added_entries": 260,
               "members": [
                 "alibaba-ai",
                 "alibaba-speech",
@@ -3360,6 +3657,8 @@
                 "bytedance-ai-cn",
                 "codebuddy",
                 "deepseek",
+                "haimian",
+                "happyhorse-cn",
                 "huawei-maas",
                 "iflytek",
                 "iflytek-voice",
@@ -3373,6 +3672,9 @@
                 "modelscope",
                 "moonshot-ai",
                 "moyin",
+                "mureka-cn",
+                "musicbuddy",
+                "netease-tianyin",
                 "peiyine",
                 "peiyinshenqi",
                 "ppio",
@@ -3434,6 +3736,22 @@
           "source_mode": "first",
           "source_selection": "default"
         },
+        "geosite-ai-gemini": {
+          "status": "complete",
+          "rules": 58,
+          "ruleset": "ruleset/geosite-ai-gemini.list",
+          "domainset": "domainset/geosite-ai-gemini.txt",
+          "contributions": [
+            {
+              "id": "metacubex",
+              "category": "google-gemini",
+              "entries": 58,
+              "added_entries": 58
+            }
+          ],
+          "source_mode": "first",
+          "source_selection": "default"
+        },
         "geosite-ai-google": {
           "status": "complete",
           "rules": 62,
@@ -3447,6 +3765,22 @@
               "members": [
                 "google-ai"
               ]
+            }
+          ],
+          "source_mode": "first",
+          "source_selection": "default"
+        },
+        "geosite-ai-grok": {
+          "status": "complete",
+          "rules": 5,
+          "ruleset": "ruleset/geosite-ai-grok.list",
+          "domainset": "domainset/geosite-ai-grok.txt",
+          "contributions": [
+            {
+              "id": "metacubex",
+              "category": "xai",
+              "entries": 5,
+              "added_entries": 5
             }
           ],
           "source_mode": "first",
@@ -4063,7 +4397,7 @@
     "anywhere": {
       "mode": "domain-suffix",
       "source_mode": "merge",
-      "complete": 44,
+      "complete": 46,
       "unsupported": 0,
       "with_skipped": 13,
       "categories": {
@@ -4129,7 +4463,7 @@
         },
         "geosite-ai-all": {
           "status": "complete",
-          "rules": 688,
+          "rules": 724,
           "files": [
             "anywhere/geosite-ai-all.arrs"
           ],
@@ -4139,7 +4473,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 755,
+          "source_rules": 792,
           "skipped_rules": 26,
           "skipped": {
             "counts": {
@@ -4199,7 +4533,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 41,
+          "redundant_rules_removed": 42,
           "transformations": {
             "exact_domain_to_suffix": [
               "agent.xfyun.cn",
@@ -4332,11 +4666,13 @@
               "maas-token-api-lac.xf-yun.com",
               "maas-token-api.cn-huabei-1.xf-yun.com",
               "maas.xfyun.cn",
+              "nie.res.netease.com",
               "nls-gateway-cn-beijing.aliyuncs.com",
               "nls-gateway-cn-shanghai.aliyuncs.com",
               "nls-gateway-cn-shenzhen.aliyuncs.com",
               "nls-meta.cn-shanghai.aliyuncs.com",
               "northamerica-northeast1-texttospeech.googleapis.com",
+              "nos.netease.com",
               "notebooklm-pa.googleapis.com",
               "notebooklm.googleapis.com",
               "odc.officeapps.live.com",
@@ -4397,6 +4733,7 @@
               "tempfile.redpandaai.co",
               "texttospeech.googleapis.com",
               "texttospeech.mtls.googleapis.com",
+              "tianyin.nos-jd.163yun.com",
               "token-plan.maas.qianwenaiapi.com",
               "token-plan.maas.qwencloudapi.com",
               "tokenhub-intl.tencentmaas.com",
@@ -4432,6 +4769,7 @@
               "v16-cc.capcut.com",
               "v3-artist.vlabvod.com",
               "v6-artist.vlabvod.com",
+              "vodkgeyttp9c.vod.126.net",
               "voice.cn-beijing.volces.com",
               "vrs.ap-bangkok.tencentcloudapi.com",
               "vrs.ap-beijing.tencentcloudapi.com",
@@ -4486,12 +4824,13 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-all",
-              "entries": 720,
-              "added_entries": 504,
+              "entries": 763,
+              "added_entries": 541,
               "members": [
                 "302-ai",
                 "adobe-firefly",
                 "aihubmix",
+                "aiva",
                 "alibaba-ai",
                 "alibaba-speech",
                 "amazon-q",
@@ -4504,6 +4843,7 @@
                 "baichuan-ai",
                 "baidu-ai",
                 "baidu-speech",
+                "beatoven",
                 "black-forest-labs",
                 "bolt",
                 "bytedance-ai",
@@ -4550,11 +4890,15 @@
                 "genspark",
                 "google-ai",
                 "google-flow",
+                "google-flow-music",
                 "google-tts",
                 "grammarly",
                 "groq",
                 "h2o-ai",
                 "hailuo-ai",
+                "haimian",
+                "happyhorse",
+                "happyhorse-cn",
                 "hermes-agent",
                 "heygen",
                 "higgsfield",
@@ -4579,10 +4923,13 @@
                 "lmarena",
                 "lmstudio",
                 "longcat",
+                "loudly",
+                "loudme",
                 "lovable",
                 "lovart",
                 "ltx-studio",
                 "luma-ai",
+                "magnific",
                 "manus",
                 "meta-ai",
                 "metaso",
@@ -4593,8 +4940,14 @@
                 "modelscope",
                 "moonshot-ai",
                 "moyin",
+                "mureka",
+                "mureka-cn",
                 "murf",
+                "musicbuddy",
+                "musicgpt",
+                "netease-tianyin",
                 "noiz",
+                "novelai",
                 "novita-ai",
                 "nvidia-nim",
                 "oiioii",
@@ -4612,6 +4965,7 @@
                 "phind",
                 "pika",
                 "pixverse",
+                "plannotator",
                 "poe",
                 "ppio",
                 "qoder",
@@ -4626,6 +4980,7 @@
                 "sensenova",
                 "siliconflow",
                 "skyreels",
+                "soundraw",
                 "sourcegraph",
                 "speechify",
                 "stability-ai",
@@ -4640,6 +4995,9 @@
                 "tencent-speech",
                 "together-ai",
                 "topview",
+                "treblo",
+                "tripo3d",
+                "tunee",
                 "typecast",
                 "udio",
                 "v0",
@@ -4876,7 +5234,7 @@
         },
         "geosite-ai-cn": {
           "status": "complete",
-          "rules": 236,
+          "rules": 253,
           "files": [
             "anywhere/geosite-ai-cn.arrs"
           ],
@@ -4886,7 +5244,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 243,
+          "source_rules": 260,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -4948,10 +5306,12 @@
               "maas-token-api-lac.xf-yun.com",
               "maas-token-api.cn-huabei-1.xf-yun.com",
               "maas.xfyun.cn",
+              "nie.res.netease.com",
               "nls-gateway-cn-beijing.aliyuncs.com",
               "nls-gateway-cn-shanghai.aliyuncs.com",
               "nls-gateway-cn-shenzhen.aliyuncs.com",
               "nls-meta.cn-shanghai.aliyuncs.com",
+              "nos.netease.com",
               "openapi.youdao.com",
               "openspeech.bytedance.com",
               "openstorage.xfyousheng.com",
@@ -4980,6 +5340,7 @@
               "sso.xfyun.cn",
               "static-openstorage.xfyousheng.com",
               "tc-nj-backend-ms-pub-cdn.mobvoi.com",
+              "tianyin.nos-jd.163yun.com",
               "token-plan.maas.qianwenaiapi.com",
               "token-plan.maas.qwencloudapi.com",
               "tokenhub-intl.tencentmaas.com",
@@ -5011,6 +5372,7 @@
               "txcdn.peiyinapp.com",
               "v3-artist.vlabvod.com",
               "v6-artist.vlabvod.com",
+              "vodkgeyttp9c.vod.126.net",
               "voice.cn-beijing.volces.com",
               "vrs.ap-bangkok.tencentcloudapi.com",
               "vrs.ap-beijing.tencentcloudapi.com",
@@ -5044,8 +5406,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-cn",
-              "entries": 243,
-              "added_entries": 243,
+              "entries": 260,
+              "added_entries": 260,
               "members": [
                 "alibaba-ai",
                 "alibaba-speech",
@@ -5056,6 +5418,8 @@
                 "bytedance-ai-cn",
                 "codebuddy",
                 "deepseek",
+                "haimian",
+                "happyhorse-cn",
                 "huawei-maas",
                 "iflytek",
                 "iflytek-voice",
@@ -5069,6 +5433,9 @@
                 "modelscope",
                 "moonshot-ai",
                 "moyin",
+                "mureka-cn",
+                "musicbuddy",
+                "netease-tianyin",
                 "peiyine",
                 "peiyinshenqi",
                 "ppio",
@@ -5183,6 +5550,64 @@
           "source_mode": "merge",
           "source_selection": "default"
         },
+        "geosite-ai-gemini": {
+          "status": "complete",
+          "rules": 58,
+          "files": [
+            "anywhere/geosite-ai-gemini.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Gemini",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 58,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "ai.google.dev",
+              "aicode.clients.google.com",
+              "aicode.clients6.google.com",
+              "alkalicore-pa.clients.google.com",
+              "alkalicore-pa.clients6.google.com",
+              "alkalimakersuite-pa.clients.google.com",
+              "alkalimakersuite-pa.clients6.google.com",
+              "antigravity-pa.googleapis.com",
+              "antigravity.googleapis.com",
+              "antigravity.static.usercontent.goog",
+              "appsgenaiserver-pa.clients.google.com",
+              "appsgenaiserver-pa.clients6.google.com",
+              "appsgenaiserver-pa.googleapis.com",
+              "cloudaicompanion.googleapis.com",
+              "cloudcode-pa.googleapis.com",
+              "daily-cloudcode-pa.googleapis.com",
+              "geminiweb-pa.clients.google.com",
+              "geminiweb-pa.clients6.google.com",
+              "notebooklm-pa.googleapis.com",
+              "notebooklm.googleapis.com",
+              "webchannel-alkalimakersuite-pa.clients.google.com",
+              "webchannel-alkalimakersuite-pa.clients6.google.com"
+            ]
+          },
+          "contributions": [
+            {
+              "id": "metacubex",
+              "category": "google-gemini",
+              "entries": 58,
+              "added_entries": 58
+            }
+          ],
+          "source_mode": "merge",
+          "source_selection": "default"
+        },
         "geosite-ai-google": {
           "status": "complete",
           "rules": 59,
@@ -5253,6 +5678,41 @@
               "members": [
                 "google-ai"
               ]
+            }
+          ],
+          "source_mode": "merge",
+          "source_selection": "default"
+        },
+        "geosite-ai-grok": {
+          "status": "complete",
+          "rules": 5,
+          "files": [
+            "anywhere/geosite-ai-grok.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Grok",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 5,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 0,
+          "transformations": {
+            "exact_domain_to_suffix": []
+          },
+          "contributions": [
+            {
+              "id": "metacubex",
+              "category": "xai",
+              "entries": 5,
+              "added_entries": 5
             }
           ],
           "source_mode": "merge",
@@ -7436,7 +7896,7 @@
         },
         "geosite-ai-!cn": {
           "status": "complete",
-          "rules": 461,
+          "rules": 480,
           "files": [
             "anywhere/geosite-ai-!cn.arrs"
           ],
@@ -7446,7 +7906,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 520,
+          "source_rules": 540,
           "skipped_rules": 26,
           "skipped": {
             "counts": {
@@ -7506,7 +7966,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 33,
+          "redundant_rules_removed": 34,
           "transformations": {
             "exact_domain_to_suffix": [
               "ai-gateway.vercel.sh",
@@ -7646,18 +8106,20 @@
             {
               "id": "vpsdance-ai",
               "category": "category-ai-!cn",
-              "entries": 477,
-              "added_entries": 269,
+              "entries": 503,
+              "added_entries": 289,
               "members": [
                 "302-ai",
                 "adobe-firefly",
                 "aihubmix",
+                "aiva",
                 "amazon-q",
                 "anthropic",
                 "anythingllm",
                 "artificial-analysis",
                 "augment-code",
                 "azure-speech",
+                "beatoven",
                 "black-forest-labs",
                 "bolt",
                 "bytedance-ai",
@@ -7701,11 +8163,13 @@
                 "genspark",
                 "google-ai",
                 "google-flow",
+                "google-flow-music",
                 "google-tts",
                 "grammarly",
                 "groq",
                 "h2o-ai",
                 "hailuo-ai",
+                "happyhorse",
                 "hermes-agent",
                 "heygen",
                 "higgsfield",
@@ -7723,16 +8187,22 @@
                 "leonardo-ai",
                 "lmarena",
                 "lmstudio",
+                "loudly",
+                "loudme",
                 "lovable",
                 "lovart",
                 "ltx-studio",
                 "luma-ai",
+                "magnific",
                 "manus",
                 "meta-ai",
                 "midjourney",
                 "mistral-ai",
+                "mureka",
                 "murf",
+                "musicgpt",
                 "noiz",
+                "novelai",
                 "novita-ai",
                 "nvidia-nim",
                 "oiioii",
@@ -7748,6 +8218,7 @@
                 "phind",
                 "pika",
                 "pixverse",
+                "plannotator",
                 "poe",
                 "qoder",
                 "rask",
@@ -7757,6 +8228,7 @@
                 "runway",
                 "seaart",
                 "skyreels",
+                "soundraw",
                 "sourcegraph",
                 "speechify",
                 "stability-ai",
@@ -7766,6 +8238,9 @@
                 "tapnow",
                 "together-ai",
                 "topview",
+                "treblo",
+                "tripo3d",
+                "tunee",
                 "typecast",
                 "udio",
                 "v0",

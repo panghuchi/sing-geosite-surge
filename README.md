@@ -1,10 +1,10 @@
 # Conversion report
 
-Source fingerprint: c6010f3ebb5a9310a9665fe405ee96445ba10eb01c74c96b97cca1f0bd6fb412
+Source fingerprint: 7a634b2ae002b5bdafb508a84b6e50b604038eb61292008484d76ff7f3e94f67
 
 ## surge
 
-Generated: 44; with skipped conditions: 0; incompatible (not published): 0.
+Generated: 46; with skipped conditions: 0; incompatible (not published): 0.
 
 Source mode: first (first available source only).
 
@@ -21,7 +21,9 @@ SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Su
 | geosite-ai-cn | [ruleset/geosite-ai-cn.list](ruleset/geosite-ai-cn.list), [domainset/geosite-ai-cn.txt](domainset/geosite-ai-cn.txt) | complete | vpsdance-ai (override) |
 | geosite-ai-cursor | [ruleset/geosite-ai-cursor.list](ruleset/geosite-ai-cursor.list) | complete | vpsdance-ai (default) |
 | geosite-ai-deepseek | [ruleset/geosite-ai-deepseek.list](ruleset/geosite-ai-deepseek.list), [domainset/geosite-ai-deepseek.txt](domainset/geosite-ai-deepseek.txt) | complete | vpsdance-ai (default) |
+| geosite-ai-gemini | [ruleset/geosite-ai-gemini.list](ruleset/geosite-ai-gemini.list), [domainset/geosite-ai-gemini.txt](domainset/geosite-ai-gemini.txt) | complete | metacubex (default) |
 | geosite-ai-google | [ruleset/geosite-ai-google.list](ruleset/geosite-ai-google.list) | complete | vpsdance-ai (default) |
+| geosite-ai-grok | [ruleset/geosite-ai-grok.list](ruleset/geosite-ai-grok.list), [domainset/geosite-ai-grok.txt](domainset/geosite-ai-grok.txt) | complete | metacubex (default) |
 | geosite-ai-meta | [ruleset/geosite-ai-meta.list](ruleset/geosite-ai-meta.list), [domainset/geosite-ai-meta.txt](domainset/geosite-ai-meta.txt) | complete | vpsdance-ai (default) |
 | geosite-ai-microsoft | [ruleset/geosite-ai-microsoft.list](ruleset/geosite-ai-microsoft.list), [domainset/geosite-ai-microsoft.txt](domainset/geosite-ai-microsoft.txt) | complete | vpsdance-ai (default) |
 | geosite-ai-midjourney | [ruleset/geosite-ai-midjourney.list](ruleset/geosite-ai-midjourney.list), [domainset/geosite-ai-midjourney.txt](domainset/geosite-ai-midjourney.txt) | complete | vpsdance-ai (default) |
@@ -59,7 +61,7 @@ SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Su
 
 ## anywhere
 
-Generated: 44; with skipped conditions: 13; incompatible (not published): 0.
+Generated: 46; with skipped conditions: 13; incompatible (not published): 0.
 
 Source mode: merge (union of configured sources).
 
@@ -76,7 +78,9 @@ Exact domains are mapped to suffixes (including subdomains). Unsupported conditi
 | geosite-ai-cn | [anywhere/geosite-ai-cn.arrs](anywhere/geosite-ai-cn.arrs) | complete | vpsdance-ai (default) |
 | geosite-ai-cursor | [anywhere/geosite-ai-cursor.arrs](anywhere/geosite-ai-cursor.arrs) | partial coverage (skipped 3) | vpsdance-ai (default) |
 | geosite-ai-deepseek | [anywhere/geosite-ai-deepseek.arrs](anywhere/geosite-ai-deepseek.arrs) | complete | vpsdance-ai (default) |
+| geosite-ai-gemini | [anywhere/geosite-ai-gemini.arrs](anywhere/geosite-ai-gemini.arrs) | complete | metacubex (default) |
 | geosite-ai-google | [anywhere/geosite-ai-google.arrs](anywhere/geosite-ai-google.arrs) | partial coverage (skipped 3) | vpsdance-ai (default) |
+| geosite-ai-grok | [anywhere/geosite-ai-grok.arrs](anywhere/geosite-ai-grok.arrs) | complete | metacubex (default) |
 | geosite-ai-meta | [anywhere/geosite-ai-meta.arrs](anywhere/geosite-ai-meta.arrs) | complete | vpsdance-ai (default) |
 | geosite-ai-microsoft | [anywhere/geosite-ai-microsoft.arrs](anywhere/geosite-ai-microsoft.arrs) | complete | vpsdance-ai (default) |
 | geosite-ai-midjourney | [anywhere/geosite-ai-midjourney.arrs](anywhere/geosite-ai-midjourney.arrs) | complete | vpsdance-ai (default) |
@@ -142,7 +146,7 @@ token-plan.maas.qwencloudapi.com
 
 ### geosite-ai-all — domain expansion
 
-260 exact domains mapped to suffixes:
+264 exact domains mapped to suffixes:
 
 ```text
 agent.xfyun.cn
@@ -275,11 +279,13 @@ maas-coding-api.cn-huabei-1.xf-yun.com
 maas-token-api-lac.xf-yun.com
 maas-token-api.cn-huabei-1.xf-yun.com
 maas.xfyun.cn
+nie.res.netease.com
 nls-gateway-cn-beijing.aliyuncs.com
 nls-gateway-cn-shanghai.aliyuncs.com
 nls-gateway-cn-shenzhen.aliyuncs.com
 nls-meta.cn-shanghai.aliyuncs.com
 northamerica-northeast1-texttospeech.googleapis.com
+nos.netease.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
 odc.officeapps.live.com
@@ -340,6 +346,7 @@ tempfile.aiquickdraw.com
 tempfile.redpandaai.co
 texttospeech.googleapis.com
 texttospeech.mtls.googleapis.com
+tianyin.nos-jd.163yun.com
 token-plan.maas.qianwenaiapi.com
 token-plan.maas.qwencloudapi.com
 tokenhub-intl.tencentmaas.com
@@ -375,6 +382,7 @@ us-texttospeech.googleapis.com
 v16-cc.capcut.com
 v3-artist.vlabvod.com
 v6-artist.vlabvod.com
+vodkgeyttp9c.vod.126.net
 voice.cn-beijing.volces.com
 vrs.ap-bangkok.tencentcloudapi.com
 vrs.ap-beijing.tencentcloudapi.com
@@ -514,7 +522,7 @@ yiyan.baidu.com
 
 ### geosite-ai-cn — domain expansion
 
-141 exact domains mapped to suffixes:
+145 exact domains mapped to suffixes:
 
 ```text
 agent.xfyun.cn
@@ -568,10 +576,12 @@ maas-coding-api.cn-huabei-1.xf-yun.com
 maas-token-api-lac.xf-yun.com
 maas-token-api.cn-huabei-1.xf-yun.com
 maas.xfyun.cn
+nie.res.netease.com
 nls-gateway-cn-beijing.aliyuncs.com
 nls-gateway-cn-shanghai.aliyuncs.com
 nls-gateway-cn-shenzhen.aliyuncs.com
 nls-meta.cn-shanghai.aliyuncs.com
+nos.netease.com
 openapi.youdao.com
 openspeech.bytedance.com
 openstorage.xfyousheng.com
@@ -600,6 +610,7 @@ speech.azure.cn
 sso.xfyun.cn
 static-openstorage.xfyousheng.com
 tc-nj-backend-ms-pub-cdn.mobvoi.com
+tianyin.nos-jd.163yun.com
 token-plan.maas.qianwenaiapi.com
 token-plan.maas.qwencloudapi.com
 tokenhub-intl.tencentmaas.com
@@ -631,6 +642,7 @@ tts.tencentcloudapi.com
 txcdn.peiyinapp.com
 v3-artist.vlabvod.com
 v6-artist.vlabvod.com
+vodkgeyttp9c.vod.126.net
 voice.cn-beijing.volces.com
 vrs.ap-bangkok.tencentcloudapi.com
 vrs.ap-beijing.tencentcloudapi.com
@@ -670,6 +682,35 @@ Partial coverage: 3 unsupported conditions omitted.
 Cursor
 Cursor.exe
 cursor
+```
+
+### geosite-ai-gemini — domain expansion
+
+22 exact domains mapped to suffixes:
+
+```text
+ai.google.dev
+aicode.clients.google.com
+aicode.clients6.google.com
+alkalicore-pa.clients.google.com
+alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
+alkalimakersuite-pa.clients6.google.com
+antigravity-pa.googleapis.com
+antigravity.googleapis.com
+antigravity.static.usercontent.goog
+appsgenaiserver-pa.clients.google.com
+appsgenaiserver-pa.clients6.google.com
+appsgenaiserver-pa.googleapis.com
+cloudaicompanion.googleapis.com
+cloudcode-pa.googleapis.com
+daily-cloudcode-pa.googleapis.com
+geminiweb-pa.clients.google.com
+geminiweb-pa.clients6.google.com
+notebooklm-pa.googleapis.com
+notebooklm.googleapis.com
+webchannel-alkalimakersuite-pa.clients.google.com
+webchannel-alkalimakersuite-pa.clients6.google.com
 ```
 
 ### geosite-ai-google — domain expansion
@@ -1857,15 +1898,17 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
 | geosite-ai-alibaba | vpsdance-ai | 37 | 37 |
-| geosite-ai-all | vpsdance-ai | 720 | 720 |
+| geosite-ai-all | vpsdance-ai | 763 | 763 |
 | geosite-ai-amazon | vpsdance-ai | 16 | 16 |
 | geosite-ai-anthropic | metacubex | 21 | 21 |
 | geosite-ai-baidu | vpsdance-ai | 4 | 4 |
 | geosite-ai-bytedance | vpsdance-ai | 36 | 36 |
-| geosite-ai-cn | vpsdance-ai | 243 | 243 |
+| geosite-ai-cn | vpsdance-ai | 260 | 260 |
 | geosite-ai-cursor | vpsdance-ai | 8 | 8 |
 | geosite-ai-deepseek | vpsdance-ai | 2 | 2 |
+| geosite-ai-gemini | metacubex | 58 | 58 |
 | geosite-ai-google | vpsdance-ai | 62 | 62 |
+| geosite-ai-grok | metacubex | 5 | 5 |
 | geosite-ai-meta | vpsdance-ai | 13 | 13 |
 | geosite-ai-microsoft | vpsdance-ai | 29 | 29 |
 | geosite-ai-midjourney | vpsdance-ai | 1 | 1 |
