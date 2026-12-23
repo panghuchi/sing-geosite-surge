@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: 5064da7dac5c879a3a61296e3dcdf160a8c6d2fca24ff15ce6d2cfc9ffb1b19a
+Source fingerprint: e894729ad49459070588dad47a9c3e28182e0a8cf348c5ebe14ec2ccc6d2017b
 
 ## surge
 
@@ -138,13 +138,14 @@ token-plan.maas.qwencloudapi.com
 
 ### geosite-ai-all — domain expansion
 
-264 exact domains mapped to suffixes:
+279 exact domains mapped to suffixes:
 
 ```text
 agent.xfyun.cn
 ai-gateway.vercel.sh
 ai.developer.meta.com
 ai.youdao.com
+ai.zhaomi.cn
 aicloud-fe.ydstatic.com
 aicode.clients.google.com
 aicode.clients6.google.com
@@ -199,6 +200,9 @@ cdn.wanx.aliyuncs.com
 cdn.wanxai.com
 cdn.workos.com
 challenges.cloudflare.com
+chatterfly.gtimg.com
+chatterfly.tencent.com
+clawhub.com
 client-api.arkoselabs.com
 client-telemetry.us-east-1.amazonaws.com
 cloudaicompanion.googleapis.com
@@ -237,6 +241,7 @@ dashscope.aliyuncs.com
 default.exp-tas.com
 developer.meta.com
 dnznrvs05pmza.cloudfront.net
+dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com
 edgeservices.bing.com
 edit-api-sg.capcut.com
 ernie.baidu.com
@@ -271,6 +276,8 @@ maas-coding-api.cn-huabei-1.xf-yun.com
 maas-token-api-lac.xf-yun.com
 maas-token-api.cn-huabei-1.xf-yun.com
 maas.xfyun.cn
+mcpworld.bdstatic.com
+mirror-cn.clawhub.com
 nie.res.netease.com
 nls-gateway-cn-beijing.aliyuncs.com
 nls-gateway-cn-shanghai.aliyuncs.com
@@ -313,14 +320,21 @@ production-copilot-host.webpubsub.azure.com
 q-developer-integration.us-east-1.api.aws
 qanything.ai
 qanything.youdao.com
+qcdn.zhaomi.cn
 qianfan.baidubce.com
+qncdn-file.zhaomi.cn
 qodercn-jb.oss-cn-hangzhou.aliyuncs.com
 runway-static-assets.s3.amazonaws.com
 seko-resource.sensetime.com
+senseavatar.sensetime.com
 servd-anthropic-website.b-cdn.net
 setup.workos.com
 sf16-web-login-neutral.capcutstatic.com
 sf16-web-tos-buz.capcutstatic.com
+shunjingai.oss-cn-chengdu.aliyuncs.com
+skillhub-1388575217.cos.accelerate.myqcloud.com
+skillhub-1388575217.cos.ap-guangzhou.myqcloud.com
+skillhub.tencent.com
 spark-api-open.xf-yun.com
 spark-api.xf-yun.com
 spark-openapi-n.cn-huabei-1.xf-yun.com
@@ -402,6 +416,7 @@ webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 wenxin.baidu.com
 workos.imgix.net
+www.clawhub.com
 xingchen-api.xf-yun.com
 xinghuo.xfyun.cn
 yiyan.baidu.com
@@ -514,11 +529,12 @@ yiyan.baidu.com
 
 ### geosite-ai-cn — domain expansion
 
-145 exact domains mapped to suffixes:
+158 exact domains mapped to suffixes:
 
 ```text
 agent.xfyun.cn
 ai.youdao.com
+ai.zhaomi.cn
 aicloud-fe.ydstatic.com
 aip.baidubce.com
 api-dx.xf-yun.com
@@ -536,6 +552,8 @@ biz.peiyinapp.com
 cbm01.cn-huabei-1.xf-yun.com
 cdn.hailuo.ai
 cdn.wanx.aliyuncs.com
+chatterfly.gtimg.com
+chatterfly.tencent.com
 cn-hongkong.dashscope.aliyuncs.com
 cn-huabei-1.xf-yun.com
 console.xfyun.cn
@@ -555,6 +573,7 @@ dashscope-result-wlcb.oss-cn-wulanchabu.aliyuncs.com
 dashscope-result-zjk.oss-cn-zhangjiakou.aliyuncs.com
 dashscope-us.aliyuncs.com
 dashscope.aliyuncs.com
+dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com
 ernie.baidu.com
 filecdn.minimax.chat
 frontier.jianying.com
@@ -568,6 +587,8 @@ maas-coding-api.cn-huabei-1.xf-yun.com
 maas-token-api-lac.xf-yun.com
 maas-token-api.cn-huabei-1.xf-yun.com
 maas.xfyun.cn
+mcpworld.bdstatic.com
+mirror-cn.clawhub.com
 nie.res.netease.com
 nls-gateway-cn-beijing.aliyuncs.com
 nls-gateway-cn-shanghai.aliyuncs.com
@@ -592,9 +613,16 @@ peiyin.xunfei.cn
 peiyinshenqi-1254161078.file.myqcloud.com
 qanything.ai
 qanything.youdao.com
+qcdn.zhaomi.cn
 qianfan.baidubce.com
+qncdn-file.zhaomi.cn
 qodercn-jb.oss-cn-hangzhou.aliyuncs.com
 seko-resource.sensetime.com
+senseavatar.sensetime.com
+shunjingai.oss-cn-chengdu.aliyuncs.com
+skillhub-1388575217.cos.accelerate.myqcloud.com
+skillhub-1388575217.cos.ap-guangzhou.myqcloud.com
+skillhub.tencent.com
 spark-api-open.xf-yun.com
 spark-api.xf-yun.com
 spark-openapi-n.cn-huabei-1.xf-yun.com
@@ -1714,7 +1742,7 @@ yt3.googleusercontent.com
 
 ### geosite-ai-!cn — domain expansion
 
-119 exact domains mapped to suffixes:
+121 exact domains mapped to suffixes:
 
 ```text
 ai-gateway.vercel.sh
@@ -1756,6 +1784,7 @@ cdn.usefathom.com
 cdn.wanxai.com
 cdn.workos.com
 challenges.cloudflare.com
+clawhub.com
 client-api.arkoselabs.com
 client-telemetry.us-east-1.amazonaws.com
 cloudaicompanion.googleapis.com
@@ -1836,6 +1865,7 @@ v16-cc.capcut.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 workos.imgix.net
+www.clawhub.com
 ```
 
 ### geosite-ai-!cn — skipped conditions
