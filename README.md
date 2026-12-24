@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: e894729ad49459070588dad47a9c3e28182e0a8cf348c5ebe14ec2ccc6d2017b
+Source fingerprint: b6eed60e3aad0d1eaeba43f541e7991f17fb01712157b69dfaaf8d03cc2fcbc6
 
 ## surge
 
@@ -1939,7 +1939,7 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-apple@cn | metacubex-srs | 304 | 304 |
 | geosite-cn | metacubex-srs | 110177 | 110177 |
 | geosite-disney | metacubex-srs | 225 | 225 |
-| geoip-cn | geoip-cn-srs | 5427 | 5427 |
+| geoip-cn | geoip-cn-srs | 5404 | 5404 |
 | geoip-telegram | geoip-telegram-srs | 12 | 12 |
 | geosite-geolocation-!cn | metacubex-srs | 27006 | 27006 |
 | geosite-geolocation-cn | metacubex-srs | 5586 | 5586 |

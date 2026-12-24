@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "e894729ad49459070588dad47a9c3e28182e0a8cf348c5ebe14ec2ccc6d2017b",
+  "upstream_revision": "b6eed60e3aad0d1eaeba43f541e7991f17fb01712157b69dfaaf8d03cc2fcbc6",
   "decoder": "sing-box version 1.14.4",
   "complete": 38,
   "unsupported": 0,
@@ -185,7 +185,7 @@
       "files": {
         "cn": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/cn.srs",
-          "sha256": "2365a8f070ce30d44ab00993be4dc3c8396fb6ccc1c35221dfd4db7e253495fd"
+          "sha256": "f9e5e9a56ec340d6385985be8cccebd19bf9c2d6e1463feaedddbb64e5a47657"
         }
       },
       "missing_categories": [],
@@ -198,7 +198,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "c32904b5fd6c7b5075ff49991ae6501462195e2c2f5976282b029c52431fa193",
+      "sha256": "a0340dbd1c875b0fe646a20acbe6d39d480e2dfa875456dcd07a78f9d490b920",
       "missing_categories": [],
       "publish": true,
       "outputs": [
@@ -213,7 +213,7 @@
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
-      "sha256": "6de2e208199d93ecec3dd6d28a81ae78be4649c3b31605ae70e40ed3d6b47184",
+      "sha256": "8cd40042c258df361c026216ec8a953ac06f6f01be1adcf433f2100882828886",
       "missing_categories": [],
       "publish": true,
       "outputs": [
@@ -260,7 +260,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "d6df9d01b921a9e893fb4e109fdc3e0e85642324e25f0e7e2dd47d907ae2c328",
+      "sha256": "7b6763777822d1b48a6d9692d373c936c2f2a54ffc40becc3dc5e9e8d29b30fb",
       "labels": {
         "302-ai": {
           "provider": "302-ai",
@@ -3065,16 +3065,16 @@
     },
     "geoip-cn": {
       "status": "complete",
-      "rules": 5427,
+      "rules": 5404,
       "ruleset": "ruleset/geoip-cn.list",
       "contributions": [
         {
           "id": "geoip-cn-srs",
           "category": "cn",
-          "entries": 5427,
-          "added_entries": 5427,
+          "entries": 5404,
+          "added_entries": 5404,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/cn.srs",
-          "sha256": "2365a8f070ce30d44ab00993be4dc3c8396fb6ccc1c35221dfd4db7e253495fd"
+          "sha256": "f9e5e9a56ec340d6385985be8cccebd19bf9c2d6e1463feaedddbb64e5a47657"
         }
       ],
       "source_mode": "first",
@@ -3791,16 +3791,16 @@
         },
         "geoip-cn": {
           "status": "complete",
-          "rules": 5427,
+          "rules": 5404,
           "ruleset": "ruleset/geoip-cn.list",
           "contributions": [
             {
               "id": "geoip-cn-srs",
               "category": "cn",
-              "entries": 5427,
-              "added_entries": 5427,
+              "entries": 5404,
+              "added_entries": 5404,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/cn.srs",
-              "sha256": "2365a8f070ce30d44ab00993be4dc3c8396fb6ccc1c35221dfd4db7e253495fd"
+              "sha256": "f9e5e9a56ec340d6385985be8cccebd19bf9c2d6e1463feaedddbb64e5a47657"
             }
           ],
           "source_mode": "first",
