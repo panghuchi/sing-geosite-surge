@@ -1442,7 +1442,6 @@ api-edge.apps.apple.com
 app-site-association.cdn-apple.com
 appldnld.apple.com
 appldnld.g.aaplimg.com
-apple-tv-plus-press.apple.com
 appleid.cdn-apple.com
 appleworldwidedeveloper.hb-api.omtrdc.net
 appleworldwidedeveloper.sc.omtrdc.net
@@ -1529,8 +1528,6 @@ gspe85-cn-ssl.ls.apple.com
 guzzoni-apple-com.v.aaplimg.com
 guzzoni.apple.com
 guzzoni.smoot.apple.com
-hls-amt.itunes.apple.com
-hls.itunes.apple.com
 images.apple.com.edgekey.net.globalredir.akadns.net
 inappcheck-cn.itunes-apple.com.akadns.net
 inappcheck-lb.itunes-apple.com.akadns.net
@@ -1652,13 +1649,11 @@ tf-feedback.itunes.apple.com
 tj-pod1-smp-device.apple.com
 tj-pod2-smp-device.apple.com
 tj-pod3-smp-device.apple.com
-tv.applemusic.com
 universal-activity-service.itunes.apple.com
 updates-http.cdn-apple.com
 updates-http.cdn-apple.com.akadns.net
 updates.cdn-apple.com
 upp.itunes.apple.com
-uts-api.itunes.apple.com
 valid.apple.com
 valid.origin-apple.com.akadns.net
 weather-data.apple.com

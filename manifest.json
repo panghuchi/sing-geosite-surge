@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "b6eed60e3aad0d1eaeba43f541e7991f17fb01712157b69dfaaf8d03cc2fcbc6",
+  "upstream_revision": "d3d191f65b432a44ccf4d939cdba266307a2feeec98b8fa497472e7ab947b5f5",
   "decoder": "sing-box version 1.14.4",
   "complete": 38,
   "unsupported": 0,
@@ -15,7 +15,7 @@
         },
         "apple": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple.srs",
-          "sha256": "6711178e60a2fe3616b60ec281db3cb04b218bf56c0ad6dab49d64fef51a09a6"
+          "sha256": "4e5cf3e0f2c231d06140328b3f4278f72f2fe535c3b62f1f5b037707b2d12775"
         },
         "apple@cn": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple%40cn.srs",
@@ -27,7 +27,7 @@
         },
         "category-ai-!cn": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/category-ai-%21cn.srs",
-          "sha256": "d6c4d5589df6ecb22bbc1b062916a9960ca6a1240d606bcd59652e88b2bfabee"
+          "sha256": "2303b6d7d7e668351a1af4d60f5a21ef74b68b560bb91ca166848ffcbfce40ad"
         },
         "category-ai-cn": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/category-ai-cn.srs",
@@ -39,7 +39,7 @@
         },
         "cn": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/cn.srs",
-          "sha256": "0e8a3bf62266fedd8b4dd7c11bb0bfb16ae34e86728b747179411e0dfbdcf1cb"
+          "sha256": "98d931e7e6ec3f045e010d03f3ef2f08c05c33fd38ec04bffa617991666a7ceb"
         },
         "cursor": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/cursor.srs",
@@ -51,7 +51,7 @@
         },
         "disney": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/disney.srs",
-          "sha256": "8a3c9a6b8b3c82d593e42bf42d8ca78a8d8ab4e9d9029f354103bf0ebbf8ff12"
+          "sha256": "59be30297468a1b93aca978ad401a18c7016a44b284ca44eb30eeedb8199d47d"
         },
         "doubao": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/doubao.srs",
@@ -59,23 +59,23 @@
         },
         "geolocation-!cn": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-%21cn.srs",
-          "sha256": "15ca7ffdf56659f5a6ac0601b14f4ed57b6db1902ffc4925a8ebf11878f106e3"
+          "sha256": "7986daed8ffeba439857757ac5dd8ac32ea69f6ccf159fe38e1d860bcfa123dc"
         },
         "geolocation-cn": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-cn.srs",
-          "sha256": "798ed8b977a38c54cf792e41c1ff0f53cad2a84ea9ee949a52ffeed10498a226"
+          "sha256": "383ef0ea36704a9620ae43b4d8b75f5205abaeedded58b34554536d8b9ccdebc"
         },
         "github": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/github.srs",
-          "sha256": "d63d6c10f29bc6f5003079397d334a11ee5913c58180c461faa243021a741e6b"
+          "sha256": "3043355bd84148cb7a0b935f431c1fe1e9e04ca38720c8cf6ad474db5a11f860"
         },
         "google": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google.srs",
-          "sha256": "46e37cd1af7cbf0fc288330dc5520347e8dd9e26d9f299a65d7378e5ecc86c18"
+          "sha256": "ee9e882a16051ad63d4dcec9a5c649f383c27f8c8ebccb8ebe585faf1013d723"
         },
         "google-gemini": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google-gemini.srs",
-          "sha256": "5c989f3f0a9eec7f3f9706da8ec69c52c158d6c206e5faae7a471314eb7586fe"
+          "sha256": "fcb489004fc61cc168a8b6ba36575b1ab626ce5b22e740f8c859131c34d48462"
         },
         "hbo": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/hbo.srs",
@@ -87,7 +87,7 @@
         },
         "microsoft": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/microsoft.srs",
-          "sha256": "e2446f6a3c58ec05f541e6f0c739d020601e336d740f523258b299c5e95be393"
+          "sha256": "a62a5c828c0361addeeb3e615e60af9e364b264a587fb8c95fb9154cbd70908a"
         },
         "microsoft@cn": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/microsoft%40cn.srs",
@@ -115,7 +115,7 @@
         },
         "reddit": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/reddit.srs",
-          "sha256": "4677ea3324d082ca9a47c2bae79f27f04fdf008e1a5946ec6a4485887559b521"
+          "sha256": "b1dbe417e71ce8ad53b58377f1e2bfc937309e3b772370f028e147892bd032b0"
         },
         "steam": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam.srs",
@@ -123,7 +123,7 @@
         },
         "steam@cn": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam%40cn.srs",
-          "sha256": "270fca510678e1655157c06e5f3152c01846bb1130d0013848501819f34e552a"
+          "sha256": "ac53fa8cebf9e561713a2b709894f509a670f0a636f8d7f003df57fa8d6e1f38"
         },
         "telegram": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/telegram.srs",
@@ -198,7 +198,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "a0340dbd1c875b0fe646a20acbe6d39d480e2dfa875456dcd07a78f9d490b920",
+      "sha256": "d2102ff074f10e8ebdd5d53e34af7c75a72cb1226ae041427e129c43f49eae67",
       "missing_categories": [],
       "publish": true,
       "outputs": [
@@ -213,7 +213,7 @@
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
-      "sha256": "8cd40042c258df361c026216ec8a953ac06f6f01be1adcf433f2100882828886",
+      "sha256": "900a15a65b2ad76ca394c39cae624cfe7d53e9fb81e2f5d7b7259d61fd565a2a",
       "missing_categories": [],
       "publish": true,
       "outputs": [
@@ -260,7 +260,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "7b6763777822d1b48a6d9692d373c936c2f2a54ffc40becc3dc5e9e8d29b30fb",
+      "sha256": "944f3e99027efa5aff27a48a974c0854286626221c0b3ce037403515e71f8540",
       "labels": {
         "302-ai": {
           "provider": "302-ai",
@@ -2691,7 +2691,7 @@
   "categories": {
     "geosite-ai-all": {
       "status": "complete",
-      "rules": 405,
+      "rules": 408,
       "ruleset": "ruleset/geosite-ai-all.list",
       "script": "scripts/srs-regex-4755eea1712abbf7.js",
       "script_name": "srs-regex-4755eea1712abbf7",
@@ -2703,8 +2703,8 @@
         {
           "id": "metacubex-srs",
           "category": "ai-all",
-          "entries": 405,
-          "added_entries": 405,
+          "entries": 408,
+          "added_entries": 408,
           "members": [
             "ai-cn",
             "ai-ru",
@@ -2827,17 +2827,17 @@
     },
     "geosite-ai-gemini": {
       "status": "complete",
-      "rules": 58,
+      "rules": 61,
       "ruleset": "ruleset/geosite-ai-gemini.list",
       "domainset": "domainset/geosite-ai-gemini.txt",
       "contributions": [
         {
           "id": "metacubex-srs",
           "category": "google-gemini",
-          "entries": 58,
-          "added_entries": 58,
+          "entries": 61,
+          "added_entries": 61,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google-gemini.srs",
-          "sha256": "5c989f3f0a9eec7f3f9706da8ec69c52c158d6c206e5faae7a471314eb7586fe"
+          "sha256": "fcb489004fc61cc168a8b6ba36575b1ab626ce5b22e740f8c859131c34d48462"
         }
       ],
       "source_mode": "first",
@@ -2845,17 +2845,17 @@
     },
     "geosite-ai-google": {
       "status": "complete",
-      "rules": 58,
+      "rules": 61,
       "ruleset": "ruleset/geosite-ai-google.list",
       "domainset": "domainset/geosite-ai-google.txt",
       "contributions": [
         {
           "id": "metacubex-srs",
           "category": "google-gemini",
-          "entries": 58,
-          "added_entries": 58,
+          "entries": 61,
+          "added_entries": 61,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google-gemini.srs",
-          "sha256": "5c989f3f0a9eec7f3f9706da8ec69c52c158d6c206e5faae7a471314eb7586fe"
+          "sha256": "fcb489004fc61cc168a8b6ba36575b1ab626ce5b22e740f8c859131c34d48462"
         }
       ],
       "source_mode": "first",
@@ -2994,17 +2994,17 @@
     },
     "geosite-apple": {
       "status": "complete",
-      "rules": 1672,
+      "rules": 1667,
       "ruleset": "ruleset/geosite-apple.list",
       "domainset": "domainset/geosite-apple.txt",
       "contributions": [
         {
           "id": "metacubex-srs",
           "category": "apple",
-          "entries": 1672,
-          "added_entries": 1672,
+          "entries": 1667,
+          "added_entries": 1667,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple.srs",
-          "sha256": "6711178e60a2fe3616b60ec281db3cb04b218bf56c0ad6dab49d64fef51a09a6"
+          "sha256": "4e5cf3e0f2c231d06140328b3f4278f72f2fe535c3b62f1f5b037707b2d12775"
         }
       ],
       "source_mode": "first",
@@ -3030,17 +3030,16 @@
     },
     "geosite-cn": {
       "status": "complete",
-      "rules": 110177,
+      "rules": 108634,
       "ruleset": "ruleset/geosite-cn.list",
-      "domainset": "domainset/geosite-cn.txt",
       "contributions": [
         {
           "id": "metacubex-srs",
           "category": "cn",
-          "entries": 110177,
-          "added_entries": 110177,
+          "entries": 108631,
+          "added_entries": 108631,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/cn.srs",
-          "sha256": "0e8a3bf62266fedd8b4dd7c11bb0bfb16ae34e86728b747179411e0dfbdcf1cb"
+          "sha256": "98d931e7e6ec3f045e010d03f3ef2f08c05c33fd38ec04bffa617991666a7ceb"
         }
       ],
       "source_mode": "first",
@@ -3048,16 +3047,16 @@
     },
     "geosite-disney": {
       "status": "complete",
-      "rules": 226,
+      "rules": 224,
       "ruleset": "ruleset/geosite-disney.list",
       "contributions": [
         {
           "id": "metacubex-srs",
           "category": "disney",
-          "entries": 225,
-          "added_entries": 225,
+          "entries": 223,
+          "added_entries": 223,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/disney.srs",
-          "sha256": "8a3c9a6b8b3c82d593e42bf42d8ca78a8d8ab4e9d9029f354103bf0ebbf8ff12"
+          "sha256": "59be30297468a1b93aca978ad401a18c7016a44b284ca44eb30eeedb8199d47d"
         }
       ],
       "source_mode": "first",
@@ -3099,7 +3098,7 @@
     },
     "geosite-geolocation-!cn": {
       "status": "complete",
-      "rules": 27415,
+      "rules": 27493,
       "ruleset": "ruleset/geosite-geolocation-!cn.list",
       "script": "scripts/srs-regex-e8071294e76010b8.js",
       "script_name": "srs-regex-e8071294e76010b8",
@@ -3118,10 +3117,10 @@
         {
           "id": "metacubex-srs",
           "category": "geolocation-!cn",
-          "entries": 27006,
-          "added_entries": 27006,
+          "entries": 27084,
+          "added_entries": 27084,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-%21cn.srs",
-          "sha256": "15ca7ffdf56659f5a6ac0601b14f4ed57b6db1902ffc4925a8ebf11878f106e3"
+          "sha256": "7986daed8ffeba439857757ac5dd8ac32ea69f6ccf159fe38e1d860bcfa123dc"
         }
       ],
       "source_mode": "first",
@@ -3129,16 +3128,16 @@
     },
     "geosite-geolocation-cn": {
       "status": "complete",
-      "rules": 5589,
+      "rules": 8603,
       "ruleset": "ruleset/geosite-geolocation-cn.list",
       "contributions": [
         {
           "id": "metacubex-srs",
           "category": "geolocation-cn",
-          "entries": 5586,
-          "added_entries": 5586,
+          "entries": 8600,
+          "added_entries": 8600,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-cn.srs",
-          "sha256": "798ed8b977a38c54cf792e41c1ff0f53cad2a84ea9ee949a52ffeed10498a226"
+          "sha256": "383ef0ea36704a9620ae43b4d8b75f5205abaeedded58b34554536d8b9ccdebc"
         }
       ],
       "source_mode": "first",
@@ -3146,17 +3145,17 @@
     },
     "geosite-github": {
       "status": "complete",
-      "rules": 66,
+      "rules": 64,
       "ruleset": "ruleset/geosite-github.list",
       "domainset": "domainset/geosite-github.txt",
       "contributions": [
         {
           "id": "metacubex-srs",
           "category": "github",
-          "entries": 66,
-          "added_entries": 66,
+          "entries": 64,
+          "added_entries": 64,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/github.srs",
-          "sha256": "d63d6c10f29bc6f5003079397d334a11ee5913c58180c461faa243021a741e6b"
+          "sha256": "3043355bd84148cb7a0b935f431c1fe1e9e04ca38720c8cf6ad474db5a11f860"
         }
       ],
       "source_mode": "first",
@@ -3164,7 +3163,7 @@
     },
     "geosite-google": {
       "status": "complete",
-      "rules": 1063,
+      "rules": 944,
       "ruleset": "ruleset/geosite-google.list",
       "script": "scripts/srs-regex-c655c4ba98a68fbf.js",
       "script_name": "srs-regex-c655c4ba98a68fbf",
@@ -3177,10 +3176,10 @@
         {
           "id": "metacubex-srs",
           "category": "google",
-          "entries": 1064,
-          "added_entries": 1064,
+          "entries": 945,
+          "added_entries": 945,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google.srs",
-          "sha256": "46e37cd1af7cbf0fc288330dc5520347e8dd9e26d9f299a65d7378e5ecc86c18"
+          "sha256": "ee9e882a16051ad63d4dcec9a5c649f383c27f8c8ebccb8ebe585faf1013d723"
         }
       ],
       "source_mode": "first",
@@ -3206,16 +3205,17 @@
     },
     "geosite-microsoft": {
       "status": "complete",
-      "rules": 761,
+      "rules": 713,
       "ruleset": "ruleset/geosite-microsoft.list",
+      "domainset": "domainset/geosite-microsoft.txt",
       "contributions": [
         {
           "id": "metacubex-srs",
           "category": "microsoft",
-          "entries": 761,
-          "added_entries": 761,
+          "entries": 713,
+          "added_entries": 713,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/microsoft.srs",
-          "sha256": "e2446f6a3c58ec05f541e6f0c739d020601e336d740f523258b299c5e95be393"
+          "sha256": "a62a5c828c0361addeeb3e615e60af9e364b264a587fb8c95fb9154cbd70908a"
         }
       ],
       "source_mode": "first",
@@ -3294,17 +3294,17 @@
     },
     "geosite-reddit": {
       "status": "complete",
-      "rules": 12,
+      "rules": 13,
       "ruleset": "ruleset/geosite-reddit.list",
       "domainset": "domainset/geosite-reddit.txt",
       "contributions": [
         {
           "id": "metacubex-srs",
           "category": "reddit",
-          "entries": 12,
-          "added_entries": 12,
+          "entries": 13,
+          "added_entries": 13,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/reddit.srs",
-          "sha256": "4677ea3324d082ca9a47c2bae79f27f04fdf008e1a5946ec6a4485887559b521"
+          "sha256": "b1dbe417e71ce8ad53b58377f1e2bfc937309e3b772370f028e147892bd032b0"
         }
       ],
       "source_mode": "first",
@@ -3330,17 +3330,17 @@
     },
     "geosite-steam@cn": {
       "status": "complete",
-      "rules": 19,
+      "rules": 17,
       "ruleset": "ruleset/geosite-steam@cn.list",
       "domainset": "domainset/geosite-steam@cn.txt",
       "contributions": [
         {
           "id": "metacubex-srs",
           "category": "steam@cn",
-          "entries": 19,
-          "added_entries": 19,
+          "entries": 17,
+          "added_entries": 17,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam%40cn.srs",
-          "sha256": "270fca510678e1655157c06e5f3152c01846bb1130d0013848501819f34e552a"
+          "sha256": "ac53fa8cebf9e561713a2b709894f509a670f0a636f8d7f003df57fa8d6e1f38"
         }
       ],
       "source_mode": "first",
@@ -3384,7 +3384,7 @@
     },
     "geosite-ai-!cn": {
       "status": "complete",
-      "rules": 251,
+      "rules": 254,
       "ruleset": "ruleset/geosite-ai-!cn.list",
       "script": "scripts/srs-regex-5c16223b7bda31c8.js",
       "script_name": "srs-regex-5c16223b7bda31c8",
@@ -3396,10 +3396,10 @@
         {
           "id": "metacubex-srs",
           "category": "category-ai-!cn",
-          "entries": 251,
-          "added_entries": 251,
+          "entries": 254,
+          "added_entries": 254,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/category-ai-%21cn.srs",
-          "sha256": "d6c4d5589df6ecb22bbc1b062916a9960ca6a1240d606bcd59652e88b2bfabee"
+          "sha256": "2303b6d7d7e668351a1af4d60f5a21ef74b68b560bb91ca166848ffcbfce40ad"
         }
       ],
       "source_mode": "first",
@@ -3417,7 +3417,7 @@
       "categories": {
         "geosite-ai-all": {
           "status": "complete",
-          "rules": 405,
+          "rules": 408,
           "ruleset": "ruleset/geosite-ai-all.list",
           "script": "scripts/srs-regex-4755eea1712abbf7.js",
           "script_name": "srs-regex-4755eea1712abbf7",
@@ -3429,8 +3429,8 @@
             {
               "id": "metacubex-srs",
               "category": "ai-all",
-              "entries": 405,
-              "added_entries": 405,
+              "entries": 408,
+              "added_entries": 408,
               "members": [
                 "ai-cn",
                 "ai-ru",
@@ -3553,17 +3553,17 @@
         },
         "geosite-ai-gemini": {
           "status": "complete",
-          "rules": 58,
+          "rules": 61,
           "ruleset": "ruleset/geosite-ai-gemini.list",
           "domainset": "domainset/geosite-ai-gemini.txt",
           "contributions": [
             {
               "id": "metacubex-srs",
               "category": "google-gemini",
-              "entries": 58,
-              "added_entries": 58,
+              "entries": 61,
+              "added_entries": 61,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google-gemini.srs",
-              "sha256": "5c989f3f0a9eec7f3f9706da8ec69c52c158d6c206e5faae7a471314eb7586fe"
+              "sha256": "fcb489004fc61cc168a8b6ba36575b1ab626ce5b22e740f8c859131c34d48462"
             }
           ],
           "source_mode": "first",
@@ -3571,17 +3571,17 @@
         },
         "geosite-ai-google": {
           "status": "complete",
-          "rules": 58,
+          "rules": 61,
           "ruleset": "ruleset/geosite-ai-google.list",
           "domainset": "domainset/geosite-ai-google.txt",
           "contributions": [
             {
               "id": "metacubex-srs",
               "category": "google-gemini",
-              "entries": 58,
-              "added_entries": 58,
+              "entries": 61,
+              "added_entries": 61,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google-gemini.srs",
-              "sha256": "5c989f3f0a9eec7f3f9706da8ec69c52c158d6c206e5faae7a471314eb7586fe"
+              "sha256": "fcb489004fc61cc168a8b6ba36575b1ab626ce5b22e740f8c859131c34d48462"
             }
           ],
           "source_mode": "first",
@@ -3720,17 +3720,17 @@
         },
         "geosite-apple": {
           "status": "complete",
-          "rules": 1672,
+          "rules": 1667,
           "ruleset": "ruleset/geosite-apple.list",
           "domainset": "domainset/geosite-apple.txt",
           "contributions": [
             {
               "id": "metacubex-srs",
               "category": "apple",
-              "entries": 1672,
-              "added_entries": 1672,
+              "entries": 1667,
+              "added_entries": 1667,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple.srs",
-              "sha256": "6711178e60a2fe3616b60ec281db3cb04b218bf56c0ad6dab49d64fef51a09a6"
+              "sha256": "4e5cf3e0f2c231d06140328b3f4278f72f2fe535c3b62f1f5b037707b2d12775"
             }
           ],
           "source_mode": "first",
@@ -3756,17 +3756,16 @@
         },
         "geosite-cn": {
           "status": "complete",
-          "rules": 110177,
+          "rules": 108634,
           "ruleset": "ruleset/geosite-cn.list",
-          "domainset": "domainset/geosite-cn.txt",
           "contributions": [
             {
               "id": "metacubex-srs",
               "category": "cn",
-              "entries": 110177,
-              "added_entries": 110177,
+              "entries": 108631,
+              "added_entries": 108631,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/cn.srs",
-              "sha256": "0e8a3bf62266fedd8b4dd7c11bb0bfb16ae34e86728b747179411e0dfbdcf1cb"
+              "sha256": "98d931e7e6ec3f045e010d03f3ef2f08c05c33fd38ec04bffa617991666a7ceb"
             }
           ],
           "source_mode": "first",
@@ -3774,16 +3773,16 @@
         },
         "geosite-disney": {
           "status": "complete",
-          "rules": 226,
+          "rules": 224,
           "ruleset": "ruleset/geosite-disney.list",
           "contributions": [
             {
               "id": "metacubex-srs",
               "category": "disney",
-              "entries": 225,
-              "added_entries": 225,
+              "entries": 223,
+              "added_entries": 223,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/disney.srs",
-              "sha256": "8a3c9a6b8b3c82d593e42bf42d8ca78a8d8ab4e9d9029f354103bf0ebbf8ff12"
+              "sha256": "59be30297468a1b93aca978ad401a18c7016a44b284ca44eb30eeedb8199d47d"
             }
           ],
           "source_mode": "first",
@@ -3825,7 +3824,7 @@
         },
         "geosite-geolocation-!cn": {
           "status": "complete",
-          "rules": 27415,
+          "rules": 27493,
           "ruleset": "ruleset/geosite-geolocation-!cn.list",
           "script": "scripts/srs-regex-e8071294e76010b8.js",
           "script_name": "srs-regex-e8071294e76010b8",
@@ -3844,10 +3843,10 @@
             {
               "id": "metacubex-srs",
               "category": "geolocation-!cn",
-              "entries": 27006,
-              "added_entries": 27006,
+              "entries": 27084,
+              "added_entries": 27084,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-%21cn.srs",
-              "sha256": "15ca7ffdf56659f5a6ac0601b14f4ed57b6db1902ffc4925a8ebf11878f106e3"
+              "sha256": "7986daed8ffeba439857757ac5dd8ac32ea69f6ccf159fe38e1d860bcfa123dc"
             }
           ],
           "source_mode": "first",
@@ -3855,16 +3854,16 @@
         },
         "geosite-geolocation-cn": {
           "status": "complete",
-          "rules": 5589,
+          "rules": 8603,
           "ruleset": "ruleset/geosite-geolocation-cn.list",
           "contributions": [
             {
               "id": "metacubex-srs",
               "category": "geolocation-cn",
-              "entries": 5586,
-              "added_entries": 5586,
+              "entries": 8600,
+              "added_entries": 8600,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-cn.srs",
-              "sha256": "798ed8b977a38c54cf792e41c1ff0f53cad2a84ea9ee949a52ffeed10498a226"
+              "sha256": "383ef0ea36704a9620ae43b4d8b75f5205abaeedded58b34554536d8b9ccdebc"
             }
           ],
           "source_mode": "first",
@@ -3872,17 +3871,17 @@
         },
         "geosite-github": {
           "status": "complete",
-          "rules": 66,
+          "rules": 64,
           "ruleset": "ruleset/geosite-github.list",
           "domainset": "domainset/geosite-github.txt",
           "contributions": [
             {
               "id": "metacubex-srs",
               "category": "github",
-              "entries": 66,
-              "added_entries": 66,
+              "entries": 64,
+              "added_entries": 64,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/github.srs",
-              "sha256": "d63d6c10f29bc6f5003079397d334a11ee5913c58180c461faa243021a741e6b"
+              "sha256": "3043355bd84148cb7a0b935f431c1fe1e9e04ca38720c8cf6ad474db5a11f860"
             }
           ],
           "source_mode": "first",
@@ -3890,7 +3889,7 @@
         },
         "geosite-google": {
           "status": "complete",
-          "rules": 1063,
+          "rules": 944,
           "ruleset": "ruleset/geosite-google.list",
           "script": "scripts/srs-regex-c655c4ba98a68fbf.js",
           "script_name": "srs-regex-c655c4ba98a68fbf",
@@ -3903,10 +3902,10 @@
             {
               "id": "metacubex-srs",
               "category": "google",
-              "entries": 1064,
-              "added_entries": 1064,
+              "entries": 945,
+              "added_entries": 945,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google.srs",
-              "sha256": "46e37cd1af7cbf0fc288330dc5520347e8dd9e26d9f299a65d7378e5ecc86c18"
+              "sha256": "ee9e882a16051ad63d4dcec9a5c649f383c27f8c8ebccb8ebe585faf1013d723"
             }
           ],
           "source_mode": "first",
@@ -3932,16 +3931,17 @@
         },
         "geosite-microsoft": {
           "status": "complete",
-          "rules": 761,
+          "rules": 713,
           "ruleset": "ruleset/geosite-microsoft.list",
+          "domainset": "domainset/geosite-microsoft.txt",
           "contributions": [
             {
               "id": "metacubex-srs",
               "category": "microsoft",
-              "entries": 761,
-              "added_entries": 761,
+              "entries": 713,
+              "added_entries": 713,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/microsoft.srs",
-              "sha256": "e2446f6a3c58ec05f541e6f0c739d020601e336d740f523258b299c5e95be393"
+              "sha256": "a62a5c828c0361addeeb3e615e60af9e364b264a587fb8c95fb9154cbd70908a"
             }
           ],
           "source_mode": "first",
@@ -4020,17 +4020,17 @@
         },
         "geosite-reddit": {
           "status": "complete",
-          "rules": 12,
+          "rules": 13,
           "ruleset": "ruleset/geosite-reddit.list",
           "domainset": "domainset/geosite-reddit.txt",
           "contributions": [
             {
               "id": "metacubex-srs",
               "category": "reddit",
-              "entries": 12,
-              "added_entries": 12,
+              "entries": 13,
+              "added_entries": 13,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/reddit.srs",
-              "sha256": "4677ea3324d082ca9a47c2bae79f27f04fdf008e1a5946ec6a4485887559b521"
+              "sha256": "b1dbe417e71ce8ad53b58377f1e2bfc937309e3b772370f028e147892bd032b0"
             }
           ],
           "source_mode": "first",
@@ -4056,17 +4056,17 @@
         },
         "geosite-steam@cn": {
           "status": "complete",
-          "rules": 19,
+          "rules": 17,
           "ruleset": "ruleset/geosite-steam@cn.list",
           "domainset": "domainset/geosite-steam@cn.txt",
           "contributions": [
             {
               "id": "metacubex-srs",
               "category": "steam@cn",
-              "entries": 19,
-              "added_entries": 19,
+              "entries": 17,
+              "added_entries": 17,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam%40cn.srs",
-              "sha256": "270fca510678e1655157c06e5f3152c01846bb1130d0013848501819f34e552a"
+              "sha256": "ac53fa8cebf9e561713a2b709894f509a670f0a636f8d7f003df57fa8d6e1f38"
             }
           ],
           "source_mode": "first",
@@ -4110,7 +4110,7 @@
         },
         "geosite-ai-!cn": {
           "status": "complete",
-          "rules": 251,
+          "rules": 254,
           "ruleset": "ruleset/geosite-ai-!cn.list",
           "script": "scripts/srs-regex-5c16223b7bda31c8.js",
           "script_name": "srs-regex-5c16223b7bda31c8",
@@ -4122,10 +4122,10 @@
             {
               "id": "metacubex-srs",
               "category": "category-ai-!cn",
-              "entries": 251,
-              "added_entries": 251,
+              "entries": 254,
+              "added_entries": 254,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/category-ai-%21cn.srs",
-              "sha256": "d6c4d5589df6ecb22bbc1b062916a9960ca6a1240d606bcd59652e88b2bfabee"
+              "sha256": "2303b6d7d7e668351a1af4d60f5a21ef74b68b560bb91ca166848ffcbfce40ad"
             }
           ],
           "source_mode": "first",
@@ -4203,7 +4203,7 @@
         },
         "geosite-ai-all": {
           "status": "complete",
-          "rules": 765,
+          "rules": 768,
           "files": [
             "anywhere/geosite-ai-all.arrs"
           ],
@@ -4213,7 +4213,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 835,
+          "source_rules": 845,
           "skipped_rules": 26,
           "skipped": {
             "counts": {
@@ -4273,7 +4273,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 44,
+          "redundant_rules_removed": 51,
           "transformations": {
             "exact_domain_to_suffix": [
               "agent.xfyun.cn",
@@ -4291,6 +4291,8 @@
               "alkalicore-pa.clients6.google.com",
               "alkalimakersuite-pa.clients.google.com",
               "alkalimakersuite-pa.clients6.google.com",
+              "alkalimakersuiteapplets.pa.clients.google.com",
+              "alkalimakersuiteapplets.pa.clients6.google.com",
               "anthropic-com.ghost.io",
               "anthropic.auth0.com",
               "anthropic.com.cdn.cloudflare.net",
@@ -4561,8 +4563,8 @@
             {
               "id": "metacubex",
               "category": "ai-all",
-              "entries": 251,
-              "added_entries": 251,
+              "entries": 254,
+              "added_entries": 254,
               "members": [
                 "category-ai-!cn"
               ]
@@ -4570,7 +4572,7 @@
             {
               "id": "loyalsoldier",
               "category": "ai-all",
-              "entries": 251,
+              "entries": 254,
               "added_entries": 0,
               "members": [
                 "category-ai-!cn"
@@ -4580,7 +4582,7 @@
               "id": "vpsdance-ai",
               "category": "ai-all",
               "entries": 811,
-              "added_entries": 584,
+              "added_entries": 591,
               "members": [
                 "302-ai",
                 "acp",
@@ -5357,7 +5359,7 @@
         },
         "geosite-ai-gemini": {
           "status": "complete",
-          "rules": 58,
+          "rules": 61,
           "files": [
             "anywhere/geosite-ai-gemini.arrs"
           ],
@@ -5367,7 +5369,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 58,
+          "source_rules": 61,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -5378,13 +5380,17 @@
           "redundant_rules_removed": 0,
           "transformations": {
             "exact_domain_to_suffix": [
-              "ai.google.dev",
               "aicode.clients.google.com",
               "aicode.clients6.google.com",
+              "aicode.googleapis.com",
+              "aida.googleapis.com",
+              "aisandbox-pa.googleapis.com",
               "alkalicore-pa.clients.google.com",
               "alkalicore-pa.clients6.google.com",
               "alkalimakersuite-pa.clients.google.com",
               "alkalimakersuite-pa.clients6.google.com",
+              "alkalimakersuiteapplets.pa.clients.google.com",
+              "alkalimakersuiteapplets.pa.clients6.google.com",
               "antigravity-pa.googleapis.com",
               "antigravity.googleapis.com",
               "antigravity.static.usercontent.goog",
@@ -5394,10 +5400,15 @@
               "cloudaicompanion.googleapis.com",
               "cloudcode-pa.googleapis.com",
               "daily-cloudcode-pa.googleapis.com",
+              "geller-pa.googleapis.com",
               "geminiweb-pa.clients.google.com",
               "geminiweb-pa.clients6.google.com",
+              "generativelanguage.googleapis.com",
+              "labstailwind.pa.googleapis.com",
               "notebooklm-pa.googleapis.com",
               "notebooklm.googleapis.com",
+              "proactivebackend-pa.googleapis.com",
+              "robinfrontend-pa.googleapis.com",
               "webchannel-alkalimakersuite-pa.clients.google.com",
               "webchannel-alkalimakersuite-pa.clients6.google.com"
             ]
@@ -5406,8 +5417,8 @@
             {
               "id": "metacubex",
               "category": "google-gemini",
-              "entries": 58,
-              "added_entries": 58
+              "entries": 61,
+              "added_entries": 61
             }
           ],
           "source_mode": "merge",
@@ -6096,7 +6107,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 1673,
+          "source_rules": 1668,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -6104,7 +6115,7 @@
             "examples": {}
           },
           "coverage": "complete",
-          "redundant_rules_removed": 247,
+          "redundant_rules_removed": 242,
           "transformations": {
             "exact_domain_to_suffix": [
               "appleworldwidedeveloper.hb-api.omtrdc.net",
@@ -6124,8 +6135,8 @@
             {
               "id": "metacubex",
               "category": "apple",
-              "entries": 1673,
-              "added_entries": 1673
+              "entries": 1668,
+              "added_entries": 1668
             },
             {
               "id": "loyalsoldier",
@@ -6423,7 +6434,7 @@
         },
         "geosite-cn": {
           "status": "complete",
-          "rules": 112623,
+          "rules": 108136,
           "files": [
             "anywhere/geosite-cn_01.arrs",
             "anywhere/geosite-cn_02.arrs"
@@ -6434,7 +6445,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 112682,
+          "source_rules": 108632,
           "skipped_rules": 3,
           "skipped": {
             "counts": {
@@ -6456,7 +6467,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 56,
+          "redundant_rules_removed": 493,
           "transformations": {
             "exact_domain_to_suffix": [
               "api.blipsandchitz.me",
@@ -6471,14 +6482,14 @@
             {
               "id": "metacubex",
               "category": "cn",
-              "entries": 110177,
-              "added_entries": 110177
+              "entries": 108632,
+              "added_entries": 108632
             },
             {
               "id": "loyalsoldier",
               "category": "cn",
-              "entries": 108121,
-              "added_entries": 2505
+              "entries": 108059,
+              "added_entries": 0
             }
           ],
           "source_mode": "merge",
@@ -6496,7 +6507,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 225,
+          "source_rules": 223,
           "skipped_rules": 1,
           "skipped": {
             "counts": {
@@ -6514,7 +6525,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 2,
+          "redundant_rules_removed": 0,
           "transformations": {
             "exact_domain_to_suffix": [
               "disney.my.sentry.io",
@@ -6527,8 +6538,8 @@
             {
               "id": "metacubex",
               "category": "disney",
-              "entries": 225,
-              "added_entries": 225
+              "entries": 223,
+              "added_entries": 223
             },
             {
               "id": "loyalsoldier",
@@ -6616,7 +6627,7 @@
         },
         "geosite-geolocation-!cn": {
           "status": "complete",
-          "rules": 26752,
+          "rules": 26756,
           "files": [
             "anywhere/geosite-geolocation-!cn.arrs"
           ],
@@ -6626,7 +6637,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 27055,
+          "source_rules": 27153,
           "skipped_rules": 151,
           "skipped": {
             "counts": {
@@ -6798,7 +6809,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 152,
+          "redundant_rules_removed": 246,
           "transformations": {
             "exact_domain_to_suffix": [
               "1password.drift.click",
@@ -6909,14 +6920,14 @@
             {
               "id": "metacubex",
               "category": "geolocation-!cn",
-              "entries": 27006,
-              "added_entries": 27006
+              "entries": 27084,
+              "added_entries": 27084
             },
             {
               "id": "loyalsoldier",
               "category": "geolocation-!cn",
-              "entries": 26900,
-              "added_entries": 49
+              "entries": 26905,
+              "added_entries": 69
             }
           ],
           "source_mode": "merge",
@@ -6934,7 +6945,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 8639,
+          "source_rules": 8600,
           "skipped_rules": 3,
           "skipped": {
             "counts": {
@@ -6956,7 +6967,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 490,
+          "redundant_rules_removed": 451,
           "transformations": {
             "exact_domain_to_suffix": [
               "account-cn.alibabacloud.com",
@@ -6979,14 +6990,14 @@
             {
               "id": "metacubex",
               "category": "geolocation-cn",
-              "entries": 5586,
-              "added_entries": 5586
+              "entries": 8600,
+              "added_entries": 8600
             },
             {
               "id": "loyalsoldier",
               "category": "geolocation-cn",
               "entries": 8600,
-              "added_entries": 3053
+              "added_entries": 0
             }
           ],
           "source_mode": "merge",
@@ -7004,7 +7015,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 66,
+          "source_rules": 64,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -7012,7 +7023,7 @@
             "examples": {}
           },
           "coverage": "complete",
-          "redundant_rules_removed": 6,
+          "redundant_rules_removed": 4,
           "transformations": {
             "exact_domain_to_suffix": [
               "copilotprodattachments.blob.core.windows.net",
@@ -7050,8 +7061,8 @@
             {
               "id": "metacubex",
               "category": "github",
-              "entries": 66,
-              "added_entries": 66
+              "entries": 64,
+              "added_entries": 64
             },
             {
               "id": "loyalsoldier",
@@ -7065,7 +7076,7 @@
         },
         "geosite-google": {
           "status": "complete",
-          "rules": 849,
+          "rules": 850,
           "files": [
             "anywhere/geosite-google.arrs"
           ],
@@ -7075,7 +7086,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 1090,
+          "source_rules": 971,
           "skipped_rules": 2,
           "skipped": {
             "counts": {
@@ -7095,7 +7106,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 239,
+          "redundant_rules_removed": 119,
           "transformations": {
             "exact_domain_to_suffix": [
               "apps5.oingo.com",
@@ -7123,13 +7134,13 @@
             {
               "id": "metacubex",
               "category": "google",
-              "entries": 1090,
-              "added_entries": 1090
+              "entries": 971,
+              "added_entries": 971
             },
             {
               "id": "loyalsoldier",
               "category": "google",
-              "entries": 970,
+              "entries": 971,
               "added_entries": 0
             }
           ],
@@ -7179,7 +7190,7 @@
         },
         "geosite-microsoft": {
           "status": "complete",
-          "rules": 637,
+          "rules": 641,
           "files": [
             "anywhere/geosite-microsoft.arrs"
           ],
@@ -7189,7 +7200,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 767,
+          "source_rules": 713,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -7197,7 +7208,7 @@
             "examples": {}
           },
           "coverage": "complete",
-          "redundant_rules_removed": 130,
+          "redundant_rules_removed": 72,
           "transformations": {
             "exact_domain_to_suffix": [
               "aurora-customization-usw2.lithium.com",
@@ -7223,14 +7234,14 @@
             {
               "id": "metacubex",
               "category": "microsoft",
-              "entries": 761,
-              "added_entries": 761
+              "entries": 713,
+              "added_entries": 713
             },
             {
               "id": "loyalsoldier",
               "category": "microsoft",
               "entries": 713,
-              "added_entries": 6
+              "added_entries": 0
             }
           ],
           "source_mode": "merge",
@@ -7471,7 +7482,7 @@
         },
         "geosite-reddit": {
           "status": "complete",
-          "rules": 12,
+          "rules": 13,
           "files": [
             "anywhere/geosite-reddit.arrs"
           ],
@@ -7481,7 +7492,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 12,
+          "source_rules": 13,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -7497,13 +7508,13 @@
             {
               "id": "metacubex",
               "category": "reddit",
-              "entries": 12,
-              "added_entries": 12
+              "entries": 13,
+              "added_entries": 13
             },
             {
               "id": "loyalsoldier",
               "category": "reddit",
-              "entries": 12,
+              "entries": 13,
               "added_entries": 0
             }
           ],
@@ -7572,7 +7583,7 @@
         },
         "geosite-steam@cn": {
           "status": "complete",
-          "rules": 19,
+          "rules": 17,
           "files": [
             "anywhere/geosite-steam@cn.arrs"
           ],
@@ -7582,7 +7593,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 19,
+          "source_rules": 17,
           "skipped_rules": 0,
           "skipped": {
             "counts": {},
@@ -7602,8 +7613,8 @@
             {
               "id": "metacubex",
               "category": "steam@cn",
-              "entries": 19,
-              "added_entries": 19
+              "entries": 17,
+              "added_entries": 17
             },
             {
               "id": "loyalsoldier",
@@ -7701,7 +7712,7 @@
         },
         "geosite-ai-!cn": {
           "status": "complete",
-          "rules": 482,
+          "rules": 485,
           "files": [
             "anywhere/geosite-ai-!cn.arrs"
           ],
@@ -7711,7 +7722,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 543,
+          "source_rules": 553,
           "skipped_rules": 26,
           "skipped": {
             "counts": {
@@ -7771,7 +7782,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 35,
+          "redundant_rules_removed": 42,
           "transformations": {
             "exact_domain_to_suffix": [
               "ai-gateway.vercel.sh",
@@ -7784,6 +7795,8 @@
               "alkalicore-pa.clients6.google.com",
               "alkalimakersuite-pa.clients.google.com",
               "alkalimakersuite-pa.clients6.google.com",
+              "alkalimakersuiteapplets.pa.clients.google.com",
+              "alkalimakersuiteapplets.pa.clients6.google.com",
               "anthropic-com.ghost.io",
               "anthropic.auth0.com",
               "anthropic.com.cdn.cloudflare.net",
@@ -7901,20 +7914,20 @@
             {
               "id": "metacubex",
               "category": "category-ai-!cn",
-              "entries": 251,
-              "added_entries": 251
+              "entries": 254,
+              "added_entries": 254
             },
             {
               "id": "loyalsoldier",
               "category": "category-ai-!cn",
-              "entries": 251,
+              "entries": 254,
               "added_entries": 0
             },
             {
               "id": "vpsdance-ai",
               "category": "category-ai-!cn",
               "entries": 511,
-              "added_entries": 292,
+              "added_entries": 299,
               "members": [
                 "302-ai",
                 "acp",

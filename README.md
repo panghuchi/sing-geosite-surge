@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: b6eed60e3aad0d1eaeba43f541e7991f17fb01712157b69dfaaf8d03cc2fcbc6
+Source fingerprint: d3d191f65b432a44ccf4d939cdba266307a2feeec98b8fa497472e7ab947b5f5
 
 ## surge
 
@@ -30,7 +30,7 @@ SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Su
 | geosite-ai-xiaomi | [ruleset/geosite-ai-xiaomi.list](ruleset/geosite-ai-xiaomi.list), [domainset/geosite-ai-xiaomi.txt](domainset/geosite-ai-xiaomi.txt) | complete | metacubex-srs (default) |
 | geosite-apple | [ruleset/geosite-apple.list](ruleset/geosite-apple.list), [domainset/geosite-apple.txt](domainset/geosite-apple.txt) | complete | metacubex-srs (default) |
 | geosite-apple@cn | [ruleset/geosite-apple@cn.list](ruleset/geosite-apple@cn.list), [domainset/geosite-apple@cn.txt](domainset/geosite-apple@cn.txt) | complete | metacubex-srs (default) |
-| geosite-cn | [ruleset/geosite-cn.list](ruleset/geosite-cn.list), [domainset/geosite-cn.txt](domainset/geosite-cn.txt) | complete | metacubex-srs (default) |
+| geosite-cn | [ruleset/geosite-cn.list](ruleset/geosite-cn.list) | complete | metacubex-srs (default) |
 | geosite-disney | [ruleset/geosite-disney.list](ruleset/geosite-disney.list) | complete | metacubex-srs (default) |
 | geoip-cn | [ruleset/geoip-cn.list](ruleset/geoip-cn.list) | complete | geoip-cn-srs (default) |
 | geoip-telegram | [ruleset/geoip-telegram.list](ruleset/geoip-telegram.list) | complete | geoip-telegram-srs (default) |
@@ -39,7 +39,7 @@ SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Su
 | geosite-github | [ruleset/geosite-github.list](ruleset/geosite-github.list), [domainset/geosite-github.txt](domainset/geosite-github.txt) | complete | metacubex-srs (default) |
 | geosite-google | [ruleset/geosite-google.list](ruleset/geosite-google.list) | complete (SCRIPT) | metacubex-srs (default) |
 | geosite-hbo | [ruleset/geosite-hbo.list](ruleset/geosite-hbo.list), [domainset/geosite-hbo.txt](domainset/geosite-hbo.txt) | complete | metacubex-srs (default) |
-| geosite-microsoft | [ruleset/geosite-microsoft.list](ruleset/geosite-microsoft.list) | complete | metacubex-srs (default) |
+| geosite-microsoft | [ruleset/geosite-microsoft.list](ruleset/geosite-microsoft.list), [domainset/geosite-microsoft.txt](domainset/geosite-microsoft.txt) | complete | metacubex-srs (default) |
 | geosite-microsoft@cn | [ruleset/geosite-microsoft@cn.list](ruleset/geosite-microsoft@cn.list), [domainset/geosite-microsoft@cn.txt](domainset/geosite-microsoft@cn.txt) | complete | metacubex-srs (default) |
 | geosite-netflix | [ruleset/geosite-netflix.list](ruleset/geosite-netflix.list) | complete | metacubex-srs (default) |
 | geosite-paypal | [ruleset/geosite-paypal.list](ruleset/geosite-paypal.list), [domainset/geosite-paypal.txt](domainset/geosite-paypal.txt) | complete | metacubex-srs (default) |
@@ -138,7 +138,7 @@ token-plan.maas.qwencloudapi.com
 
 ### geosite-ai-all — domain expansion
 
-279 exact domains mapped to suffixes:
+281 exact domains mapped to suffixes:
 
 ```text
 agent.xfyun.cn
@@ -156,6 +156,8 @@ alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+alkalimakersuiteapplets.pa.clients.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
 anthropic-com.ghost.io
 anthropic.auth0.com
 anthropic.com.cdn.cloudflare.net
@@ -706,16 +708,20 @@ cursor
 
 ### geosite-ai-gemini — domain expansion
 
-22 exact domains mapped to suffixes:
+31 exact domains mapped to suffixes:
 
 ```text
-ai.google.dev
 aicode.clients.google.com
 aicode.clients6.google.com
+aicode.googleapis.com
+aida.googleapis.com
+aisandbox-pa.googleapis.com
 alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+alkalimakersuiteapplets.pa.clients.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
 antigravity.static.usercontent.goog
@@ -725,10 +731,15 @@ appsgenaiserver-pa.googleapis.com
 cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
+geller-pa.googleapis.com
 geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
+generativelanguage.googleapis.com
+labstailwind.pa.googleapis.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
+proactivebackend-pa.googleapis.com
+robinfrontend-pa.googleapis.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 ```
@@ -1742,7 +1753,7 @@ yt3.googleusercontent.com
 
 ### geosite-ai-!cn — domain expansion
 
-121 exact domains mapped to suffixes:
+123 exact domains mapped to suffixes:
 
 ```text
 ai-gateway.vercel.sh
@@ -1755,6 +1766,8 @@ alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+alkalimakersuiteapplets.pa.clients.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
 anthropic-com.ghost.io
 anthropic.auth0.com
 anthropic.com.cdn.cloudflare.net
@@ -1919,15 +1932,15 @@ Counts are canonical rule atoms, not newly covered hostnames.
 
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
-| geosite-ai-all | metacubex-srs | 405 | 405 |
+| geosite-ai-all | metacubex-srs | 408 | 408 |
 | geosite-ai-anthropic | metacubex-srs | 21 | 21 |
 | geosite-ai-bytedance | metacubex-srs | 40 | 40 |
 | geosite-ai-cn | metacubex-srs | 140 | 140 |
 | geosite-ai-cursor | metacubex-srs | 5 | 5 |
 | geosite-ai-deepseek | metacubex-srs | 2 | 2 |
 | geosite-ai-doubao | metacubex-srs | 33 | 33 |
-| geosite-ai-gemini | metacubex-srs | 58 | 58 |
-| geosite-ai-google | metacubex-srs | 58 | 58 |
+| geosite-ai-gemini | metacubex-srs | 61 | 61 |
+| geosite-ai-google | metacubex-srs | 61 | 61 |
 | geosite-ai-grok | metacubex-srs | 5 | 5 |
 | geosite-ai-meta | metacubex-srs | 8 | 8 |
 | geosite-ai-openai | metacubex-srs | 30 | 30 |
@@ -1935,25 +1948,25 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-ai-ru | metacubex-srs | 14 | 14 |
 | geosite-ai-windsurf | metacubex-srs | 4 | 4 |
 | geosite-ai-xiaomi | metacubex-srs | 5 | 5 |
-| geosite-apple | metacubex-srs | 1672 | 1672 |
+| geosite-apple | metacubex-srs | 1667 | 1667 |
 | geosite-apple@cn | metacubex-srs | 304 | 304 |
-| geosite-cn | metacubex-srs | 110177 | 110177 |
-| geosite-disney | metacubex-srs | 225 | 225 |
+| geosite-cn | metacubex-srs | 108631 | 108631 |
+| geosite-disney | metacubex-srs | 223 | 223 |
 | geoip-cn | geoip-cn-srs | 5404 | 5404 |
 | geoip-telegram | geoip-telegram-srs | 12 | 12 |
-| geosite-geolocation-!cn | metacubex-srs | 27006 | 27006 |
-| geosite-geolocation-cn | metacubex-srs | 5586 | 5586 |
-| geosite-github | metacubex-srs | 66 | 66 |
-| geosite-google | metacubex-srs | 1064 | 1064 |
+| geosite-geolocation-!cn | metacubex-srs | 27084 | 27084 |
+| geosite-geolocation-cn | metacubex-srs | 8600 | 8600 |
+| geosite-github | metacubex-srs | 64 | 64 |
+| geosite-google | metacubex-srs | 945 | 945 |
 | geosite-hbo | metacubex-srs | 65 | 65 |
-| geosite-microsoft | metacubex-srs | 761 | 761 |
+| geosite-microsoft | metacubex-srs | 713 | 713 |
 | geosite-microsoft@cn | metacubex-srs | 189 | 189 |
 | geosite-netflix | metacubex-srs | 28 | 28 |
 | geosite-paypal | metacubex-srs | 245 | 245 |
 | geosite-paypal@cn | metacubex-srs | 12 | 12 |
-| geosite-reddit | metacubex-srs | 12 | 12 |
+| geosite-reddit | metacubex-srs | 13 | 13 |
 | geosite-steam | metacubex-srs | 61 | 61 |
-| geosite-steam@cn | metacubex-srs | 19 | 19 |
+| geosite-steam@cn | metacubex-srs | 17 | 17 |
 | geosite-telegram | metacubex-srs | 21 | 21 |
 | geosite-youtube | metacubex-srs | 179 | 179 |
-| geosite-ai-!cn | metacubex-srs | 251 | 251 |
+| geosite-ai-!cn | metacubex-srs | 254 | 254 |
