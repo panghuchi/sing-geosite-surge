@@ -1,6 +1,6 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "d3d191f65b432a44ccf4d939cdba266307a2feeec98b8fa497472e7ab947b5f5",
+  "upstream_revision": "cc82ba5d0b877709eab57e28e65bbd5c21004184881af9f1bffd956c3ce81adf",
   "decoder": "sing-box version 1.14.4",
   "complete": 38,
   "unsupported": 0,
@@ -59,11 +59,11 @@
         },
         "geolocation-!cn": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-%21cn.srs",
-          "sha256": "7986daed8ffeba439857757ac5dd8ac32ea69f6ccf159fe38e1d860bcfa123dc"
+          "sha256": "db5cc7883b1652ab9b49843c6c2dd84c2eab8e6f4b118a329261ab0954f23335"
         },
         "geolocation-cn": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-cn.srs",
-          "sha256": "383ef0ea36704a9620ae43b4d8b75f5205abaeedded58b34554536d8b9ccdebc"
+          "sha256": "890ea025d0e1a930a1c8102a4258312cd5cbc485e892ceb7791233de80f345aa"
         },
         "github": {
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/github.srs",
@@ -198,7 +198,7 @@
     {
       "id": "metacubex",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/release/geosite.dat",
-      "sha256": "d2102ff074f10e8ebdd5d53e34af7c75a72cb1226ae041427e129c43f49eae67",
+      "sha256": "5a67d1b24133ff2ca10a90297c80f4bc57cbb0d8363efe05b22a361f355011fd",
       "missing_categories": [],
       "publish": true,
       "outputs": [
@@ -213,7 +213,7 @@
     {
       "id": "loyalsoldier",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/geosite.dat",
-      "sha256": "900a15a65b2ad76ca394c39cae624cfe7d53e9fb81e2f5d7b7259d61fd565a2a",
+      "sha256": "97d21e2974f5003e82a87371094a6c4250c17ea532e20037abfca982071b31b6",
       "missing_categories": [],
       "publish": true,
       "outputs": [
@@ -260,7 +260,7 @@
     {
       "id": "vpsdance-ai",
       "url": "https://codeload.github.com/VPSDance/ai-proxy-rules/tar.gz/refs/heads/main",
-      "sha256": "944f3e99027efa5aff27a48a974c0854286626221c0b3ce037403515e71f8540",
+      "sha256": "62e103e1b1b0d95705dcdeb02839d94ea4175f36b1e345b327ca530bc7f304f5",
       "labels": {
         "302-ai": {
           "provider": "302-ai",
@@ -1611,7 +1611,7 @@
         },
         "google-ai": {
           "archive_member": "data/providers/google-ai.yaml",
-          "sha256": "ed51f153610d77b99a01f6c2b62cee113ae3ffba5d22ca8a4a821edb7773b210"
+          "sha256": "51fac5209aadb9f521048e83f0cfdfcd071eced0532d35c399924a41522f10b0"
         },
         "google-flow-music": {
           "archive_member": "data/providers/google-flow-music.yaml",
@@ -3098,7 +3098,7 @@
     },
     "geosite-geolocation-!cn": {
       "status": "complete",
-      "rules": 27493,
+      "rules": 27494,
       "ruleset": "ruleset/geosite-geolocation-!cn.list",
       "script": "scripts/srs-regex-e8071294e76010b8.js",
       "script_name": "srs-regex-e8071294e76010b8",
@@ -3117,10 +3117,10 @@
         {
           "id": "metacubex-srs",
           "category": "geolocation-!cn",
-          "entries": 27084,
-          "added_entries": 27084,
+          "entries": 27085,
+          "added_entries": 27085,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-%21cn.srs",
-          "sha256": "7986daed8ffeba439857757ac5dd8ac32ea69f6ccf159fe38e1d860bcfa123dc"
+          "sha256": "db5cc7883b1652ab9b49843c6c2dd84c2eab8e6f4b118a329261ab0954f23335"
         }
       ],
       "source_mode": "first",
@@ -3128,16 +3128,16 @@
     },
     "geosite-geolocation-cn": {
       "status": "complete",
-      "rules": 8603,
+      "rules": 8605,
       "ruleset": "ruleset/geosite-geolocation-cn.list",
       "contributions": [
         {
           "id": "metacubex-srs",
           "category": "geolocation-cn",
-          "entries": 8600,
-          "added_entries": 8600,
+          "entries": 8602,
+          "added_entries": 8602,
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-cn.srs",
-          "sha256": "383ef0ea36704a9620ae43b4d8b75f5205abaeedded58b34554536d8b9ccdebc"
+          "sha256": "890ea025d0e1a930a1c8102a4258312cd5cbc485e892ceb7791233de80f345aa"
         }
       ],
       "source_mode": "first",
@@ -3824,7 +3824,7 @@
         },
         "geosite-geolocation-!cn": {
           "status": "complete",
-          "rules": 27493,
+          "rules": 27494,
           "ruleset": "ruleset/geosite-geolocation-!cn.list",
           "script": "scripts/srs-regex-e8071294e76010b8.js",
           "script_name": "srs-regex-e8071294e76010b8",
@@ -3843,10 +3843,10 @@
             {
               "id": "metacubex-srs",
               "category": "geolocation-!cn",
-              "entries": 27084,
-              "added_entries": 27084,
+              "entries": 27085,
+              "added_entries": 27085,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-%21cn.srs",
-              "sha256": "7986daed8ffeba439857757ac5dd8ac32ea69f6ccf159fe38e1d860bcfa123dc"
+              "sha256": "db5cc7883b1652ab9b49843c6c2dd84c2eab8e6f4b118a329261ab0954f23335"
             }
           ],
           "source_mode": "first",
@@ -3854,16 +3854,16 @@
         },
         "geosite-geolocation-cn": {
           "status": "complete",
-          "rules": 8603,
+          "rules": 8605,
           "ruleset": "ruleset/geosite-geolocation-cn.list",
           "contributions": [
             {
               "id": "metacubex-srs",
               "category": "geolocation-cn",
-              "entries": 8600,
-              "added_entries": 8600,
+              "entries": 8602,
+              "added_entries": 8602,
               "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/geolocation-cn.srs",
-              "sha256": "383ef0ea36704a9620ae43b4d8b75f5205abaeedded58b34554536d8b9ccdebc"
+              "sha256": "890ea025d0e1a930a1c8102a4258312cd5cbc485e892ceb7791233de80f345aa"
             }
           ],
           "source_mode": "first",
@@ -4213,7 +4213,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 845,
+          "source_rules": 839,
           "skipped_rules": 26,
           "skipped": {
             "counts": {
@@ -4273,7 +4273,7 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 51,
+          "redundant_rules_removed": 45,
           "transformations": {
             "exact_domain_to_suffix": [
               "agent.xfyun.cn",
@@ -4284,6 +4284,8 @@
               "aicloud-fe.ydstatic.com",
               "aicode.clients.google.com",
               "aicode.clients6.google.com",
+              "aicode.googleapis.com",
+              "aida.googleapis.com",
               "aigc.s3.amazonaws.com",
               "aip.baidubce.com",
               "aisandbox-pa-webchannel.clients6.google.com",
@@ -4391,6 +4393,7 @@
               "frontier.jianying.com",
               "gateway.bingviz.microsoft.net",
               "gateway.bingviz.microsoftapp.net",
+              "geller-pa.googleapis.com",
               "geminiweb-pa.clients.google.com",
               "geminiweb-pa.clients6.google.com",
               "hunyuan.tencentcloudapi.com",
@@ -4403,6 +4406,7 @@
               "integrate.api.nvidia.com",
               "js.stripe.com",
               "kieai.redpandaai.co",
+              "labstailwind.pa.googleapis.com",
               "lf3-lv-buz.vlabstatic.com",
               "liblibai-online.liblib.cloud",
               "liblibai-web-static.liblib.cloud",
@@ -4447,6 +4451,7 @@
               "peiyinshenqi-1254161078.file.myqcloud.com",
               "ppl-ai-file-upload.s3.amazonaws.com",
               "pplx-res.cloudinary.com",
+              "proactivebackend-pa.googleapis.com",
               "production-copilot-host-austriaeast.webpubsub.azure.com",
               "production-copilot-host-centralus-02.webpubsub.azure.com",
               "production-copilot-host-centralus.webpubsub.azure.com",
@@ -4461,6 +4466,7 @@
               "qianfan.baidubce.com",
               "qncdn-file.zhaomi.cn",
               "qodercn-jb.oss-cn-hangzhou.aliyuncs.com",
+              "robinfrontend-pa.googleapis.com",
               "runway-static-assets.s3.amazonaws.com",
               "seko-resource.sensetime.com",
               "senseavatar.sensetime.com",
@@ -4581,8 +4587,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-all",
-              "entries": 811,
-              "added_entries": 591,
+              "entries": 815,
+              "added_entries": 585,
               "members": [
                 "302-ai",
                 "acp",
@@ -5426,7 +5432,7 @@
         },
         "geosite-ai-google": {
           "status": "complete",
-          "rules": 59,
+          "rules": 62,
           "files": [
             "anywhere/geosite-ai-google.arrs"
           ],
@@ -5436,7 +5442,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 62,
+          "source_rules": 65,
           "skipped_rules": 3,
           "skipped": {
             "counts": {
@@ -5463,11 +5469,16 @@
             "exact_domain_to_suffix": [
               "aicode.clients.google.com",
               "aicode.clients6.google.com",
+              "aicode.googleapis.com",
+              "aida.googleapis.com",
               "aisandbox-pa-webchannel.clients6.google.com",
+              "aisandbox-pa.googleapis.com",
               "alkalicore-pa.clients.google.com",
               "alkalicore-pa.clients6.google.com",
               "alkalimakersuite-pa.clients.google.com",
               "alkalimakersuite-pa.clients6.google.com",
+              "alkalimakersuiteapplets.pa.clients.google.com",
+              "alkalimakersuiteapplets.pa.clients6.google.com",
               "antigravity-pa.googleapis.com",
               "antigravity.googleapis.com",
               "antigravity.static.usercontent.goog",
@@ -5477,10 +5488,14 @@
               "cloudaicompanion.googleapis.com",
               "cloudcode-pa.googleapis.com",
               "daily-cloudcode-pa.googleapis.com",
+              "geller-pa.googleapis.com",
               "geminiweb-pa.clients.google.com",
               "geminiweb-pa.clients6.google.com",
+              "labstailwind.pa.googleapis.com",
               "notebooklm-pa.googleapis.com",
               "notebooklm.googleapis.com",
+              "proactivebackend-pa.googleapis.com",
+              "robinfrontend-pa.googleapis.com",
               "webchannel-alkalimakersuite-pa.clients.google.com",
               "webchannel-alkalimakersuite-pa.clients6.google.com"
             ]
@@ -5489,8 +5504,8 @@
             {
               "id": "vpsdance-ai",
               "category": "ai-google",
-              "entries": 62,
-              "added_entries": 62,
+              "entries": 65,
+              "added_entries": 65,
               "members": [
                 "google-ai"
               ]
@@ -6627,7 +6642,7 @@
         },
         "geosite-geolocation-!cn": {
           "status": "complete",
-          "rules": 26756,
+          "rules": 26757,
           "files": [
             "anywhere/geosite-geolocation-!cn.arrs"
           ],
@@ -6637,7 +6652,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 27153,
+          "source_rules": 27154,
           "skipped_rules": 151,
           "skipped": {
             "counts": {
@@ -6920,13 +6935,13 @@
             {
               "id": "metacubex",
               "category": "geolocation-!cn",
-              "entries": 27084,
-              "added_entries": 27084
+              "entries": 27085,
+              "added_entries": 27085
             },
             {
               "id": "loyalsoldier",
               "category": "geolocation-!cn",
-              "entries": 26905,
+              "entries": 26906,
               "added_entries": 69
             }
           ],
@@ -6935,7 +6950,7 @@
         },
         "geosite-geolocation-cn": {
           "status": "complete",
-          "rules": 8146,
+          "rules": 8148,
           "files": [
             "anywhere/geosite-geolocation-cn.arrs"
           ],
@@ -6945,7 +6960,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 8600,
+          "source_rules": 8602,
           "skipped_rules": 3,
           "skipped": {
             "counts": {
@@ -6990,13 +7005,13 @@
             {
               "id": "metacubex",
               "category": "geolocation-cn",
-              "entries": 8600,
-              "added_entries": 8600
+              "entries": 8602,
+              "added_entries": 8602
             },
             {
               "id": "loyalsoldier",
               "category": "geolocation-cn",
-              "entries": 8600,
+              "entries": 8602,
               "added_entries": 0
             }
           ],
@@ -7722,7 +7737,7 @@
             "icon-light",
             "icon-dark"
           ],
-          "source_rules": 553,
+          "source_rules": 547,
           "skipped_rules": 26,
           "skipped": {
             "counts": {
@@ -7782,13 +7797,15 @@
             }
           },
           "coverage": "partial",
-          "redundant_rules_removed": 42,
+          "redundant_rules_removed": 36,
           "transformations": {
             "exact_domain_to_suffix": [
               "ai-gateway.vercel.sh",
               "ai.developer.meta.com",
               "aicode.clients.google.com",
               "aicode.clients6.google.com",
+              "aicode.googleapis.com",
+              "aida.googleapis.com",
               "aigc.s3.amazonaws.com",
               "aisandbox-pa-webchannel.clients6.google.com",
               "alkalicore-pa.clients.google.com",
@@ -7855,6 +7872,7 @@
               "frontier-sg.capcut.com",
               "gateway.bingviz.microsoft.net",
               "gateway.bingviz.microsoftapp.net",
+              "geller-pa.googleapis.com",
               "geminiweb-pa.clients.google.com",
               "geminiweb-pa.clients6.google.com",
               "idetoolkits-hostedfiles.amazonaws.com",
@@ -7865,6 +7883,7 @@
               "integrate.api.nvidia.com",
               "js.stripe.com",
               "kieai.redpandaai.co",
+              "labstailwind.pa.googleapis.com",
               "llama.developer.meta.com",
               "location.microsoft.com",
               "northamerica-northeast1-texttospeech.googleapis.com",
@@ -7877,6 +7896,7 @@
               "p19-dreamina-sign-sg.ibyteimg.com",
               "ppl-ai-file-upload.s3.amazonaws.com",
               "pplx-res.cloudinary.com",
+              "proactivebackend-pa.googleapis.com",
               "production-copilot-host-austriaeast.webpubsub.azure.com",
               "production-copilot-host-centralus-02.webpubsub.azure.com",
               "production-copilot-host-centralus.webpubsub.azure.com",
@@ -7885,6 +7905,7 @@
               "production-copilot-host-westus3.webpubsub.azure.com",
               "production-copilot-host.webpubsub.azure.com",
               "q-developer-integration.us-east-1.api.aws",
+              "robinfrontend-pa.googleapis.com",
               "runway-static-assets.s3.amazonaws.com",
               "servd-anthropic-website.b-cdn.net",
               "setup.workos.com",
@@ -7926,8 +7947,8 @@
             {
               "id": "vpsdance-ai",
               "category": "category-ai-!cn",
-              "entries": 511,
-              "added_entries": 299,
+              "entries": 515,
+              "added_entries": 293,
               "members": [
                 "302-ai",
                 "acp",

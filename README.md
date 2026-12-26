@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: d3d191f65b432a44ccf4d939cdba266307a2feeec98b8fa497472e7ab947b5f5
+Source fingerprint: cc82ba5d0b877709eab57e28e65bbd5c21004184881af9f1bffd956c3ce81adf
 
 ## surge
 
@@ -138,7 +138,7 @@ token-plan.maas.qwencloudapi.com
 
 ### geosite-ai-all — domain expansion
 
-281 exact domains mapped to suffixes:
+287 exact domains mapped to suffixes:
 
 ```text
 agent.xfyun.cn
@@ -149,6 +149,8 @@ ai.zhaomi.cn
 aicloud-fe.ydstatic.com
 aicode.clients.google.com
 aicode.clients6.google.com
+aicode.googleapis.com
+aida.googleapis.com
 aigc.s3.amazonaws.com
 aip.baidubce.com
 aisandbox-pa-webchannel.clients6.google.com
@@ -256,6 +258,7 @@ frontier-sg.capcut.com
 frontier.jianying.com
 gateway.bingviz.microsoft.net
 gateway.bingviz.microsoftapp.net
+geller-pa.googleapis.com
 geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
 hunyuan.tencentcloudapi.com
@@ -268,6 +271,7 @@ img-1336283408.cos.accelerate.myqcloud.com
 integrate.api.nvidia.com
 js.stripe.com
 kieai.redpandaai.co
+labstailwind.pa.googleapis.com
 lf3-lv-buz.vlabstatic.com
 liblibai-online.liblib.cloud
 liblibai-web-static.liblib.cloud
@@ -312,6 +316,7 @@ peiyin.xunfei.cn
 peiyinshenqi-1254161078.file.myqcloud.com
 ppl-ai-file-upload.s3.amazonaws.com
 pplx-res.cloudinary.com
+proactivebackend-pa.googleapis.com
 production-copilot-host-austriaeast.webpubsub.azure.com
 production-copilot-host-centralus-02.webpubsub.azure.com
 production-copilot-host-centralus.webpubsub.azure.com
@@ -326,6 +331,7 @@ qcdn.zhaomi.cn
 qianfan.baidubce.com
 qncdn-file.zhaomi.cn
 qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+robinfrontend-pa.googleapis.com
 runway-static-assets.s3.amazonaws.com
 seko-resource.sensetime.com
 senseavatar.sensetime.com
@@ -746,16 +752,21 @@ webchannel-alkalimakersuite-pa.clients6.google.com
 
 ### geosite-ai-google — domain expansion
 
-22 exact domains mapped to suffixes:
+31 exact domains mapped to suffixes:
 
 ```text
 aicode.clients.google.com
 aicode.clients6.google.com
+aicode.googleapis.com
+aida.googleapis.com
 aisandbox-pa-webchannel.clients6.google.com
+aisandbox-pa.googleapis.com
 alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+alkalimakersuiteapplets.pa.clients.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
 antigravity.static.usercontent.goog
@@ -765,10 +776,14 @@ appsgenaiserver-pa.googleapis.com
 cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
+geller-pa.googleapis.com
 geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
+labstailwind.pa.googleapis.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
+proactivebackend-pa.googleapis.com
+robinfrontend-pa.googleapis.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 ```
@@ -1753,13 +1768,15 @@ yt3.googleusercontent.com
 
 ### geosite-ai-!cn — domain expansion
 
-123 exact domains mapped to suffixes:
+129 exact domains mapped to suffixes:
 
 ```text
 ai-gateway.vercel.sh
 ai.developer.meta.com
 aicode.clients.google.com
 aicode.clients6.google.com
+aicode.googleapis.com
+aida.googleapis.com
 aigc.s3.amazonaws.com
 aisandbox-pa-webchannel.clients6.google.com
 alkalicore-pa.clients.google.com
@@ -1826,6 +1843,7 @@ frontend-apps-multi-region.workos.com
 frontier-sg.capcut.com
 gateway.bingviz.microsoft.net
 gateway.bingviz.microsoftapp.net
+geller-pa.googleapis.com
 geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
 idetoolkits-hostedfiles.amazonaws.com
@@ -1836,6 +1854,7 @@ img-1336283408.cos.accelerate.myqcloud.com
 integrate.api.nvidia.com
 js.stripe.com
 kieai.redpandaai.co
+labstailwind.pa.googleapis.com
 llama.developer.meta.com
 location.microsoft.com
 northamerica-northeast1-texttospeech.googleapis.com
@@ -1848,6 +1867,7 @@ p16-seeyou-sg.ibyteimg.com
 p19-dreamina-sign-sg.ibyteimg.com
 ppl-ai-file-upload.s3.amazonaws.com
 pplx-res.cloudinary.com
+proactivebackend-pa.googleapis.com
 production-copilot-host-austriaeast.webpubsub.azure.com
 production-copilot-host-centralus-02.webpubsub.azure.com
 production-copilot-host-centralus.webpubsub.azure.com
@@ -1856,6 +1876,7 @@ production-copilot-host-westus.webpubsub.azure.com
 production-copilot-host-westus3.webpubsub.azure.com
 production-copilot-host.webpubsub.azure.com
 q-developer-integration.us-east-1.api.aws
+robinfrontend-pa.googleapis.com
 runway-static-assets.s3.amazonaws.com
 servd-anthropic-website.b-cdn.net
 setup.workos.com
@@ -1954,8 +1975,8 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-disney | metacubex-srs | 223 | 223 |
 | geoip-cn | geoip-cn-srs | 5404 | 5404 |
 | geoip-telegram | geoip-telegram-srs | 12 | 12 |
-| geosite-geolocation-!cn | metacubex-srs | 27084 | 27084 |
-| geosite-geolocation-cn | metacubex-srs | 8600 | 8600 |
+| geosite-geolocation-!cn | metacubex-srs | 27085 | 27085 |
+| geosite-geolocation-cn | metacubex-srs | 8602 | 8602 |
 | geosite-github | metacubex-srs | 64 | 64 |
 | geosite-google | metacubex-srs | 945 | 945 |
 | geosite-hbo | metacubex-srs | 65 | 65 |
