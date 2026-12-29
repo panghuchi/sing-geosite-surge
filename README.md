@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: c4dff3572cde258630d6eb989ca8f9fe263bf325faa3ec7240a52516baac4899
+Source fingerprint: 7b7f6cd1386d738cc2bb9436b79e63723a30cea57352039cb3e8915e5d853e02
 
 ## surge
 
@@ -36,10 +36,10 @@ SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Su
 | geoip-telegram | [ruleset/geoip-telegram.list](ruleset/geoip-telegram.list) | complete | geoip-telegram-srs (default) |
 | geosite-geolocation-!cn | [ruleset/geosite-geolocation-!cn.list](ruleset/geosite-geolocation-!cn.list) | complete (SCRIPT) | metacubex-srs (default) |
 | geosite-geolocation-cn | [ruleset/geosite-geolocation-cn.list](ruleset/geosite-geolocation-cn.list) | complete | metacubex-srs (default) |
-| geosite-github | [ruleset/geosite-github.list](ruleset/geosite-github.list), [domainset/geosite-github.txt](domainset/geosite-github.txt) | complete | metacubex-srs (default) |
+| geosite-github | [ruleset/geosite-github.list](ruleset/geosite-github.list) | complete (SCRIPT) | metacubex-srs (default) |
 | geosite-google | [ruleset/geosite-google.list](ruleset/geosite-google.list) | complete (SCRIPT) | metacubex-srs (default) |
 | geosite-hbo | [ruleset/geosite-hbo.list](ruleset/geosite-hbo.list), [domainset/geosite-hbo.txt](domainset/geosite-hbo.txt) | complete | metacubex-srs (default) |
-| geosite-microsoft | [ruleset/geosite-microsoft.list](ruleset/geosite-microsoft.list), [domainset/geosite-microsoft.txt](domainset/geosite-microsoft.txt) | complete | metacubex-srs (default) |
+| geosite-microsoft | [ruleset/geosite-microsoft.list](ruleset/geosite-microsoft.list) | complete (SCRIPT) | metacubex-srs (default) |
 | geosite-microsoft@cn | [ruleset/geosite-microsoft@cn.list](ruleset/geosite-microsoft@cn.list), [domainset/geosite-microsoft@cn.txt](domainset/geosite-microsoft@cn.txt) | complete | metacubex-srs (default) |
 | geosite-netflix | [ruleset/geosite-netflix.list](ruleset/geosite-netflix.list) | complete | metacubex-srs (default) |
 | geosite-paypal | [ruleset/geosite-paypal.list](ruleset/geosite-paypal.list), [domainset/geosite-paypal.txt](domainset/geosite-paypal.txt) | complete | metacubex-srs (default) |
@@ -53,7 +53,7 @@ SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Su
 
 ## anywhere
 
-Generated: 46; with skipped conditions: 13; incompatible (not published): 0.
+Generated: 46; with skipped conditions: 15; incompatible (not published): 0.
 
 Source mode: merge (union of configured sources).
 
@@ -91,12 +91,12 @@ Exact domains are mapped to suffixes (including subdomains). Unsupported conditi
 | geosite-disney | [anywhere/geosite-disney.arrs](anywhere/geosite-disney.arrs) | partial coverage (skipped 1) | metacubex, loyalsoldier (default) |
 | geoip-cn | [anywhere/geoip-cn.arrs](anywhere/geoip-cn.arrs) | complete | geoip-cn (default) |
 | geoip-telegram | [anywhere/geoip-telegram.arrs](anywhere/geoip-telegram.arrs) | complete | geoip-telegram (default) |
-| geosite-geolocation-!cn | [anywhere/geosite-geolocation-!cn.arrs](anywhere/geosite-geolocation-!cn.arrs) | partial coverage (skipped 151) | metacubex, loyalsoldier (default) |
+| geosite-geolocation-!cn | [anywhere/geosite-geolocation-!cn.arrs](anywhere/geosite-geolocation-!cn.arrs) | partial coverage (skipped 152) | metacubex, loyalsoldier (default) |
 | geosite-geolocation-cn | [anywhere/geosite-geolocation-cn.arrs](anywhere/geosite-geolocation-cn.arrs) | partial coverage (skipped 3) | metacubex, loyalsoldier (default) |
-| geosite-github | [anywhere/geosite-github.arrs](anywhere/geosite-github.arrs) | complete | metacubex, loyalsoldier (default) |
+| geosite-github | [anywhere/geosite-github.arrs](anywhere/geosite-github.arrs) | partial coverage (skipped 1) | metacubex, loyalsoldier (default) |
 | geosite-google | [anywhere/geosite-google.arrs](anywhere/geosite-google.arrs) | partial coverage (skipped 2) | metacubex, loyalsoldier (default) |
 | geosite-hbo | [anywhere/geosite-hbo.arrs](anywhere/geosite-hbo.arrs) | complete | metacubex, loyalsoldier (default) |
-| geosite-microsoft | [anywhere/geosite-microsoft.arrs](anywhere/geosite-microsoft.arrs) | complete | metacubex, loyalsoldier (default) |
+| geosite-microsoft | [anywhere/geosite-microsoft.arrs](anywhere/geosite-microsoft.arrs) | partial coverage (skipped 1) | metacubex, loyalsoldier (default) |
 | geosite-microsoft@cn | [anywhere/geosite-microsoft@cn.arrs](anywhere/geosite-microsoft@cn.arrs) | complete | metacubex, loyalsoldier (default) |
 | geosite-netflix | [anywhere/geosite-netflix.arrs](anywhere/geosite-netflix.arrs) | partial coverage (skipped 4) | metacubex, loyalsoldier (default) |
 | geosite-paypal | [anywhere/geosite-paypal.arrs](anywhere/geosite-paypal.arrs) | complete | metacubex, loyalsoldier (default) |
@@ -138,7 +138,7 @@ token-plan.maas.qwencloudapi.com
 
 ### geosite-ai-all — domain expansion
 
-287 exact domains mapped to suffixes:
+288 exact domains mapped to suffixes:
 
 ```text
 agent.xfyun.cn
@@ -353,6 +353,7 @@ sso.xfyun.cn
 static-oiioii-sg.hogiai.cn
 static-openstorage.xfyousheng.com
 static.aiquickdraw.com
+stitch.googleapis.com
 storage.googleapis.com
 sydney.bing.com
 tc-nj-backend-ms-pub-cdn.mobvoi.com
@@ -714,7 +715,7 @@ cursor
 
 ### geosite-ai-gemini — domain expansion
 
-31 exact domains mapped to suffixes:
+32 exact domains mapped to suffixes:
 
 ```text
 aicode.clients.google.com
@@ -746,13 +747,14 @@ notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
 proactivebackend-pa.googleapis.com
 robinfrontend-pa.googleapis.com
+stitch.googleapis.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 ```
 
 ### geosite-ai-google — domain expansion
 
-31 exact domains mapped to suffixes:
+32 exact domains mapped to suffixes:
 
 ```text
 aicode.clients.google.com
@@ -784,6 +786,7 @@ notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
 proactivebackend-pa.googleapis.com
 robinfrontend-pa.googleapis.com
+stitch.googleapis.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 ```
@@ -953,7 +956,7 @@ www.apple.com.edgekey.net.globalredir.akadns.net
 
 ### geosite-apple@cn — domain expansion
 
-242 exact domains mapped to suffixes:
+243 exact domains mapped to suffixes:
 
 ```text
 a1.mzstatic.com
@@ -1030,6 +1033,7 @@ cstat.apple.com
 cstat.cdn-apple.com
 dd-cdn.origin-apple.com.akadns.net
 dejavu.apple.com
+device-config.pcms.apple.com
 devimages-cdn.apple.com
 devstreaming-cdn.apple.com
 discussionschinese.apple.com
@@ -1357,9 +1361,9 @@ zftksc.launches.appsflyersdk.com
 
 ### geosite-geolocation-!cn — skipped conditions
 
-Partial coverage: 151 unsupported conditions omitted.
+Partial coverage: 152 unsupported conditions omitted.
 
-#### domain_regex (151)
+#### domain_regex (152)
 
 ```text
 (^|\.)13mei[5-7]\.buzz$
@@ -1513,6 +1517,7 @@ Partial coverage: 151 unsupported conditions omitted.
 ^epicgames-download\d\.akamaized\.net$
 ^ewcdn[0-9]+\.nowe\.com$
 ^hses[1-7]?\.akamaized\.net$
+^productionresultssa\d+\.blob\.core\.windows\.net$
 ```
 
 ### geosite-geolocation-cn — domain expansion
@@ -1584,6 +1589,16 @@ productionresultssa8.blob.core.windows.net
 productionresultssa9.blob.core.windows.net
 ```
 
+### geosite-github — skipped conditions
+
+Partial coverage: 1 unsupported conditions omitted.
+
+#### domain_regex (1)
+
+```text
+^productionresultssa\d+\.blob\.core\.windows\.net$
+```
+
 ### geosite-google — domain expansion
 
 19 exact domains mapped to suffixes:
@@ -1643,6 +1658,16 @@ statics-marketingsites-eas-ms-com.akamaized.net
 statics-marketingsites-eus-ms-com.akamaized.net
 statics-marketingsites-wcus-ms-com.akamaized.net
 vsmarketplacebadge.apphb.com
+```
+
+### geosite-microsoft — skipped conditions
+
+Partial coverage: 1 unsupported conditions omitted.
+
+#### domain_regex (1)
+
+```text
+^productionresultssa\d+\.blob\.core\.windows\.net$
 ```
 
 ### geosite-microsoft@cn — domain expansion
@@ -1760,15 +1785,21 @@ xz.pphimalayanrt.com
 
 ### geosite-youtube — domain expansion
 
-1 exact domains mapped to suffixes:
+7 exact domains mapped to suffixes:
 
 ```text
+jnn-pa.googleapis.com
+wide-youtube.l.google.com
+youtube-ui.l.google.com
+youtube.googleapis.com
+youtubeembeddedplayer.googleapis.com
+youtubei.googleapis.com
 yt3.googleusercontent.com
 ```
 
 ### geosite-ai-!cn — domain expansion
 
-129 exact domains mapped to suffixes:
+130 exact domains mapped to suffixes:
 
 ```text
 ai-gateway.vercel.sh
@@ -1886,6 +1917,7 @@ speech.azure.us
 speech.microsoft.com
 static-oiioii-sg.hogiai.cn
 static.aiquickdraw.com
+stitch.googleapis.com
 storage.googleapis.com
 sydney.bing.com
 tempfile.aiquickdraw.com
@@ -1953,15 +1985,15 @@ Counts are canonical rule atoms, not newly covered hostnames.
 
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
-| geosite-ai-all | metacubex-srs | 408 | 408 |
+| geosite-ai-all | metacubex-srs | 410 | 410 |
 | geosite-ai-anthropic | metacubex-srs | 21 | 21 |
 | geosite-ai-bytedance | metacubex-srs | 40 | 40 |
 | geosite-ai-cn | metacubex-srs | 140 | 140 |
 | geosite-ai-cursor | metacubex-srs | 5 | 5 |
 | geosite-ai-deepseek | metacubex-srs | 2 | 2 |
 | geosite-ai-doubao | metacubex-srs | 33 | 33 |
-| geosite-ai-gemini | metacubex-srs | 61 | 61 |
-| geosite-ai-google | metacubex-srs | 61 | 61 |
+| geosite-ai-gemini | metacubex-srs | 63 | 63 |
+| geosite-ai-google | metacubex-srs | 63 | 63 |
 | geosite-ai-grok | metacubex-srs | 5 | 5 |
 | geosite-ai-meta | metacubex-srs | 8 | 8 |
 | geosite-ai-openai | metacubex-srs | 30 | 30 |
@@ -1969,18 +2001,18 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-ai-ru | metacubex-srs | 14 | 14 |
 | geosite-ai-windsurf | metacubex-srs | 4 | 4 |
 | geosite-ai-xiaomi | metacubex-srs | 5 | 5 |
-| geosite-apple | metacubex-srs | 1667 | 1667 |
-| geosite-apple@cn | metacubex-srs | 304 | 304 |
+| geosite-apple | metacubex-srs | 1668 | 1668 |
+| geosite-apple@cn | metacubex-srs | 305 | 305 |
 | geosite-cn | metacubex-srs | 108631 | 108631 |
 | geosite-disney | metacubex-srs | 223 | 223 |
 | geoip-cn | geoip-cn-srs | 5404 | 5404 |
 | geoip-telegram | geoip-telegram-srs | 12 | 12 |
-| geosite-geolocation-!cn | metacubex-srs | 27121 | 27121 |
+| geosite-geolocation-!cn | metacubex-srs | 27140 | 27140 |
 | geosite-geolocation-cn | metacubex-srs | 8602 | 8602 |
-| geosite-github | metacubex-srs | 64 | 64 |
-| geosite-google | metacubex-srs | 945 | 945 |
+| geosite-github | metacubex-srs | 45 | 45 |
+| geosite-google | metacubex-srs | 959 | 959 |
 | geosite-hbo | metacubex-srs | 65 | 65 |
-| geosite-microsoft | metacubex-srs | 713 | 713 |
+| geosite-microsoft | metacubex-srs | 714 | 714 |
 | geosite-microsoft@cn | metacubex-srs | 189 | 189 |
 | geosite-netflix | metacubex-srs | 28 | 28 |
 | geosite-paypal | metacubex-srs | 245 | 245 |
@@ -1988,6 +2020,6 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-reddit | metacubex-srs | 13 | 13 |
 | geosite-steam | metacubex-srs | 61 | 61 |
 | geosite-steam@cn | metacubex-srs | 17 | 17 |
-| geosite-telegram | metacubex-srs | 21 | 21 |
-| geosite-youtube | metacubex-srs | 179 | 179 |
-| geosite-ai-!cn | metacubex-srs | 254 | 254 |
+| geosite-telegram | metacubex-srs | 22 | 22 |
+| geosite-youtube | metacubex-srs | 194 | 194 |
+| geosite-ai-!cn | metacubex-srs | 256 | 256 |

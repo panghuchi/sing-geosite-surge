@@ -5,5 +5,7 @@
 srs-regex-4755eea1712abbf7 = type=rule,script-path=https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules/scripts/srs-regex-4755eea1712abbf7.js,script-update-interval=86400,engine=jsc
 srs-regex-245c8575054aa1d4 = type=rule,script-path=https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules/scripts/srs-regex-245c8575054aa1d4.js,script-update-interval=86400,engine=jsc
 srs-regex-e8071294e76010b8 = type=rule,script-path=https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules/scripts/srs-regex-e8071294e76010b8.js,script-update-interval=86400,engine=jsc
+srs-regex-4060b9a0d5e615b3 = type=rule,script-path=https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules/scripts/srs-regex-4060b9a0d5e615b3.js,script-update-interval=86400,engine=jsc
 srs-regex-c655c4ba98a68fbf = type=rule,script-path=https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules/scripts/srs-regex-c655c4ba98a68fbf.js,script-update-interval=86400,engine=jsc
+srs-regex-1fa9830f2ad622c3 = type=rule,script-path=https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules/scripts/srs-regex-1fa9830f2ad622c3.js,script-update-interval=86400,engine=jsc
 srs-regex-5c16223b7bda31c8 = type=rule,script-path=https://raw.githubusercontent.com/panghuchi/sing-geosite-surge/rules/scripts/srs-regex-5c16223b7bda31c8.js,script-update-interval=86400,engine=jsc
