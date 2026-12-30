@@ -69,6 +69,18 @@
       ]
     },
     {
+      "id": "metacubex-meta-srs",
+      "format": "sing-box-srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/meta.srs",
+      "targets": {
+        "meta": "meta"
+      },
+      "outputs": [
+        "surge",
+        "anywhere"
+      ]
+    },
+    {
       "id": "geoip-telegram-srs",
       "format": "sing-box-srs",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.srs",
@@ -726,6 +738,11 @@
       },
       "geosite-ai-grok": {
         "name": "Grok"
+      },
+      "geosite-meta": {
+        "name": "Meta",
+        "icon_light": "assets/icons/meta.png",
+        "icon_dark": "assets/icons/meta.png"
       }
     },
     "notices": {

@@ -62,6 +62,8 @@ AI 输出三个总集和配置选中的厂商集，不按用途重复分类：
 
 常用 AI 服务可单独分流：Gemini 用 `geosite-ai-gemini`（MetaCubeX `google-gemini`），Grok 用 `geosite-ai-grok`（MetaCubeX `xai`）。ChatGPT、Meta Muse 和 Cursor 分别沿用 `geosite-ai-openai`、`geosite-ai-meta` 和 `geosite-ai-cursor`，这三份在 Surge 使用 MetaCubeX SRS，在 Anywhere 使用 VPSDance 的对应厂商分类。
 
+Meta 旗下服务可以用独立的 `geosite-meta` 分流。Surge 和 Anywhere 均读取 MetaCubeX 的 `meta.srs`，覆盖 Facebook、Instagram、WhatsApp、Threads 等服务。只分流 Muse 和 Meta AI 时，继续使用 `geosite-ai-meta`。
+
 ## 设计与来源
 
 ```text
