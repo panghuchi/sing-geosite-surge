@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: 7b7f6cd1386d738cc2bb9436b79e63723a30cea57352039cb3e8915e5d853e02
+Source fingerprint: 0c348b6a02d9a3b98411f73b358d0ccb8e998f2cf2ffde4f965d2ecaa6d7c36a
 
 ## surge
 
@@ -62,7 +62,7 @@ Exact domains are mapped to suffixes (including subdomains). Unsupported conditi
 | Category | Files | Status | Sources |
 | --- | --- | --- | --- |
 | geosite-ai-alibaba | [anywhere/geosite-ai-alibaba.arrs](anywhere/geosite-ai-alibaba.arrs) | complete | vpsdance-ai (default) |
-| geosite-ai-all | [anywhere/geosite-ai-all.arrs](anywhere/geosite-ai-all.arrs) | partial coverage (skipped 26) | metacubex, loyalsoldier, vpsdance-ai (default) |
+| geosite-ai-all | [anywhere/geosite-ai-all.arrs](anywhere/geosite-ai-all.arrs) | partial coverage (skipped 28) | metacubex, loyalsoldier, vpsdance-ai (default) |
 | geosite-ai-amazon | [anywhere/geosite-ai-amazon.arrs](anywhere/geosite-ai-amazon.arrs) | complete | vpsdance-ai (default) |
 | geosite-ai-anthropic | [anywhere/geosite-ai-anthropic.arrs](anywhere/geosite-ai-anthropic.arrs) | partial coverage (skipped 6) | metacubex, vpsdance-ai (default) |
 | geosite-ai-baidu | [anywhere/geosite-ai-baidu.arrs](anywhere/geosite-ai-baidu.arrs) | complete | vpsdance-ai (default) |
@@ -71,7 +71,7 @@ Exact domains are mapped to suffixes (including subdomains). Unsupported conditi
 | geosite-ai-cursor | [anywhere/geosite-ai-cursor.arrs](anywhere/geosite-ai-cursor.arrs) | partial coverage (skipped 3) | vpsdance-ai (default) |
 | geosite-ai-deepseek | [anywhere/geosite-ai-deepseek.arrs](anywhere/geosite-ai-deepseek.arrs) | complete | vpsdance-ai (default) |
 | geosite-ai-gemini | [anywhere/geosite-ai-gemini.arrs](anywhere/geosite-ai-gemini.arrs) | complete | metacubex (default) |
-| geosite-ai-google | [anywhere/geosite-ai-google.arrs](anywhere/geosite-ai-google.arrs) | partial coverage (skipped 3) | vpsdance-ai (default) |
+| geosite-ai-google | [anywhere/geosite-ai-google.arrs](anywhere/geosite-ai-google.arrs) | partial coverage (skipped 5) | vpsdance-ai (default) |
 | geosite-ai-grok | [anywhere/geosite-ai-grok.arrs](anywhere/geosite-ai-grok.arrs) | complete | metacubex (default) |
 | geosite-ai-meta | [anywhere/geosite-ai-meta.arrs](anywhere/geosite-ai-meta.arrs) | complete | vpsdance-ai (default) |
 | geosite-ai-microsoft | [anywhere/geosite-ai-microsoft.arrs](anywhere/geosite-ai-microsoft.arrs) | complete | vpsdance-ai (default) |
@@ -106,7 +106,7 @@ Exact domains are mapped to suffixes (including subdomains). Unsupported conditi
 | geosite-steam@cn | [anywhere/geosite-steam@cn.arrs](anywhere/geosite-steam@cn.arrs) | complete | metacubex, loyalsoldier (default) |
 | geosite-telegram | [anywhere/geosite-telegram.arrs](anywhere/geosite-telegram.arrs) | complete | metacubex, loyalsoldier (default) |
 | geosite-youtube | [anywhere/geosite-youtube.arrs](anywhere/geosite-youtube.arrs) | complete | metacubex, loyalsoldier (default) |
-| geosite-ai-!cn | [anywhere/geosite-ai-!cn.arrs](anywhere/geosite-ai-!cn.arrs) | partial coverage (skipped 26) | metacubex, loyalsoldier, vpsdance-ai (default) |
+| geosite-ai-!cn | [anywhere/geosite-ai-!cn.arrs](anywhere/geosite-ai-!cn.arrs) | partial coverage (skipped 28) | metacubex, loyalsoldier, vpsdance-ai (default) |
 
 ### geosite-ai-alibaba — domain expansion
 
@@ -138,7 +138,7 @@ token-plan.maas.qwencloudapi.com
 
 ### geosite-ai-all — domain expansion
 
-288 exact domains mapped to suffixes:
+291 exact domains mapped to suffixes:
 
 ```text
 agent.xfyun.cn
@@ -163,6 +163,7 @@ alkalimakersuiteapplets.pa.clients6.google.com
 anthropic-com.ghost.io
 anthropic.auth0.com
 anthropic.com.cdn.cloudflare.net
+antigravity-cli-auto-updater-974169037036.us-central1.run.app
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
 antigravity.static.usercontent.goog
@@ -269,10 +270,12 @@ images.higgs.ai
 images.workoscdn.com
 img-1336283408.cos.accelerate.myqcloud.com
 integrate.api.nvidia.com
+jetski-webchannel.googleapis.com
 js.stripe.com
 kieai.redpandaai.co
 labstailwind.pa.googleapis.com
 lf3-lv-buz.vlabstatic.com
+lh3.googleusercontent.com
 liblibai-online.liblib.cloud
 liblibai-web-static.liblib.cloud
 llama.developer.meta.com
@@ -433,7 +436,7 @@ yiyan.baidu.com
 
 ### geosite-ai-all — skipped conditions
 
-Partial coverage: 26 unsupported conditions omitted.
+Partial coverage: 28 unsupported conditions omitted.
 
 #### domain_regex (1)
 
@@ -448,7 +451,7 @@ Partial coverage: 26 unsupported conditions omitted.
 401518
 ```
 
-#### process_name (23)
+#### process_name (25)
 
 ```text
 Antigravity
@@ -465,6 +468,8 @@ Cursor
 Cursor.exe
 Windsurf
 Windsurf.exe
+agy
+agy.exe
 antigravity
 augment
 chatgpt
@@ -754,7 +759,7 @@ webchannel-alkalimakersuite-pa.clients6.google.com
 
 ### geosite-ai-google — domain expansion
 
-32 exact domains mapped to suffixes:
+35 exact domains mapped to suffixes:
 
 ```text
 aicode.clients.google.com
@@ -769,6 +774,7 @@ alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 alkalimakersuiteapplets.pa.clients.google.com
 alkalimakersuiteapplets.pa.clients6.google.com
+antigravity-cli-auto-updater-974169037036.us-central1.run.app
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
 antigravity.static.usercontent.goog
@@ -781,7 +787,9 @@ daily-cloudcode-pa.googleapis.com
 geller-pa.googleapis.com
 geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
+jetski-webchannel.googleapis.com
 labstailwind.pa.googleapis.com
+lh3.googleusercontent.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
 proactivebackend-pa.googleapis.com
@@ -793,13 +801,15 @@ webchannel-alkalimakersuite-pa.clients6.google.com
 
 ### geosite-ai-google — skipped conditions
 
-Partial coverage: 3 unsupported conditions omitted.
+Partial coverage: 5 unsupported conditions omitted.
 
-#### process_name (3)
+#### process_name (5)
 
 ```text
 Antigravity
 Antigravity.exe
+agy
+agy.exe
 antigravity
 ```
 
@@ -1555,7 +1565,7 @@ Partial coverage: 3 unsupported conditions omitted.
 
 ### geosite-github — domain expansion
 
-29 exact domains mapped to suffixes:
+9 exact domains mapped to suffixes:
 
 ```text
 copilotprodattachments.blob.core.windows.net
@@ -1567,26 +1577,6 @@ github-production-repository-image-32fea6.s3.amazonaws.com
 github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 github-production-user-asset-6210df.s3.amazonaws.com
 production-copilot-host-westus.webpubsub.azure.com
-productionresultssa0.blob.core.windows.net
-productionresultssa1.blob.core.windows.net
-productionresultssa10.blob.core.windows.net
-productionresultssa11.blob.core.windows.net
-productionresultssa12.blob.core.windows.net
-productionresultssa13.blob.core.windows.net
-productionresultssa14.blob.core.windows.net
-productionresultssa15.blob.core.windows.net
-productionresultssa16.blob.core.windows.net
-productionresultssa17.blob.core.windows.net
-productionresultssa18.blob.core.windows.net
-productionresultssa19.blob.core.windows.net
-productionresultssa2.blob.core.windows.net
-productionresultssa3.blob.core.windows.net
-productionresultssa4.blob.core.windows.net
-productionresultssa5.blob.core.windows.net
-productionresultssa6.blob.core.windows.net
-productionresultssa7.blob.core.windows.net
-productionresultssa8.blob.core.windows.net
-productionresultssa9.blob.core.windows.net
 ```
 
 ### geosite-github — skipped conditions
@@ -1634,6 +1624,14 @@ Partial coverage: 2 unsupported conditions omitted.
 ```text
 ^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
 ^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
+```
+
+### geosite-hbo — domain expansion
+
+1 exact domains mapped to suffixes:
+
+```text
+d1mgq2hv32qvw2.cloudfront.net
 ```
 
 ### geosite-microsoft — domain expansion
@@ -1799,7 +1797,7 @@ yt3.googleusercontent.com
 
 ### geosite-ai-!cn — domain expansion
 
-130 exact domains mapped to suffixes:
+133 exact domains mapped to suffixes:
 
 ```text
 ai-gateway.vercel.sh
@@ -1819,6 +1817,7 @@ alkalimakersuiteapplets.pa.clients6.google.com
 anthropic-com.ghost.io
 anthropic.auth0.com
 anthropic.com.cdn.cloudflare.net
+antigravity-cli-auto-updater-974169037036.us-central1.run.app
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
 antigravity.static.usercontent.goog
@@ -1883,9 +1882,11 @@ images.higgs.ai
 images.workoscdn.com
 img-1336283408.cos.accelerate.myqcloud.com
 integrate.api.nvidia.com
+jetski-webchannel.googleapis.com
 js.stripe.com
 kieai.redpandaai.co
 labstailwind.pa.googleapis.com
+lh3.googleusercontent.com
 llama.developer.meta.com
 location.microsoft.com
 northamerica-northeast1-texttospeech.googleapis.com
@@ -1936,7 +1937,7 @@ www.clawhub.com
 
 ### geosite-ai-!cn — skipped conditions
 
-Partial coverage: 26 unsupported conditions omitted.
+Partial coverage: 28 unsupported conditions omitted.
 
 #### domain_regex (1)
 
@@ -1951,7 +1952,7 @@ Partial coverage: 26 unsupported conditions omitted.
 401518
 ```
 
-#### process_name (23)
+#### process_name (25)
 
 ```text
 Antigravity
@@ -1968,6 +1969,8 @@ Cursor
 Cursor.exe
 Windsurf
 Windsurf.exe
+agy
+agy.exe
 antigravity
 augment
 chatgpt
@@ -1985,15 +1988,15 @@ Counts are canonical rule atoms, not newly covered hostnames.
 
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
-| geosite-ai-all | metacubex-srs | 410 | 410 |
+| geosite-ai-all | metacubex-srs | 418 | 418 |
 | geosite-ai-anthropic | metacubex-srs | 21 | 21 |
-| geosite-ai-bytedance | metacubex-srs | 40 | 40 |
-| geosite-ai-cn | metacubex-srs | 140 | 140 |
+| geosite-ai-bytedance | metacubex-srs | 41 | 41 |
+| geosite-ai-cn | metacubex-srs | 147 | 147 |
 | geosite-ai-cursor | metacubex-srs | 5 | 5 |
 | geosite-ai-deepseek | metacubex-srs | 2 | 2 |
-| geosite-ai-doubao | metacubex-srs | 33 | 33 |
-| geosite-ai-gemini | metacubex-srs | 63 | 63 |
-| geosite-ai-google | metacubex-srs | 63 | 63 |
+| geosite-ai-doubao | metacubex-srs | 34 | 34 |
+| geosite-ai-gemini | metacubex-srs | 64 | 64 |
+| geosite-ai-google | metacubex-srs | 64 | 64 |
 | geosite-ai-grok | metacubex-srs | 5 | 5 |
 | geosite-ai-meta | metacubex-srs | 8 | 8 |
 | geosite-ai-openai | metacubex-srs | 30 | 30 |
@@ -2003,16 +2006,16 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-ai-xiaomi | metacubex-srs | 5 | 5 |
 | geosite-apple | metacubex-srs | 1668 | 1668 |
 | geosite-apple@cn | metacubex-srs | 305 | 305 |
-| geosite-cn | metacubex-srs | 108631 | 108631 |
+| geosite-cn | metacubex-srs | 108646 | 108646 |
 | geosite-disney | metacubex-srs | 223 | 223 |
 | geoip-cn | geoip-cn-srs | 5404 | 5404 |
 | geoip-telegram | geoip-telegram-srs | 12 | 12 |
-| geosite-geolocation-!cn | metacubex-srs | 27140 | 27140 |
-| geosite-geolocation-cn | metacubex-srs | 8602 | 8602 |
+| geosite-geolocation-!cn | metacubex-srs | 27151 | 27151 |
+| geosite-geolocation-cn | metacubex-srs | 8631 | 8631 |
 | geosite-github | metacubex-srs | 45 | 45 |
-| geosite-google | metacubex-srs | 959 | 959 |
-| geosite-hbo | metacubex-srs | 65 | 65 |
-| geosite-microsoft | metacubex-srs | 714 | 714 |
+| geosite-google | metacubex-srs | 960 | 960 |
+| geosite-hbo | metacubex-srs | 66 | 66 |
+| geosite-microsoft | metacubex-srs | 715 | 715 |
 | geosite-microsoft@cn | metacubex-srs | 189 | 189 |
 | geosite-netflix | metacubex-srs | 28 | 28 |
 | geosite-paypal | metacubex-srs | 245 | 245 |
@@ -2022,4 +2025,4 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-steam@cn | metacubex-srs | 17 | 17 |
 | geosite-telegram | metacubex-srs | 22 | 22 |
 | geosite-youtube | metacubex-srs | 194 | 194 |
-| geosite-ai-!cn | metacubex-srs | 256 | 256 |
+| geosite-ai-!cn | metacubex-srs | 257 | 257 |
