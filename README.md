@@ -1,10 +1,10 @@
 # Conversion report
 
-Source fingerprint: 0c348b6a02d9a3b98411f73b358d0ccb8e998f2cf2ffde4f965d2ecaa6d7c36a
+Source fingerprint: 57485458523482f2279bae0921f0e481b0f4e17dc65f80a1ad030774916866f8
 
 ## surge
 
-Generated: 38; with skipped conditions: 0; incompatible (not published): 0.
+Generated: 39; with skipped conditions: 0; incompatible (not published): 0.
 
 Source mode: first (first available source only).
 
@@ -39,6 +39,7 @@ SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Su
 | geosite-github | [ruleset/geosite-github.list](ruleset/geosite-github.list) | complete (SCRIPT) | metacubex-srs (default) |
 | geosite-google | [ruleset/geosite-google.list](ruleset/geosite-google.list) | complete (SCRIPT) | metacubex-srs (default) |
 | geosite-hbo | [ruleset/geosite-hbo.list](ruleset/geosite-hbo.list), [domainset/geosite-hbo.txt](domainset/geosite-hbo.txt) | complete | metacubex-srs (default) |
+| geosite-meta | [ruleset/geosite-meta.list](ruleset/geosite-meta.list), [domainset/geosite-meta.txt](domainset/geosite-meta.txt) | complete | metacubex-meta-srs (default) |
 | geosite-microsoft | [ruleset/geosite-microsoft.list](ruleset/geosite-microsoft.list) | complete (SCRIPT) | metacubex-srs (default) |
 | geosite-microsoft@cn | [ruleset/geosite-microsoft@cn.list](ruleset/geosite-microsoft@cn.list), [domainset/geosite-microsoft@cn.txt](domainset/geosite-microsoft@cn.txt) | complete | metacubex-srs (default) |
 | geosite-netflix | [ruleset/geosite-netflix.list](ruleset/geosite-netflix.list) | complete | metacubex-srs (default) |
@@ -53,7 +54,7 @@ SCRIPT categories require [Regex Support](regex-support.sgmodule) and enabled Su
 
 ## anywhere
 
-Generated: 46; with skipped conditions: 15; incompatible (not published): 0.
+Generated: 47; with skipped conditions: 15; incompatible (not published): 0.
 
 Source mode: merge (union of configured sources).
 
@@ -96,6 +97,7 @@ Exact domains are mapped to suffixes (including subdomains). Unsupported conditi
 | geosite-github | [anywhere/geosite-github.arrs](anywhere/geosite-github.arrs) | partial coverage (skipped 1) | metacubex, loyalsoldier (default) |
 | geosite-google | [anywhere/geosite-google.arrs](anywhere/geosite-google.arrs) | partial coverage (skipped 2) | metacubex, loyalsoldier (default) |
 | geosite-hbo | [anywhere/geosite-hbo.arrs](anywhere/geosite-hbo.arrs) | complete | metacubex, loyalsoldier (default) |
+| geosite-meta | [anywhere/geosite-meta.arrs](anywhere/geosite-meta.arrs) | complete | metacubex-meta-srs (default) |
 | geosite-microsoft | [anywhere/geosite-microsoft.arrs](anywhere/geosite-microsoft.arrs) | partial coverage (skipped 1) | metacubex, loyalsoldier (default) |
 | geosite-microsoft@cn | [anywhere/geosite-microsoft@cn.arrs](anywhere/geosite-microsoft@cn.arrs) | complete | metacubex, loyalsoldier (default) |
 | geosite-netflix | [anywhere/geosite-netflix.arrs](anywhere/geosite-netflix.arrs) | partial coverage (skipped 4) | metacubex, loyalsoldier (default) |
@@ -1634,6 +1636,14 @@ Partial coverage: 2 unsupported conditions omitted.
 d1mgq2hv32qvw2.cloudfront.net
 ```
 
+### geosite-meta — domain expansion
+
+1 exact domains mapped to suffixes:
+
+```text
+fbcdn-a.akamaihd.net
+```
+
 ### geosite-microsoft — domain expansion
 
 17 exact domains mapped to suffixes:
@@ -2015,6 +2025,7 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-github | metacubex-srs | 45 | 45 |
 | geosite-google | metacubex-srs | 960 | 960 |
 | geosite-hbo | metacubex-srs | 66 | 66 |
+| geosite-meta | metacubex-meta-srs | 556 | 556 |
 | geosite-microsoft | metacubex-srs | 715 | 715 |
 | geosite-microsoft@cn | metacubex-srs | 189 | 189 |
 | geosite-netflix | metacubex-srs | 28 | 28 |

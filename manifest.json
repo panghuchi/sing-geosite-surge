@@ -1,8 +1,8 @@
 {
   "upstream": "config.json",
-  "upstream_revision": "0c348b6a02d9a3b98411f73b358d0ccb8e998f2cf2ffde4f965d2ecaa6d7c36a",
+  "upstream_revision": "57485458523482f2279bae0921f0e481b0f4e17dc65f80a1ad030774916866f8",
   "decoder": "sing-box version 1.14.4",
-  "complete": 38,
+  "complete": 39,
   "unsupported": 0,
   "sources": [
     {
@@ -162,6 +162,23 @@
           "ai-doubao"
         ]
       }
+    },
+    {
+      "id": "metacubex-meta-srs",
+      "url_template": null,
+      "files": {
+        "meta": {
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/meta.srs",
+          "sha256": "767af345a3490792fe7257c16a670498f9c0ecd25af9c040d11725dc6202af9c"
+        }
+      },
+      "missing_categories": [],
+      "publish": true,
+      "outputs": [
+        "surge",
+        "anywhere"
+      ],
+      "members": {}
     },
     {
       "id": "geoip-telegram-srs",
@@ -3209,6 +3226,24 @@
       "source_mode": "first",
       "source_selection": "default"
     },
+    "geosite-meta": {
+      "status": "complete",
+      "rules": 556,
+      "ruleset": "ruleset/geosite-meta.list",
+      "domainset": "domainset/geosite-meta.txt",
+      "contributions": [
+        {
+          "id": "metacubex-meta-srs",
+          "category": "meta",
+          "entries": 556,
+          "added_entries": 556,
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/meta.srs",
+          "sha256": "767af345a3490792fe7257c16a670498f9c0ecd25af9c040d11725dc6202af9c"
+        }
+      ],
+      "source_mode": "first",
+      "source_selection": "default"
+    },
     "geosite-microsoft": {
       "status": "complete",
       "rules": 715,
@@ -3422,7 +3457,7 @@
     "surge": {
       "mode": "native",
       "source_mode": "first",
-      "complete": 38,
+      "complete": 39,
       "unsupported": 0,
       "with_skipped": 0,
       "categories": {
@@ -3946,6 +3981,24 @@
           "source_mode": "first",
           "source_selection": "default"
         },
+        "geosite-meta": {
+          "status": "complete",
+          "rules": 556,
+          "ruleset": "ruleset/geosite-meta.list",
+          "domainset": "domainset/geosite-meta.txt",
+          "contributions": [
+            {
+              "id": "metacubex-meta-srs",
+              "category": "meta",
+              "entries": 556,
+              "added_entries": 556,
+              "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/meta.srs",
+              "sha256": "767af345a3490792fe7257c16a670498f9c0ecd25af9c040d11725dc6202af9c"
+            }
+          ],
+          "source_mode": "first",
+          "source_selection": "default"
+        },
         "geosite-microsoft": {
           "status": "complete",
           "rules": 715,
@@ -4159,7 +4212,7 @@
     "anywhere": {
       "mode": "domain-suffix",
       "source_mode": "merge",
-      "complete": 46,
+      "complete": 47,
       "unsupported": 0,
       "with_skipped": 15,
       "categories": {
@@ -7229,6 +7282,45 @@
               "category": "hbo",
               "entries": 66,
               "added_entries": 0
+            }
+          ],
+          "source_mode": "merge",
+          "source_selection": "default"
+        },
+        "geosite-meta": {
+          "status": "complete",
+          "rules": 552,
+          "files": [
+            "anywhere/geosite-meta.arrs"
+          ],
+          "parts": 1,
+          "display_name": "Meta",
+          "icons": [
+            "icon-light",
+            "icon-dark"
+          ],
+          "source_rules": 556,
+          "skipped_rules": 0,
+          "skipped": {
+            "counts": {},
+            "values": {},
+            "examples": {}
+          },
+          "coverage": "complete",
+          "redundant_rules_removed": 4,
+          "transformations": {
+            "exact_domain_to_suffix": [
+              "fbcdn-a.akamaihd.net"
+            ]
+          },
+          "contributions": [
+            {
+              "id": "metacubex-meta-srs",
+              "category": "meta",
+              "entries": 556,
+              "added_entries": 556,
+              "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/meta.srs",
+              "sha256": "767af345a3490792fe7257c16a670498f9c0ecd25af9c040d11725dc6202af9c"
             }
           ],
           "source_mode": "merge",
