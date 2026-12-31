@@ -12,6 +12,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 1, 2607:6bc0::/32
 2, 302.ai
 2, abtestvm-sg.bytedance.com
+2, acestudio.ai
 2, agent.xfyun.cn
 2, agentclientprotocol.com
 2, ai-gateway.vercel.sh
@@ -37,6 +38,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, aisandbox-pa.googleapis.com
 2, aistudio.google.com
 2, aiva.ai
+2, akool.com
 2, alkalicore-pa.clients.google.com
 2, alkalicore-pa.clients6.google.com
 2, alkalimakersuite-pa.clients.google.com
@@ -77,6 +79,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, appsgenaiserver-pa.clients.google.com
 2, appsgenaiserver-pa.clients6.google.com
 2, appsgenaiserver-pa.googleapis.com
+2, arcads.ai
 2, arena.ai
 2, ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
 2, ark-acg-cn-beijing.tos-cn-beijing.volces.com
@@ -86,6 +89,8 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
 2, ark.ap-southeast.bytepluses.com
 2, ark.cn-beijing.volces.com
+2, arpeggi-prod-public.s3.us-west-2.amazonaws.com
+2, arpeggi.io
 2, artificialanalysis.ai
 2, asia-northeast1-texttospeech.googleapis.com
 2, asia-southeast1-texttospeech.googleapis.com
@@ -109,10 +114,13 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, bing-shopping.microsoft-falcon.io
 2, biz.peiyinapp.com
 2, bolt.new
+2, boomy.com
 2, build.nvidia.com
 2, butterflyai.cn
 2, bytegate-sg.byteintlapi.com
 2, byteoversea.com
+2, captions-cdn.xyz
+2, captions.ai
 2, cartesia.ai
 2, cdn-luma.com
 2, cdn.growthbook.io
@@ -206,6 +214,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, cozefn.cn
 2, cozeide.cn
 2, cozesdk.com
+2, creatify.ai
 2, crewai.com
 2, crixet.com
 2, cursor-cdn.com
@@ -213,6 +222,11 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, cursor.sh
 2, cursorapi.com
 2, cursorvm.com
+2, d-id-animations-prod.s3.us-west-2.amazonaws.com
+2, d-id-clips-prod.s3.us-west-2.amazonaws.com
+2, d-id-public-bucket.s3.us-west-2.amazonaws.com
+2, d-id-talks-prod.s3.us-west-2.amazonaws.com
+2, d-id.com
 2, daily-cloudcode-pa.googleapis.com
 2, dashscope-a717.oss-accelerate.aliyuncs.com
 2, dashscope-intl.aliyuncs.com
@@ -288,6 +302,8 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, firefly.adobe.io
 2, fireworks.ai
 2, fish.audio
+2, flora.ai
+2, florafauna.ai
 2, flova.ai
 2, flow.google
 2, flow.google.com
@@ -331,6 +347,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, happyshrimp.cn
 2, happywan.cn
 2, happywan.com
+2, hedra.com
 2, heygen.ai
 2, heygen.com
 2, hf.co
@@ -369,6 +386,8 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, kimi.ai
 2, kimi.com
 2, kiro.dev
+2, kits.ai
+2, kitsstorage.com
 2, kling-ai.com
 2, kling.ai
 2, klingai.com
@@ -381,7 +400,6 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, lcicollections.org
 2, leonardo.ai
 2, lf3-lv-buz.vlabstatic.com
-2, lf3-static.bytednsdoc.com
 2, lh3.googleusercontent.com
 2, liblib.art
 2, liblib.tv
@@ -436,6 +454,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, minimax.cn
 2, minimax.io
 2, minimaxi.com
+2, mirage.app
 2, mistral.ai
 2, modelcontextprotocol.com
 2, modelcontextprotocol.io
@@ -447,6 +466,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, moonshot.cn
 2, moyin.com
 2, mozilla.ai
+2, mubert.com
 2, mureka.ai
 2, mureka.cn
 2, murf.ai
@@ -496,6 +516,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, openspeech.bytedance.com
 2, openstorage.xfyousheng.com
 2, opentrain.xfyousheng.com
+2, opus.pro
 2, origin-tracker.githubusercontent.com
 2, otter.ai
 2, oystermercury.top
@@ -526,6 +547,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, plannotator.ai
 2, poe.com
 2, poecdn.net
+2, pollo.ai
 2, ppio.cn
 2, ppio.com
 2, ppl-ai-file-upload.s3.amazonaws.com
@@ -568,8 +590,15 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, replit.app
 2, replit.com
 2, replit.dev
+2, rh-canvas-files.xiaoyaoyou.com
+2, rh-canvas-static.xiaoyaoyou.com
+2, rh-hk-canvas-files.xiaoyaoyou.com
+2, rh-hk-images.xiaoyaoyou.com
+2, rh-images.xiaoyaoyou.com
 2, riffusion.com
 2, robinfrontend-pa.googleapis.com
+2, runninghub.ai
+2, runninghub.cn
 2, runway-static-assets.s3.amazonaws.com
 2, runway.com
 2, runwayml.com
@@ -619,7 +648,6 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, sso.xfyun.cn
 2, stability.ai
 2, stableaudio.com
-2, starling.zijieapi.com
 2, static-oiioii-sg.hogiai.cn
 2, static-openstorage.xfyousheng.com
 2, static.aiquickdraw.com
@@ -630,6 +658,8 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, stitch.googleapis.com
 2, stitch.withgoogle.com
 2, storage.googleapis.com
+2, submagic.co
+2, submagic.pro
 2, suno.ai
 2, suno.com
 2, sydney.bing.com
@@ -644,6 +674,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, tapnow.top
 2, tc-nj-backend-ms-pub-cdn.mobvoi.com
 2, tcwqqdy.guru
+2, tdacestudio.com
 2, tempfile.aiquickdraw.com
 2, tempfile.redpandaai.co
 2, tencentmusic.com
@@ -668,6 +699,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, trae.cn
 2, trae.com.cn
 2, trae.guru
+2, traecdn.ai
 2, treblo.com
 2, tripo3d.ai
 2, tron-sg.bytelemon.com
@@ -703,6 +735,8 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, udio.com
 2, undetectable.ai
 2, unisound.com
+2, updream.bilibili.com
+2, updream.cn
 2, us-central1-speechifymobile.cloudfunctions.net
 2, us-central1-texttospeech.googleapis.com
 2, us-east-1.maas.aliyuncs.com
@@ -745,6 +779,8 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAJAAAACQCAYAAADnRuK4AAAAAXNSR0IArs4c6QAAAAlw
 2, wanx.biz.aliyun.com
 2, wanxiang.aliyun.com
 2, wavespeed.ai
+2, weave.figma.com
+2, weavy.ai
 2, web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com
 2, webchannel-alkalimakersuite-pa.clients.google.com
 2, webchannel-alkalimakersuite-pa.clients6.google.com

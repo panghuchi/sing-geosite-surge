@@ -1,6 +1,6 @@
 # Conversion report
 
-Source fingerprint: 57485458523482f2279bae0921f0e481b0f4e17dc65f80a1ad030774916866f8
+Source fingerprint: f447b145d6bf2836637a60a1c21847c0ef1d28089151b42a19192936877877e3
 
 ## surge
 
@@ -140,7 +140,7 @@ token-plan.maas.qwencloudapi.com
 
 ### geosite-ai-all — domain expansion
 
-291 exact domains mapped to suffixes:
+303 exact domains mapped to suffixes:
 
 ```text
 agent.xfyun.cn
@@ -188,6 +188,7 @@ ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
 ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com
 ark.ap-southeast.bytepluses.com
 ark.cn-beijing.volces.com
+arpeggi-prod-public.s3.us-west-2.amazonaws.com
 asia-northeast1-texttospeech.googleapis.com
 asia-southeast1-texttospeech.googleapis.com
 assets.msn.com
@@ -228,6 +229,10 @@ copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
 copilot-workspace.githubnext.com
 copilotprodattachments.blob.core.windows.net
+d-id-animations-prod.s3.us-west-2.amazonaws.com
+d-id-clips-prod.s3.us-west-2.amazonaws.com
+d-id-public-bucket.s3.us-west-2.amazonaws.com
+d-id-talks-prod.s3.us-west-2.amazonaws.com
 daily-cloudcode-pa.googleapis.com
 dashscope-a717.oss-accelerate.aliyuncs.com
 dashscope-intl.aliyuncs.com
@@ -336,6 +341,11 @@ qcdn.zhaomi.cn
 qianfan.baidubce.com
 qncdn-file.zhaomi.cn
 qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+rh-canvas-files.xiaoyaoyou.com
+rh-canvas-static.xiaoyaoyou.com
+rh-hk-canvas-files.xiaoyaoyou.com
+rh-hk-images.xiaoyaoyou.com
+rh-images.xiaoyaoyou.com
 robinfrontend-pa.googleapis.com
 runway-static-assets.s3.amazonaws.com
 seko-resource.sensetime.com
@@ -396,6 +406,7 @@ tts.na-siliconvalley.tencentcloudapi.com
 tts.sa-saopaulo.tencentcloudapi.com
 tts.tencentcloudapi.com
 txcdn.peiyinapp.com
+updream.bilibili.com
 us-central1-speechifymobile.cloudfunctions.net
 us-central1-texttospeech.googleapis.com
 us-texttospeech.googleapis.com
@@ -425,6 +436,7 @@ vrs.sa-saopaulo.tencentcloudapi.com
 vrs.tencentcloudapi.com
 wanx.biz.aliyun.com
 wanxiang.aliyun.com
+weave.figma.com
 web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
@@ -545,7 +557,7 @@ yiyan.baidu.com
 
 ### geosite-ai-cn — domain expansion
 
-158 exact domains mapped to suffixes:
+162 exact domains mapped to suffixes:
 
 ```text
 agent.xfyun.cn
@@ -633,6 +645,9 @@ qcdn.zhaomi.cn
 qianfan.baidubce.com
 qncdn-file.zhaomi.cn
 qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+rh-canvas-files.xiaoyaoyou.com
+rh-canvas-static.xiaoyaoyou.com
+rh-images.xiaoyaoyou.com
 seko-resource.sensetime.com
 senseavatar.sensetime.com
 shunjingai.oss-cn-chengdu.aliyuncs.com
@@ -676,6 +691,7 @@ tts.na-siliconvalley.tencentcloudapi.com
 tts.sa-saopaulo.tencentcloudapi.com
 tts.tencentcloudapi.com
 txcdn.peiyinapp.com
+updream.bilibili.com
 v3-artist.vlabvod.com
 v6-artist.vlabvod.com
 vodkgeyttp9c.vod.126.net
@@ -1807,7 +1823,7 @@ yt3.googleusercontent.com
 
 ### geosite-ai-!cn — domain expansion
 
-133 exact domains mapped to suffixes:
+141 exact domains mapped to suffixes:
 
 ```text
 ai-gateway.vercel.sh
@@ -1842,6 +1858,7 @@ ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com
 ark-content-generation-ap-southeast-1.tos-ap-southeast-1.volces.com
 ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com
 ark.ap-southeast.bytepluses.com
+arpeggi-prod-public.s3.us-west-2.amazonaws.com
 asia-northeast1-texttospeech.googleapis.com
 asia-southeast1-texttospeech.googleapis.com
 assets.msn.com
@@ -1870,6 +1887,10 @@ copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
 copilot-workspace.githubnext.com
 copilotprodattachments.blob.core.windows.net
+d-id-animations-prod.s3.us-west-2.amazonaws.com
+d-id-clips-prod.s3.us-west-2.amazonaws.com
+d-id-public-bucket.s3.us-west-2.amazonaws.com
+d-id-talks-prod.s3.us-west-2.amazonaws.com
 daily-cloudcode-pa.googleapis.com
 default.exp-tas.com
 developer.meta.com
@@ -1918,6 +1939,8 @@ production-copilot-host-westus.webpubsub.azure.com
 production-copilot-host-westus3.webpubsub.azure.com
 production-copilot-host.webpubsub.azure.com
 q-developer-integration.us-east-1.api.aws
+rh-hk-canvas-files.xiaoyaoyou.com
+rh-hk-images.xiaoyaoyou.com
 robinfrontend-pa.googleapis.com
 runway-static-assets.s3.amazonaws.com
 servd-anthropic-website.b-cdn.net
@@ -1939,6 +1962,7 @@ us-central1-speechifymobile.cloudfunctions.net
 us-central1-texttospeech.googleapis.com
 us-texttospeech.googleapis.com
 v16-cc.capcut.com
+weave.figma.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 workos.imgix.net
@@ -1998,7 +2022,7 @@ Counts are canonical rule atoms, not newly covered hostnames.
 
 | Category | Source | Entries | Added entries |
 | --- | --- | --- | --- |
-| geosite-ai-all | metacubex-srs | 418 | 418 |
+| geosite-ai-all | metacubex-srs | 419 | 419 |
 | geosite-ai-anthropic | metacubex-srs | 21 | 21 |
 | geosite-ai-bytedance | metacubex-srs | 41 | 41 |
 | geosite-ai-cn | metacubex-srs | 147 | 147 |
@@ -2018,12 +2042,12 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-apple@cn | metacubex-srs | 305 | 305 |
 | geosite-cn | metacubex-srs | 108646 | 108646 |
 | geosite-disney | metacubex-srs | 223 | 223 |
-| geoip-cn | geoip-cn-srs | 5404 | 5404 |
+| geoip-cn | geoip-cn-srs | 5407 | 5407 |
 | geoip-telegram | geoip-telegram-srs | 12 | 12 |
-| geosite-geolocation-!cn | metacubex-srs | 27151 | 27151 |
-| geosite-geolocation-cn | metacubex-srs | 8631 | 8631 |
+| geosite-geolocation-!cn | metacubex-srs | 27158 | 27158 |
+| geosite-geolocation-cn | metacubex-srs | 8635 | 8635 |
 | geosite-github | metacubex-srs | 45 | 45 |
-| geosite-google | metacubex-srs | 960 | 960 |
+| geosite-google | metacubex-srs | 962 | 962 |
 | geosite-hbo | metacubex-srs | 66 | 66 |
 | geosite-meta | metacubex-meta-srs | 556 | 556 |
 | geosite-microsoft | metacubex-srs | 715 | 715 |
@@ -2036,4 +2060,4 @@ Counts are canonical rule atoms, not newly covered hostnames.
 | geosite-steam@cn | metacubex-srs | 17 | 17 |
 | geosite-telegram | metacubex-srs | 22 | 22 |
 | geosite-youtube | metacubex-srs | 194 | 194 |
-| geosite-ai-!cn | metacubex-srs | 257 | 257 |
+| geosite-ai-!cn | metacubex-srs | 258 | 258 |
